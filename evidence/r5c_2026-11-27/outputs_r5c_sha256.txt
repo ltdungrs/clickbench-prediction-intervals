@@ -1,0 +1,9 @@
+outputs after the run: 2026-11-27T08:55:38Z
+acf271a949799fa76acfbccee2e17b08746cf73745557a3827475be69b714e4b CR=0 evidence/r5c_2026-11-27/g4b_pilot_r5c_stdout.txt
+ee0c3990cce85ebad1020762916cd5b8e1626b4f33989d0c23cdca8e11fada67 CR=0 evidence/r5c_2026-11-27/g4b_sealed_r5c_stdout.txt
+re-check of frozen inputs after the run:
+64e686ddb9055b885f05375c03d9ad4a6a82918ba5c5f7197817f83c2fd23e3e 00_meta/prereg_r5c.json
+697701cfe64fc6c2aa324351c1a9b98053ad6aa915ee6f301f782201f055f837 evidence/r5c_2026-11-27/h08_r5c_core.py
+497620b972b36635387ad1a7239190e088861b115991ce02c0de9dcf25b6fb88 evidence/r5c_2026-11-27/load_clickbench_r5c.py
+c3cd4ff5c10004c512a1e25f78e882788156371bb3e9e749a90893ec25aad15d evidence/r5c_2026-11-27/g4b_synth_r5c.py
+9acce882d633fc97589a2c188074c5c326d591e2059d6916651919104183d7ae evidence/r5c_2026-11-27/g4b_summary_r5c.py

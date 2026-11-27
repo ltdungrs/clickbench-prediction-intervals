@@ -1,0 +1,4354 @@
+{
+"set": "pilot",
+"cut_week": 130,
+"cut_date": "20260630",
+"H": {
+"cratedb": 146,
+"databend": 142,
+"datafusion": 137,
+"datafusion-partitioned": 137,
+"elosdb": 146,
+"glaredb": 142,
+"glaredb-partitioned": 142,
+"hardcharger": 150,
+"parseable": 138,
+"particledb": 148,
+"polars": 149,
+"polars-dataframe": 150,
+"sail": 145,
+"sail-partitioned": 145,
+"siglens": 123,
+"spark": 123,
+"spark-gluten": 123,
+"spiceai-cayenne": 141,
+"spiceai-parquet-partitioned": 141
+},
+"files": [
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.2xlarge",
+"week": 79,
+"date": "20250711"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.2xlarge",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.4xlarge",
+"week": -79,
+"date": "20220701"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.4xlarge",
+"week": 60,
+"date": "20250228"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250711"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.4xlarge",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.4xlarge-tuned",
+"week": 60,
+"date": "20250228"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260505"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.metal",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c6a.xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260505"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c7a.metal-48xl",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260505"
+},
+{
+"system": "cratedb",
+"family": "cratedb",
+"machine": "c8g.metal-48xl",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c5.4xlarge",
+"week": -45,
+"date": "20230226"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.2xlarge",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": -79,
+"date": "20220701"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": -59,
+"date": "20221115"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": -46,
+"date": "20230216"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": -45,
+"date": "20230226"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": 86,
+"date": "20250831"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.4xlarge",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.large",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.metal",
+"week": -46,
+"date": "20230216"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.metal",
+"week": -45,
+"date": "20230226"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.metal",
+"week": 86,
+"date": "20250831"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.metal",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c6a.xlarge",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c7a.metal-48xl",
+"week": 86,
+"date": "20250830"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "c7a.metal-48xl",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "t3a.small",
+"week": 86,
+"date": "20250831"
+},
+{
+"system": "databend",
+"family": "databend",
+"machine": "t3a.small",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 106,
+"date": "20260115"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 113,
+"date": "20260306"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 121,
+"date": "20260501"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": -45,
+"date": "20230221"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": -38,
+"date": "20230411"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": -23,
+"date": "20230729"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": -7,
+"date": "20231119"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": -5,
+"date": "20231129"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 1,
+"date": "20240108"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 5,
+"date": "20240208"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 9,
+"date": "20240307"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 12,
+"date": "20240329"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 15,
+"date": "20240418"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 29,
+"date": "20240727"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 45,
+"date": "20241115"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 72,
+"date": "20250522"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 106,
+"date": "20260115"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 113,
+"date": "20260304"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 121,
+"date": "20260501"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 149,
+"date": "20261112"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 79,
+"date": "20250711"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 106,
+"date": "20260115"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 113,
+"date": "20260305"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 121,
+"date": "20260501"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 106,
+"date": "20260115"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 113,
+"date": "20260305"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 121,
+"date": "20260501"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 106,
+"date": "20260115"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 113,
+"date": "20260306"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 121,
+"date": "20260501"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": -5,
+"date": "20231202"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 1,
+"date": "20240108"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 5,
+"date": "20240208"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 9,
+"date": "20240307"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 12,
+"date": "20240329"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 15,
+"date": "20240418"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 29,
+"date": "20240727"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 45,
+"date": "20241115"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 72,
+"date": "20250522"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 106,
+"date": "20260115"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 113,
+"date": "20260305"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 121,
+"date": "20260501"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 79,
+"date": "20250711"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 106,
+"date": "20260115"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 113,
+"date": "20260305"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 121,
+"date": "20260501"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 106,
+"date": "20260115"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 113,
+"date": "20260305"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 121,
+"date": "20260501"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 130,
+"date": "20260629"
+},
+{
+"system": "datafusion-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 137,
+"date": "20260820"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.2xlarge",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.2xlarge",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.4xlarge",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.4xlarge",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.large",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.large",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.metal",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.metal",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.xlarge",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c6a.xlarge",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c7a.metal-48xl",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c7a.metal-48xl",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c8g.4xlarge",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c8g.4xlarge",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c8g.metal-48xl",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "elosdb",
+"family": "elosdb",
+"machine": "c8g.metal-48xl",
+"week": 146,
+"date": "20261025"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 4,
+"date": "20240202"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 70,
+"date": "20250506"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 72,
+"date": "20250525"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 4,
+"date": "20240202"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 72,
+"date": "20250525"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 142,
+"date": "20260926"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 142,
+"date": "20260925"
+},
+{
+"system": "glaredb-partitioned",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.2xlarge",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.2xlarge",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.4xlarge",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.4xlarge",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.large",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.large",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.metal",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.metal",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.xlarge",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c6a.xlarge",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c7a.metal-48xl",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c7a.metal-48xl",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c8g.4xlarge",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c8g.4xlarge",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c8g.metal-48xl",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "c8g.metal-48xl",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "t3a.small",
+"week": 148,
+"date": "20261102"
+},
+{
+"system": "hardcharger",
+"family": "hardcharger",
+"machine": "t3a.small",
+"week": 150,
+"date": "20261122"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 138,
+"date": "20260827"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 62,
+"date": "20250315"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 63,
+"date": "20250320"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 110,
+"date": "20260214"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 137,
+"date": "20260818"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 138,
+"date": "20260827"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 138,
+"date": "20260828"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 62,
+"date": "20250315"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 63,
+"date": "20250320"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 138,
+"date": "20260827"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 138,
+"date": "20260827"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 138,
+"date": "20260827"
+},
+{
+"system": "parseable",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 138,
+"date": "20260828"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c6a.2xlarge",
+"week": 148,
+"date": "20261104"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c6a.4xlarge",
+"week": 147,
+"date": "20261101"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c6a.4xlarge",
+"week": 148,
+"date": "20261104"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c6a.metal",
+"week": 148,
+"date": "20261104"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c6a.xlarge",
+"week": 148,
+"date": "20261104"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c7a.metal-48xl",
+"week": 148,
+"date": "20261104"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c8g.4xlarge",
+"week": 148,
+"date": "20261104"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c8g.metal-48xl",
+"week": 147,
+"date": "20261031"
+},
+{
+"system": "particledb",
+"family": "particledb",
+"machine": "c8g.metal-48xl",
+"week": 148,
+"date": "20261104"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.2xlarge",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.2xlarge",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.2xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.2xlarge",
+"week": 149,
+"date": "20261111"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 49,
+"date": "20241215"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 106,
+"date": "20260114"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 111,
+"date": "20260218"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 149,
+"date": "20261111"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.large",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.large",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.large",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.large",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.large",
+"week": 149,
+"date": "20261111"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 36,
+"date": "20240909"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 47,
+"date": "20241129"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 106,
+"date": "20260114"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 111,
+"date": "20260218"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 149,
+"date": "20261111"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.xlarge",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.xlarge",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c6a.xlarge",
+"week": 149,
+"date": "20261111"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 86,
+"date": "20250830"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 106,
+"date": "20260114"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 111,
+"date": "20260218"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 149,
+"date": "20261111"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 106,
+"date": "20260114"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 111,
+"date": "20260218"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 149,
+"date": "20261111"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 149,
+"date": "20261111"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "t3a.small",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars",
+"family": "polars",
+"machine": "t3a.small",
+"week": 149,
+"date": "20261112"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.2xlarge",
+"week": 79,
+"date": "20250711"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.2xlarge",
+"week": 101,
+"date": "20251214"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 101,
+"date": "20251214"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 106,
+"date": "20260114"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.4xlarge",
+"week": 111,
+"date": "20260218"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 47,
+"date": "20241129"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 102,
+"date": "20251215"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 106,
+"date": "20260114"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 111,
+"date": "20260218"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 149,
+"date": "20261115"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.metal",
+"week": 150,
+"date": "20261118"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c6a.xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 86,
+"date": "20250830"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 102,
+"date": "20251215"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 106,
+"date": "20260114"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 111,
+"date": "20260218"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 149,
+"date": "20261115"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c7a.metal-48xl",
+"week": 150,
+"date": "20261118"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c8g.4xlarge",
+"week": 101,
+"date": "20251214"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 102,
+"date": "20251215"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 136,
+"date": "20260813"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 138,
+"date": "20260824"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 149,
+"date": "20261115"
+},
+{
+"system": "polars-dataframe",
+"family": "polars",
+"machine": "c8g.metal-48xl",
+"week": 150,
+"date": "20261118"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 86,
+"date": "20250830"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 92,
+"date": "20251009"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 97,
+"date": "20251116"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 75,
+"date": "20250615"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 86,
+"date": "20250830"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 92,
+"date": "20251009"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 97,
+"date": "20251116"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 97,
+"date": "20251116"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 97,
+"date": "20251116"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 92,
+"date": "20251009"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 97,
+"date": "20251116"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 141,
+"date": "20260919"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 143,
+"date": "20261002"
+},
+{
+"system": "sail",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 92,
+"date": "20251009"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 97,
+"date": "20251113"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 98,
+"date": "20251117"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 92,
+"date": "20251009"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 97,
+"date": "20251113"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 98,
+"date": "20251117"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 92,
+"date": "20251009"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 97,
+"date": "20251113"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 98,
+"date": "20251117"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 97,
+"date": "20251113"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 98,
+"date": "20251117"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 92,
+"date": "20251009"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 98,
+"date": "20251117"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 93,
+"date": "20251018"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 133,
+"date": "20260720"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 136,
+"date": "20260815"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 141,
+"date": "20260918"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 143,
+"date": "20261001"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 145,
+"date": "20261012"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 131,
+"date": "20260708"
+},
+{
+"system": "sail-partitioned",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 141,
+"date": "20260919"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.4xlarge",
+"week": 61,
+"date": "20250307"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.4xlarge",
+"week": 70,
+"date": "20250505"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.4xlarge",
+"week": 78,
+"date": "20250702"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c6a.xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "siglens",
+"family": "siglens",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 46,
+"date": "20241124"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 75,
+"date": "20250614"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 79,
+"date": "20250710"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 79,
+"date": "20250711"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 79,
+"date": "20250712"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 85,
+"date": "20250818"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 122,
+"date": "20260510"
+},
+{
+"system": "spark-gluten",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 123,
+"date": "20260511"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 132,
+"date": "20260716"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-cayenne",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.2xlarge",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 132,
+"date": "20260716"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.4xlarge",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.large",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.metal",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c6a.xlarge",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c7a.metal-48xl",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.4xlarge",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "c8g.metal-48xl",
+"week": 141,
+"date": "20260920"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 133,
+"date": "20260721"
+},
+{
+"system": "spiceai-parquet-partitioned",
+"family": "datafusion_spark",
+"machine": "t3a.small",
+"week": 141,
+"date": "20260920"
+}
+]
+}

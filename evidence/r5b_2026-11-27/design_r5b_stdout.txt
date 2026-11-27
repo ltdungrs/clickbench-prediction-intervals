@@ -1,0 +1,12 @@
+[pilot] systems 19 families 8 | files kept 618 | same-week ties dropped 38
+[pilot] CONF calibration units (system-weeks before H_s with >=1 cell having a prior week): 102
+[pilot] CONF units per family: [('datafusion_spark', 73), ('polars', 17), ('databend', 7), ('siglens', 3), ('cratedb', 2)]
+[pilot] T2 adjacent leaderboard pairs (geometric-mean claim per machine x pair): 110
+[pilot] systems whose hold-out week H_s is after the cut: 16
+[pilot] G1/T3 usable systems (post-cut, non-H_s files on >=2 machine labels also present pre-cut): 4 ['polars', 'polars-dataframe', 'sail', 'sail-partitioned']
+[sealed] systems 51 families 20 | files kept 1554 | same-week ties dropped 320
+[sealed] CONF calibration units (system-weeks before H_s with >=1 cell having a prior week): 218
+[sealed] CONF units per family: [('clickhouse', 41), ('duckdb', 33), ('doris', 24), ('umbra', 22), ('questdb', 16), ('hyper', 14), ('opteryx', 13), ('daft', 12), ('postgres', 6), ('ravel', 6), ('ursa', 6), ('presto_trino', 5), ('rayforce', 5), ('victorialogs', 5), ('pandas', 3), ('infino', 2), ('kinetica', 2), ('ctrlb', 1), ('mariadb_columnstore', 1), ('octosql', 1)]
+[sealed] T2 adjacent leaderboard pairs (geometric-mean claim per machine x pair): 333
+[sealed] systems whose hold-out week H_s is after the cut: 39
+[sealed] G1/T3 usable systems (post-cut, non-H_s files on >=2 machine labels also present pre-cut): 8 ['cedardb', 'chdb', 'chdb-dataframe', 'firebolt', 'hyper', 'opteryx', 'trino-datalake-partitioned', 'umbra']

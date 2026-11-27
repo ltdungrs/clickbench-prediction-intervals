@@ -1,0 +1,25 @@
+{
+ "T3": {
+  "excl_H": [
+   0.8560486018816308,
+   "breaks"
+  ],
+  "primary": [
+   0.8718699156288685,
+   "breaks"
+  ]
+ },
+ "_cpu_s": 0.015625,
+ "_utc": "2026-11-27T09:47:24.584403Z",
+ "loader_report": {
+  "dropped_lt22": 38,
+  "files_in_design": 1344,
+  "files_kept": 1302,
+  "floored": 81,
+  "missing_rows": 1514,
+  "null_tries": 3107,
+  "parse_fail": 4,
+  "parse_ok_share": 0.9970238095238095,
+  "rows_valid": 54472
+ }
+}

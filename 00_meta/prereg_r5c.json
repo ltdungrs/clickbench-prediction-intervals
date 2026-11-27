@@ -1,0 +1,49 @@
+{
+ "_doc": "H08 plan round 5c pre-registration. One-shot redesign of T2 ONLY (user decision 2026-11-27 'chon O-b'), plus the forced G4(a) HB fix and the real-data loader. Supersedes prereg_r5b.json for the fields restated here; every other field is inherited from prereg_r5b.json (and through it prereg_r5.json) verbatim. Written and hashed BEFORE any r5c synthetic run; the sha256 of these LF bytes and of every code file is recorded in evidence/r5c_2026-11-27/freeze_r5c_sha256.txt before the G4b run and repeated in plan_H08_round5c.md. No field changes after the G4b run. If the r5c G4b T2 check fails, the outcome is KILL; no further T2 variant is offered (user: one attempt only).",
+ "version": "r5c",
+ "frozen_on": "2026-11-27",
+ "tier_label": "Q2 + sub-0.60 user exception",
+ "inherits": "00_meta/prereg_r5b.json (sha256 fd57d4190bc707bf2e662cc2d5f785d432ee1244902c68432f87dc084d3ee694, committed 082f96b2); r5b files are not edited and stay in git as the record",
+ "why_change_is_legitimate": "r5b G4b T2 failed on SYNTHETIC data only (pilot non-calibrated 0.022, sealed 0.019; need >= 0.10). No archive value has been downloaded or seen in any round. The redesign changes the T2 test statistic, not the claim unit, the statement (RE-PI), the data or the hold-out. The new test and thresholds are fixed here before any run of them; the only inputs to the choice are r5b's already-committed synthetic summaries (reversal counts per scenario) and analytic reasoning (plan_H08_round5c.md section 3).",
+ "analysis_code": {
+  "core": "evidence/r5c_2026-11-27/h08_r5c_core.py (r5b core + 3 changes listed in its docstring)",
+  "loader": "evidence/r5c_2026-11-27/load_clickbench_r5c.py",
+  "loader_test": "evidence/r5c_2026-11-27/test_loader_r5c.py (hand-made fixture + synthetic smoke; stdout test_loader_r5c_stdout.txt)",
+  "synthetic_G4_G4b": "evidence/r5c_2026-11-27/g4b_synth_r5c.py (generator, scenarios S0-S5 and seeds identical to r5b)",
+  "synthetic_summary": "evidence/r5c_2026-11-27/g4b_summary_r5c.py",
+  "designs": "evidence/r5b_2026-11-27/pilot_design_r5b.json and sealed_design_r5b.json, unchanged",
+  "environment": "Python 3.11.9, numpy 2.2.6, scipy 1.16.3 (scipy.stats.norm only)"
+ },
+ "T2_RQ3_r5c": {
+  "statement": "RE-PI, fixed a priori (unchanged)",
+  "claim_unit": "unchanged from r5b: geometric-mean claim per (machine label, adjacent pair) in the leaderboard view at the end of calibration, among systems with a hold-out file on that machine (pilot 110, sealed 333 pairs)",
+  "pre_named_claim": "In the sealed set, the RE-PI predictive distribution of the hold-out difference between adjacent leaderboard systems, which is what the stated reversal probability is computed from, is calibrated in scale: the observed spread of the standardised hold-out differences matches the stated spread within a factor [0.8, 1.25].",
+  "z": "per pair: z = (d_hold - centre) / sqrt(V); d_hold = mean over common queries of (hold-out y1 - hold-out y2); centre = same mean of the prior-weeks means; V = VG * (2 + 1/n1 + 1/n2); common queries = non-missing in the 2 leaderboard and 2 hold-out files with >= 1 prior week",
+  "statistic": "r = median(|z|) / 0.6744897502 (median of |N(0,1)|); r > 1: statements too narrow; r < 1: too wide",
+  "ci": "family bootstrap B = 2000, seed 20261127, pair weight = product of family multiplicities (same-family pair = multiplicity), weighted (lower) median, percentile 95% CI",
+  "outcomes": {"calibrated": "CI inside [0.8, 1.25]", "over-confident": "CI lower > 1", "under-confident": "CI upper < 1", "inconclusive": "otherwise, or < 30 pairs"},
+  "band_reason": "a scale error of factor 0.8 / 1.25 moves the coverage of a nominal 95% normal interval to 0.883 / 0.986, the same range as T1's eligibility band [0.90, 0.985]",
+  "inconclusive_rule": "inconclusive is NOT a non-calibrated outcome (r5b B2c kept)",
+  "descriptive_only": "binary reversal Brier score with Murphy decomposition (10 equal-width bins: reliability, resolution, uncertainty), calibration-in-the-large mean(Y - p), mean z; never gated",
+  "replaces": "r5b logistic recalibration slope test (CI contains 1 and within [0.5, 2])"
+ },
+ "HB_G4a_fix": {
+  "forced_because": "r5b G4(a) FAILED (HB coverage 0.981 pilot S0/S1, 0.971-0.972 sealed; target 0.95 +/- 0.02) and the frozen r5 decision rule needs G4 for GO; the r5b HB spec counted only weeks as degrees of freedom",
+  "change": "HB likelihood uses nu_eff_s = nu_s * Qbar / (1 + (Qbar - 1) * rho_s), rho_s = campaign_s / (campaign_s + se2_s) from the per-system method-of-moments split of RE-PI (Kish design effect); everything else in HB unchanged (prior, sampler, seeds, chains, convergence rule)",
+  "effect_on_T1": "T1 compares CONF with this HB; T1 rule, thresholds and outcomes unchanged; T1 G4b is re-run with the new HB and reported",
+  "if_G4a_still_fails": "reported as G4 FAIL; under the frozen r5 rule this blocks GO (it is not a KILL condition); no further HB change in r5c"
+ },
+ "loader": {
+  "rules": "data_rules_B3 of prereg_r5b.json, implemented; additionally: parse failure = file absent, not JSON, no 'result' list, or len(result) != 43 -> dropped and counted for G0; non-numeric or negative try values are treated as null; a file with < 22 non-missing queries is removed from the design before analysis, H_s unchanged",
+  "status": "code only, tested on a hand-made fixture; no archive downloaded"
+ },
+ "G4b_r5c": {
+  "design_and_reps": "pilot design 500 replicates per scenario S0-S4 (gate, as r5); sealed design 200 replicates per scenario S0-S4 (added: must also pass, stricter than r5b)",
+  "T1": "unchanged: >= 3 of the 4 T1 outcomes each >= 5% of the pooled S0-S4 replicates",
+  "T2": "pooled S0-S4: 'calibrated' >= 0.10 AND non-calibrated (over- or under-confident) >= 0.10 AND size check: non-calibrated share <= 0.10 in EACH of S0, S1, S2 (data from the RE-PI model; more false alarms there means the test is invalid)",
+  "T3": "informative, unchanged (S5 declared in r5b)",
+  "G4a": "unchanged threshold: RE-PI, HB, CONF mean family-weighted coverage within 0.95 +/- 0.02 in S0-S2, pilot and sealed",
+  "decision": "G4b T2 FAIL on either design -> KILL (user: one T2 attempt only, no further variants). G4b T1 FAIL -> KILL (frozen r5 rule). G4(a) FAIL -> no GO, user decides."
+ },
+ "unchanged": ["T1 rule and outcomes", "T3", "RE-PI", "CONF", "data rules", "weighting", "bootstrap", "P0 gates G0, G1, G2, G3", "decision rule GO iff G0, G4, G4b, G2, G3", "stop rule"]
+}

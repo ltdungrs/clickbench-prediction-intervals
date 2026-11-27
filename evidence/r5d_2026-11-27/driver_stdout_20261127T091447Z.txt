@@ -1,0 +1,10 @@
+DEVIATION: design override evidence/r5d_2026-11-27/design_step0/pilot_design_r5b.json b44c7600abf953f274a5e3e03038ba0c9fb129c5320d6f4d8703b266c4fd6a32
+[done] s1_listing
+[done] s2_download
+[done] s3_step0
+[done] s4_G0
+[done] s5_dbbench
+[done] s6_G2
+[done] s7_G3
+[done] decision
+{"decision": "GO", "G0": true, "G2": true, "G3": true, "_cpu_s": 0.0, "_utc": "2026-11-27T09:22:49.489273Z"}

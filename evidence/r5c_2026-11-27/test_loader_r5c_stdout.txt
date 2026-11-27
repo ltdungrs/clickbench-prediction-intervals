@@ -1,0 +1,4 @@
+report: {'files_in_design': 6, 'parse_fail': 3, 'dropped_lt22': 1, 'null_tries': 6, 'missing_rows': 2, 'floored': 1, 'rows_valid': 84, 'files_kept': 2, 'parse_ok_share': 0.5}
+fixture tests: PASS
+core smoke with 3% missing rows (synthetic pilot design, pure noise; outcomes deliberately NOT printed): rows 25754 of 26574 | T2 pairs 110 | T3 evaluable True
+smoke test: PASS

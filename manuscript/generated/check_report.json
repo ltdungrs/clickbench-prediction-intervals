@@ -1,0 +1,22 @@
+{
+ "abstract_words": 124,
+ "keywords": 6,
+ "keyword_words": 6,
+ "body_words_excl_floats": 4618,
+ "caption_words": 403,
+ "declarations_words": 180,
+ "latex_errors": 0,
+ "undefined": 0,
+ "overfull_hbox": 0,
+ "bibtex_warnings": 0,
+ "pages": 16,
+ "pdfinfo_meta": {
+  "Title": "",
+  "Author": "",
+  "Subject": "",
+  "Keywords": ""
+ },
+ "references_cited": 20,
+ "bib_entries": 20,
+ "fails": []
+}

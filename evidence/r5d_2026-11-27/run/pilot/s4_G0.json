@@ -1,0 +1,25 @@
+{
+ "G0_clickbench": true,
+ "_cpu_s": 0.0,
+ "_utc": "2026-11-27T09:22:45.833572Z",
+ "dropped_lt22_files": [
+  "D:\\CODE\\odoo-ltdungrs\\specs_learning\\h08_gum_uncertainty_latency\\evidence\\r5d_2026-11-27\\raw\\clickbench\\hyper-web\\results\\20261012\\c6a.large.json",
+  "D:\\CODE\\odoo-ltdungrs\\specs_learning\\h08_gum_uncertainty_latency\\evidence\\r5d_2026-11-27\\raw\\clickbench\\hyper-web\\results\\20261025\\c6a.large.json",
+  "D:\\CODE\\odoo-ltdungrs\\specs_learning\\h08_gum_uncertainty_latency\\evidence\\r5d_2026-11-27\\raw\\clickbench\\hyper-web\\results\\20261012\\t3a.small.json",
+  "D:\\CODE\\odoo-ltdungrs\\specs_learning\\h08_gum_uncertainty_latency\\evidence\\r5d_2026-11-27\\raw\\clickbench\\hyper-web\\results\\20261025\\t3a.small.json"
+ ],
+ "loader_report": {
+  "dropped_lt22": 4,
+  "files_in_design": 828,
+  "files_kept": 824,
+  "floored": 206,
+  "missing_rows": 495,
+  "null_tries": 1021,
+  "parse_fail": 0,
+  "parse_ok_share": 1.0,
+  "rows_valid": 34937
+ },
+ "parse_fail_files": [],
+ "systems_lost": [],
+ "systems_with_crossed_block": 24
+}

@@ -1,0 +1,7608 @@
+{
+"design": "sealed",
+"scenario": "S4",
+"reps": 200,
+"cpu_s": 439.84375,
+"out": [
+{
+"rep": 0,
+"cov": {
+"RE-PI": 0.9456496862310816,
+"HB": 0.8401956954185635,
+"CONF": 0.9641491325212256
+},
+"p10fam": {
+"RE-PI": 0.8249335548172758,
+"HB": 0.5603197674418604,
+"CONF": 0.8769102990033223
+},
+"is": {
+"RE-PI": 1.3319032917088705,
+"HB": 1.8171766340973339,
+"CONF": 1.3376942702448638
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0026704791091363,
+"conf_units": 218,
+"campaign": 0.05782739230918299,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.13 CI[-2.32,3.29] pairs=333 reversals=148",
+"T3": "transfers",
+"T3cov": 0.9778915190107051,
+"T3exH": "transfers"
+},
+{
+"rep": 1,
+"cov": {
+"RE-PI": 0.9591874820556991,
+"HB": 0.8804723709035723,
+"CONF": 0.9961240310077519
+},
+"p10fam": {
+"RE-PI": 0.887984496124031,
+"HB": 0.6526970284237726,
+"CONF": 0.9981912144702842
+},
+"is": {
+"RE-PI": 1.66222345369032,
+"HB": 1.5723214556421496,
+"CONF": 1.947277218114733
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0027460814978622,
+"conf_units": 218,
+"campaign": 0.09615129570986806,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.58 CI[-50.00,5.02] pairs=333 reversals=154",
+"T3": "breaks",
+"T3cov": 0.8797573965877895,
+"T3exH": "breaks"
+},
+{
+"rep": 2,
+"cov": {
+"RE-PI": 1.0,
+"HB": 0.8956260510233379,
+"CONF": 0.9799275050244042
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.7918604651162792,
+"CONF": 0.9999712891185759
+},
+"is": {
+"RE-PI": 3.2300061624576295,
+"HB": 3.1033760620440844,
+"CONF": 2.2577961386959235
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0009572193550598,
+"conf_units": 218,
+"campaign": 0.4793056055551542,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=3.55 CI[0.76,14.41] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 3,
+"cov": {
+"RE-PI": 0.9884840654608096,
+"HB": 0.8943586450514746,
+"CONF": 0.9893884582256675
+},
+"p10fam": {
+"RE-PI": 0.9962962962962963,
+"HB": 0.737280361757106,
+"CONF": 0.9962962962962963
+},
+"is": {
+"RE-PI": 2.6848979105063324,
+"HB": 2.0606968789144315,
+"CONF": 2.717757005624783
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.002074124643597,
+"conf_units": 218,
+"campaign": 0.2989595233150678,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.84 CI[-0.73,6.90] pairs=333 reversals=146",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 4,
+"cov": {
+"RE-PI": 0.9480296644928428,
+"HB": 0.8598923341946598,
+"CONF": 0.9495321151716499
+},
+"p10fam": {
+"RE-PI": 0.86,
+"HB": 0.5011627906976744,
+"CONF": 0.8623255813953489
+},
+"is": {
+"RE-PI": 1.9437455428803154,
+"HB": 1.9272366288853449,
+"CONF": 1.9285692902603029
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0025623936099104,
+"conf_units": 218,
+"campaign": 0.07318622074366771,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.37 CI[-0.48,1.35] pairs=333 reversals=178",
+"T3": "breaks",
+"T3cov": 0.8760273112259546,
+"T3exH": "transfers"
+},
+{
+"rep": 5,
+"cov": {
+"RE-PI": 0.9373015873015873,
+"HB": 0.8636523830031582,
+"CONF": 0.9373015873015873
+},
+"p10fam": {
+"RE-PI": 0.8857142857142857,
+"HB": 0.6259136212624585,
+"CONF": 0.8857142857142857
+},
+"is": {
+"RE-PI": 7.059850547914394,
+"HB": 3.0938079430127394,
+"CONF": 7.029473093308887
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0038502593225709,
+"conf_units": 218,
+"campaign": 0.25744689585404296,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.55 CI[-50.00,3.53] pairs=333 reversals=147",
+"T3": "transfers",
+"T3cov": 0.9983042635658915,
+"T3exH": "transfers"
+},
+{
+"rep": 6,
+"cov": {
+"RE-PI": 0.9618251661129568,
+"HB": 0.8828464275460399,
+"CONF": 0.8950276854928017
+},
+"p10fam": {
+"RE-PI": 0.8464285714285714,
+"HB": 0.49098837209302326,
+"CONF": 0.6261212624584717
+},
+"is": {
+"RE-PI": 7.158142853221196,
+"HB": 7.222736321564338,
+"CONF": 7.297109021284982
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0025015096062613,
+"conf_units": 218,
+"campaign": 0.051551714717432265,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.43 CI[-50.00,2.39] pairs=333 reversals=164",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 7,
+"cov": {
+"RE-PI": 0.8909826042820228,
+"HB": 0.8314760981912144,
+"CONF": 0.9209406146179402
+},
+"p10fam": {
+"RE-PI": 0.4764950166112957,
+"HB": 0.4625,
+"CONF": 0.7323089700996678
+},
+"is": {
+"RE-PI": 3.383327914762448,
+"HB": 4.251204242737828,
+"CONF": 3.082078037682131
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0023204188392956,
+"conf_units": 218,
+"campaign": 0.29233417165432585,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.43 CI[-50.00,2.25] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9486358928094093,
+"T3exH": "transfers"
+},
+{
+"rep": 8,
+"cov": {
+"RE-PI": 0.9068152454780363,
+"HB": 0.8636147768754358,
+"CONF": 0.9109830657069029
+},
+"p10fam": {
+"RE-PI": 0.5,
+"HB": 0.4939276485788114,
+"CONF": 0.5720307308970101
+},
+"is": {
+"RE-PI": 2.7025702695090983,
+"HB": 2.6308280975509697,
+"CONF": 2.368563772888023
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0026238579588322,
+"conf_units": 218,
+"campaign": 0.0727132827217729,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.14 CI[-50.00,1.81] pairs=333 reversals=156",
+"T3": "breaks",
+"T3cov": 0.8854826079946369,
+"T3exH": "transfers"
+},
+{
+"rep": 9,
+"cov": {
+"RE-PI": 0.8609373333743487,
+"HB": 0.8205364192403921,
+"CONF": 0.925828719084533
+},
+"p10fam": {
+"RE-PI": 0.6510174418604652,
+"HB": 0.5681063122923589,
+"CONF": 0.8441352897748248
+},
+"is": {
+"RE-PI": 3.0193479939760337,
+"HB": 1.7537189710454135,
+"CONF": 2.57981507545141
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0018395908352857,
+"conf_units": 218,
+"campaign": 0.045155077507436636,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.64 CI[-0.71,1.94] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9003109623590443,
+"T3exH": "transfers"
+},
+{
+"rep": 10,
+"cov": {
+"RE-PI": 0.9208367940199335,
+"HB": 0.8580297670317052,
+"CONF": 0.8663992709486896
+},
+"p10fam": {
+"RE-PI": 0.5727782392026578,
+"HB": 0.4664451827242525,
+"CONF": 0.5
+},
+"is": {
+"RE-PI": 3.650394490794901,
+"HB": 2.769397017195346,
+"CONF": 4.143036040909316
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0008944084754585,
+"conf_units": 218,
+"campaign": 0.10336420053379038,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.06 CI[-50.00,2.09] pairs=333 reversals=138",
+"T3": "transfers",
+"T3cov": 0.9490067829457365,
+"T3exH": "transfers"
+},
+{
+"rep": 11,
+"cov": {
+"RE-PI": 0.9406944444444445,
+"HB": 0.8561181862926048,
+"CONF": 0.9436740956072353
+},
+"p10fam": {
+"RE-PI": 0.795,
+"HB": 0.5899363233665559,
+"CONF": 0.795
+},
+"is": {
+"RE-PI": 4.042142035082351,
+"HB": 2.230858362426596,
+"CONF": 3.9483039362697747
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0045987089022967,
+"conf_units": 218,
+"campaign": 0.11880262385005999,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.32 CI[0.20,7.16] pairs=333 reversals=178",
+"T3": "breaks",
+"T3cov": 0.8773713393626185,
+"T3exH": "breaks"
+},
+{
+"rep": 12,
+"cov": {
+"RE-PI": 0.977687569213732,
+"HB": 0.9592298818752308,
+"CONF": 0.9793800756736804
+},
+"p10fam": {
+"RE-PI": 0.9294642857142857,
+"HB": 0.8514285714285714,
+"CONF": 0.9294642857142857
+},
+"is": {
+"RE-PI": 1.6991009323766728,
+"HB": 1.3687706404591773,
+"CONF": 1.8008598674760776
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0021812212886254,
+"conf_units": 218,
+"campaign": 0.07834573914004467,
+"T1": "inconclusive",
+"T1x": "rd=-0.316 CI[-0.875,0.006]",
+"T2": "inconclusive",
+"T2x": "b=-0.20 CI[-50.00,2.87] pairs=333 reversals=172",
+"T3": "transfers",
+"T3cov": 0.9862903746770026,
+"T3exH": "transfers"
+},
+{
+"rep": 13,
+"cov": {
+"RE-PI": 0.9377595514950166,
+"HB": 0.8440388007054673,
+"CONF": 0.9470930232558139
+},
+"p10fam": {
+"RE-PI": 0.8214285714285714,
+"HB": 0.4183554817275748,
+"CONF": 0.8307308970099668
+},
+"is": {
+"RE-PI": 2.109369541356057,
+"HB": 1.892316841669842,
+"CONF": 2.055938853089006
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0040763106519484,
+"conf_units": 218,
+"campaign": 0.061568292818499716,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.58 CI[-50.00,4.11] pairs=333 reversals=152",
+"T3": "breaks",
+"T3cov": 0.8505225636766335,
+"T3exH": "breaks"
+},
+{
+"rep": 14,
+"cov": {
+"RE-PI": 0.8926937984496124,
+"HB": 0.8410384879619375,
+"CONF": 0.9486997046880769
+},
+"p10fam": {
+"RE-PI": 0.671201550387597,
+"HB": 0.47674418604651164,
+"CONF": 0.895
+},
+"is": {
+"RE-PI": 2.977671854019513,
+"HB": 2.4282924434106405,
+"CONF": 2.873517494099507
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.002076545168332,
+"conf_units": 218,
+"campaign": 0.16401676965208725,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.34 CI[-50.00,2.91] pairs=333 reversals=159",
+"T3": "breaks",
+"T3cov": 0.8980597083794758,
+"T3exH": "transfers"
+},
+{
+"rep": 15,
+"cov": {
+"RE-PI": 0.9466335466141669,
+"HB": 0.8608739387227761,
+"CONF": 0.9736412575366064
+},
+"p10fam": {
+"RE-PI": 0.9838888888888889,
+"HB": 0.6936046511627908,
+"CONF": 0.9904220499569337
+},
+"is": {
+"RE-PI": 2.017472609567561,
+"HB": 1.447744934801903,
+"CONF": 2.160992797711109
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0016925607916924,
+"conf_units": 218,
+"campaign": 0.10464892964239644,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.41 CI[-50.00,4.95] pairs=333 reversals=148",
+"T3": "transfers",
+"T3cov": 0.9041182170542635,
+"T3exH": "transfers"
+},
+{
+"rep": 16,
+"cov": {
+"RE-PI": 0.9513565891472868,
+"HB": 0.9068432129527089,
+"CONF": 0.9614179586563306
+},
+"p10fam": {
+"RE-PI": 0.8290697674418605,
+"HB": 0.759593023255814,
+"CONF": 0.875
+},
+"is": {
+"RE-PI": 2.1950675974457567,
+"HB": 1.681167662085168,
+"CONF": 2.2081308530841612
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0013221295319794,
+"conf_units": 218,
+"campaign": 0.09662486808382113,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.18 CI[-50.00,4.17] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 0.9350269549034084,
+"T3exH": "breaks"
+},
+{
+"rep": 17,
+"cov": {
+"RE-PI": 0.9797157622739018,
+"HB": 0.910501107419712,
+"CONF": 0.9823062015503876
+},
+"p10fam": {
+"RE-PI": 0.9735788113695091,
+"HB": 0.7948708010335918,
+"CONF": 0.9891472868217055
+},
+"is": {
+"RE-PI": 2.175899637360932,
+"HB": 1.6825457582915475,
+"CONF": 2.7619766125435055
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0028404440704506,
+"conf_units": 218,
+"campaign": 0.1341812627041891,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.29 CI[-50.00,2.13] pairs=333 reversals=181",
+"T3": "transfers",
+"T3cov": 0.9835981912144702,
+"T3exH": "transfers"
+},
+{
+"rep": 18,
+"cov": {
+"RE-PI": 0.9121894610557402,
+"HB": 0.9150775962839915,
+"CONF": 0.9054263565891473
+},
+"p10fam": {
+"RE-PI": 0.7250000000000001,
+"HB": 0.7272425249169435,
+"CONF": 0.7250000000000001
+},
+"is": {
+"RE-PI": 3.2954246780103666,
+"HB": 2.0950170741461998,
+"CONF": 3.397610842005759
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.003615095611874,
+"conf_units": 218,
+"campaign": 0.108777042750557,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.41 CI[0.02,4.27] pairs=333 reversals=161",
+"T3": "transfers",
+"T3cov": 0.9274609061748196,
+"T3exH": "transfers"
+},
+{
+"rep": 19,
+"cov": {
+"RE-PI": 0.9518793835363603,
+"HB": 0.9568661560231326,
+"CONF": 0.9773338870431892
+},
+"p10fam": {
+"RE-PI": 0.8125581395348838,
+"HB": 0.8499418604651162,
+"CONF": 0.9770099667774087
+},
+"is": {
+"RE-PI": 2.664802060024635,
+"HB": 1.8627355882952101,
+"CONF": 2.844211156093441
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0025232940786029,
+"conf_units": 218,
+"campaign": 0.12169820228367345,
+"T1": "inconclusive",
+"T1x": "rd=-0.527 CI[-1.801,0.052]",
+"T2": "inconclusive",
+"T2x": "b=1.03 CI[-0.57,4.78] pairs=333 reversals=158",
+"T3": "transfers",
+"T3cov": 0.9310634411476432,
+"T3exH": "transfers"
+},
+{
+"rep": 20,
+"cov": {
+"RE-PI": 0.936345514950166,
+"HB": 0.9162995775398877,
+"CONF": 0.9273754152823919
+},
+"p10fam": {
+"RE-PI": 0.75,
+"HB": 0.7030800110741972,
+"CONF": 0.75
+},
+"is": {
+"RE-PI": 2.6014215926993076,
+"HB": 1.8055332139174205,
+"CONF": 2.729077127817471
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0027372149024643,
+"conf_units": 218,
+"campaign": 0.10447964393349676,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.21 CI[-50.00,3.03] pairs=333 reversals=167",
+"T3": "transfers",
+"T3cov": 0.9398740310077519,
+"T3exH": "transfers"
+},
+{
+"rep": 21,
+"cov": {
+"RE-PI": 0.9366860465116279,
+"HB": 0.9369943936877076,
+"CONF": 0.9089645625692138
+},
+"p10fam": {
+"RE-PI": 0.9603488372093023,
+"HB": 0.8022286821705427,
+"CONF": 0.7270764119601328
+},
+"is": {
+"RE-PI": 9.021504470136112,
+"HB": 4.208806352186324,
+"CONF": 9.401450299373137
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0012489569429663,
+"conf_units": 218,
+"campaign": 0.3682036654651248,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.15 CI[-50.00,5.41] pairs=333 reversals=156",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 22,
+"cov": {
+"RE-PI": 0.9462693798449612,
+"HB": 0.870751148435257,
+"CONF": 0.9488210594315245
+},
+"p10fam": {
+"RE-PI": 0.9840116279069768,
+"HB": 0.7212624584717608,
+"CONF": 0.9958333333333333
+},
+"is": {
+"RE-PI": 6.403730674203547,
+"HB": 3.840845423910688,
+"CONF": 6.38118842039326
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0010672142808155,
+"conf_units": 218,
+"campaign": 0.13293674351785992,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.63 CI[-1.69,4.09] pairs=333 reversals=182",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 23,
+"cov": {
+"RE-PI": 0.9557269236290555,
+"HB": 0.9626376327878265,
+"CONF": 0.9753238946310653
+},
+"p10fam": {
+"RE-PI": 0.751485788113695,
+"HB": 0.8531104651162791,
+"CONF": 0.9356589147286822
+},
+"is": {
+"RE-PI": 1.3350874417641712,
+"HB": 1.3452414663302048,
+"CONF": 1.4115914842842596
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0031348458299447,
+"conf_units": 218,
+"campaign": 0.042190586900890725,
+"T1": "inconclusive",
+"T1x": "rd=-0.049 CI[-0.364,0.153]",
+"T2": "inconclusive",
+"T2x": "b=0.67 CI[-0.18,2.78] pairs=333 reversals=141",
+"T3": "transfers",
+"T3cov": 0.9225283935413247,
+"T3exH": "transfers"
+},
+{
+"rep": 24,
+"cov": {
+"RE-PI": 0.9195736434108527,
+"HB": 0.9056560692752553,
+"CONF": 0.9569444444444445
+},
+"p10fam": {
+"RE-PI": 0.7526162790697675,
+"HB": 0.6373546511627907,
+"CONF": 0.8761627906976744
+},
+"is": {
+"RE-PI": 2.5222228115587457,
+"HB": 1.626990467264379,
+"CONF": 2.435369433754068
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0005798429024457,
+"conf_units": 218,
+"campaign": 0.08172149298520721,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.61 CI[-0.05,4.51] pairs=333 reversals=171",
+"T3": "transfers",
+"T3cov": 0.991343669250646,
+"T3exH": "transfers"
+},
+{
+"rep": 25,
+"cov": {
+"RE-PI": 0.8880813953488372,
+"HB": 0.8915984783232844,
+"CONF": 0.8875
+},
+"p10fam": {
+"RE-PI": 0.6854651162790699,
+"HB": 0.6765826873385014,
+"CONF": 0.675
+},
+"is": {
+"RE-PI": 7.377385554316423,
+"HB": 4.325850133322589,
+"CONF": 7.546509319265366
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0013617777296993,
+"conf_units": 218,
+"campaign": 0.28545251737671656,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.63 CI[-0.63,3.06] pairs=333 reversals=154",
+"T3": "transfers",
+"T3cov": 0.970187338501292,
+"T3exH": "transfers"
+},
+{
+"rep": 26,
+"cov": {
+"RE-PI": 0.8553202288667405,
+"HB": 0.8407987008326157,
+"CONF": 0.9127906976744186
+},
+"p10fam": {
+"RE-PI": 0.45000000000000007,
+"HB": 0.46860465116279076,
+"CONF": 0.7250000000000001
+},
+"is": {
+"RE-PI": 4.249837983293466,
+"HB": 3.702861983044275,
+"CONF": 3.2241627817851737
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0038949222958862,
+"conf_units": 218,
+"campaign": 0.0978629842323941,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.40 CI[-0.17,5.94] pairs=333 reversals=162",
+"T3": "transfers",
+"T3cov": 0.9097042779213321,
+"T3exH": "breaks"
+},
+{
+"rep": 27,
+"cov": {
+"RE-PI": 0.9605481727574752,
+"HB": 0.9575559605840613,
+"CONF": 0.9748338870431894
+},
+"p10fam": {
+"RE-PI": 0.75,
+"HB": 0.845953303802141,
+"CONF": 0.9720099667774087
+},
+"is": {
+"RE-PI": 5.261678107636251,
+"HB": 4.620214366829321,
+"CONF": 5.331512839054197
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0015371038382288,
+"conf_units": 218,
+"campaign": 0.13697338923843783,
+"T1": "reverses",
+"T1x": "rd=-0.154 CI[-1.306,-0.009]",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,1.19] pairs=333 reversals=177",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 28,
+"cov": {
+"RE-PI": 0.898330282802182,
+"HB": 0.904830605799598,
+"CONF": 0.9120316537467701
+},
+"p10fam": {
+"RE-PI": 0.5928779069767441,
+"HB": 0.7351236618678479,
+"CONF": 0.8165697674418605
+},
+"is": {
+"RE-PI": 3.999875759187822,
+"HB": 3.803441526463606,
+"CONF": 3.617702514415286
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0024559394516903,
+"conf_units": 218,
+"campaign": 0.11711889816801592,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.39 CI[-1.12,3.01] pairs=333 reversals=157",
+"T3": "breaks",
+"T3cov": 0.8603258932549229,
+"T3exH": "breaks"
+},
+{
+"rep": 29,
+"cov": {
+"RE-PI": 0.9216657438169065,
+"HB": 0.889004373282474,
+"CONF": 0.9516140642303433
+},
+"p10fam": {
+"RE-PI": 0.7132475083056479,
+"HB": 0.6896802325581396,
+"CONF": 0.8751015134736065
+},
+"is": {
+"RE-PI": 2.540029419372336,
+"HB": 2.8999176250001435,
+"CONF": 2.472213523594591
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0007124242270777,
+"conf_units": 218,
+"campaign": 0.11904416270380294,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.81 CI[-0.25,7.17] pairs=333 reversals=174",
+"T3": "transfers",
+"T3cov": 0.9716309575078954,
+"T3exH": "transfers"
+},
+{
+"rep": 30,
+"cov": {
+"RE-PI": 0.9253178704729093,
+"HB": 0.9608230281776793,
+"CONF": 0.9152858783478939
+},
+"p10fam": {
+"RE-PI": 0.8443521594684386,
+"HB": 0.853470837947582,
+"CONF": 0.8285714285714285
+},
+"is": {
+"RE-PI": 3.2477689830109235,
+"HB": 1.258102092351216,
+"CONF": 3.422915290169881
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0009675369095494,
+"conf_units": 218,
+"campaign": 0.13280354098378366,
+"T1": "reverses",
+"T1x": "rd=-1.721 CI[-2.592,-0.634]",
+"T2": "inconclusive",
+"T2x": "b=0.23 CI[-50.00,3.38] pairs=333 reversals=161",
+"T3": "transfers",
+"T3cov": 0.98369939707149,
+"T3exH": "transfers"
+},
+{
+"rep": 31,
+"cov": {
+"RE-PI": 0.9270431893687707,
+"HB": 0.8960566629752676,
+"CONF": 0.9228571428571428
+},
+"p10fam": {
+"RE-PI": 0.8351495016611296,
+"HB": 0.7404983388704319,
+"CONF": 0.8314285714285714
+},
+"is": {
+"RE-PI": 4.863482531003545,
+"HB": 3.097931308241888,
+"CONF": 5.005306945496752
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.001635844604466,
+"conf_units": 218,
+"campaign": 0.24482268342669616,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.15 CI[-50.00,2.31] pairs=333 reversals=165",
+"T3": "transfers",
+"T3cov": 0.9691133720930232,
+"T3exH": "transfers"
+},
+{
+"rep": 32,
+"cov": {
+"RE-PI": 0.9209302325581395,
+"HB": 0.914500456297937,
+"CONF": 0.9209302325581395
+},
+"p10fam": {
+"RE-PI": 0.8767441860465116,
+"HB": 0.7390180878552971,
+"CONF": 0.8767441860465116
+},
+"is": {
+"RE-PI": 6.399647974642063,
+"HB": 2.0316716258782552,
+"CONF": 6.3981367000596014
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0006002316613294,
+"conf_units": 218,
+"campaign": 0.23847515462076574,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,14.29] pairs=333 reversals=162",
+"T3": "transfers",
+"T3cov": 0.9854005167958656,
+"T3exH": "transfers"
+},
+{
+"rep": 33,
+"cov": {
+"RE-PI": 0.9110653531438416,
+"HB": 0.8324890283417415,
+"CONF": 0.9702390180878553
+},
+"p10fam": {
+"RE-PI": 0.6420058139534884,
+"HB": 0.5023255813953488,
+"CONF": 0.9020284237726097
+},
+"is": {
+"RE-PI": 1.6533676034393125,
+"HB": 1.7036976587789852,
+"CONF": 1.6340353815172821
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0023487740033354,
+"conf_units": 218,
+"campaign": 0.04796262734109295,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.69 CI[-0.05,1.74] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9690514642549526,
+"T3exH": "transfers"
+},
+{
+"rep": 34,
+"cov": {
+"RE-PI": 0.8793189368770765,
+"HB": 0.8202004634756573,
+"CONF": 0.8763058324104837
+},
+"p10fam": {
+"RE-PI": 0.5476744186046512,
+"HB": 0.4465116279069768,
+"CONF": 0.5046511627906978
+},
+"is": {
+"RE-PI": 5.497595533659797,
+"HB": 5.07206642404701,
+"CONF": 5.675653760904995
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.002435819697291,
+"conf_units": 218,
+"campaign": 0.22202353877664358,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.43 CI[-0.90,2.95] pairs=333 reversals=171",
+"T3": "transfers",
+"T3cov": 0.9211170300785376,
+"T3exH": "transfers"
+},
+{
+"rep": 35,
+"cov": {
+"RE-PI": 0.9429546188630491,
+"HB": 0.9402943890734587,
+"CONF": 0.9367940199335548
+},
+"p10fam": {
+"RE-PI": 0.9500000000000001,
+"HB": 0.8451411960132892,
+"CONF": 0.9395348837209303
+},
+"is": {
+"RE-PI": 2.0229587079253886,
+"HB": 1.8343933714482958,
+"CONF": 2.0767543167457534
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0014240631906894,
+"conf_units": 218,
+"campaign": 0.09026391172254032,
+"T1": "inconclusive",
+"T1x": "rd=-0.132 CI[-1.040,0.167]",
+"T2": "inconclusive",
+"T2x": "b=1.10 CI[0.16,5.53] pairs=333 reversals=144",
+"T3": "transfers",
+"T3cov": 0.9771950366063739,
+"T3exH": "transfers"
+},
+{
+"rep": 36,
+"cov": {
+"RE-PI": 0.924066896353718,
+"HB": 0.8073134561748903,
+"CONF": 0.9482199253517083
+},
+"p10fam": {
+"RE-PI": 0.9332041343669251,
+"HB": 0.22630813953488377,
+"CONF": 0.9865633074935402
+},
+"is": {
+"RE-PI": 9.957970380378923,
+"HB": 10.036250322446147,
+"CONF": 9.282520087706557
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0019461959398663,
+"conf_units": 218,
+"campaign": 0.39449531948786404,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,9.35] pairs=333 reversals=159",
+"T3": "transfers",
+"T3cov": 0.9953703703703703,
+"T3exH": "transfers"
+},
+{
+"rep": 37,
+"cov": {
+"RE-PI": 0.9902990033222592,
+"HB": 0.9036004214347239,
+"CONF": 0.99562569213732
+},
+"p10fam": {
+"RE-PI": 0.9948837209302326,
+"HB": 0.7058139534883721,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 1.7411346116266273,
+"HB": 1.4478862040743559,
+"CONF": 2.0611973160384855
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0013109143548704,
+"conf_units": 218,
+"campaign": 0.11774246667766322,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.22 CI[0.00,3.51] pairs=333 reversals=161",
+"T3": "transfers",
+"T3cov": 0.9815963868840774,
+"T3exH": "transfers"
+},
+{
+"rep": 38,
+"cov": {
+"RE-PI": 0.9235371293220129,
+"HB": 0.8262902465034248,
+"CONF": 0.9235371293220129
+},
+"p10fam": {
+"RE-PI": 0.7959689922480621,
+"HB": 0.5313953488372093,
+"CONF": 0.7959689922480621
+},
+"is": {
+"RE-PI": 2.933130147286975,
+"HB": 3.599119999965277,
+"CONF": 2.933794272410956
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0023076104753548,
+"conf_units": 218,
+"campaign": 0.07048640746579794,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,2.95] pairs=333 reversals=153",
+"T3": "transfers",
+"T3cov": 0.9136039590254706,
+"T3exH": "transfers"
+},
+{
+"rep": 39,
+"cov": {
+"RE-PI": 0.9694040697674419,
+"HB": 0.882999492432632,
+"CONF": 0.9791424418604653
+},
+"p10fam": {
+"RE-PI": 0.9388081395348837,
+"HB": 0.5104651162790698,
+"CONF": 0.9885174418604651
+},
+"is": {
+"RE-PI": 2.158105260986036,
+"HB": 2.1661082955860422,
+"CONF": 2.2155457684297026
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0026635973688511,
+"conf_units": 218,
+"campaign": 0.1975707786751405,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.19 CI[-2.37,2.32] pairs=333 reversals=165",
+"T3": "transfers",
+"T3cov": 0.9772959732988803,
+"T3exH": "transfers"
+},
+{
+"rep": 40,
+"cov": {
+"RE-PI": 0.9803488372093024,
+"HB": 0.9030284852959272,
+"CONF": 0.9893152454780362
+},
+"p10fam": {
+"RE-PI": 0.8874418604651162,
+"HB": 0.5774224806201551,
+"CONF": 0.9876744186046511
+},
+"is": {
+"RE-PI": 2.1115010831673886,
+"HB": 1.5789965246599746,
+"CONF": 2.3012828934905256
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0021817889851425,
+"conf_units": 218,
+"campaign": 0.1572492287734229,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.25 CI[0.00,7.11] pairs=333 reversals=167",
+"T3": "transfers",
+"T3cov": 0.9297219994653835,
+"T3exH": "transfers"
+},
+{
+"rep": 41,
+"cov": {
+"RE-PI": 0.9444167589516427,
+"HB": 0.8653551433493292,
+"CONF": 0.9089585640457735
+},
+"p10fam": {
+"RE-PI": 0.8651024363233666,
+"HB": 0.6805232558139536,
+"CONF": 0.539922480620155
+},
+"is": {
+"RE-PI": 2.2710231602716453,
+"HB": 1.835421838107886,
+"CONF": 2.4154913257534476
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0020015122479167,
+"conf_units": 218,
+"campaign": 0.13181319293211313,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.01 CI[-50.00,3.00] pairs=333 reversals=156",
+"T3": "transfers",
+"T3cov": 0.9542435177759957,
+"T3exH": "transfers"
+},
+{
+"rep": 42,
+"cov": {
+"RE-PI": 0.8747612126245847,
+"HB": 0.9106107727328657,
+"CONF": 0.8895452657807308
+},
+"p10fam": {
+"RE-PI": 0.5742732558139536,
+"HB": 0.8181893687707641,
+"CONF": 0.7207848837209303
+},
+"is": {
+"RE-PI": 5.157847998645029,
+"HB": 4.607641961786542,
+"CONF": 4.439896600796204
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0035443239849284,
+"conf_units": 218,
+"campaign": 0.11470399953849346,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.13 CI[-1.72,2.31] pairs=333 reversals=155",
+"T3": "breaks",
+"T3cov": 0.8601560411654638,
+"T3exH": "breaks"
+},
+{
+"rep": 43,
+"cov": {
+"RE-PI": 0.9873546511627908,
+"HB": 0.9312545629793693,
+"CONF": 0.9685215946843855
+},
+"p10fam": {
+"RE-PI": 0.9997093023255814,
+"HB": 0.7479844961240311,
+"CONF": 0.8808139534883721
+},
+"is": {
+"RE-PI": 3.013903640872762,
+"HB": 1.6778880157361205,
+"CONF": 2.7796319552151267
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.002347211060545,
+"conf_units": 218,
+"campaign": 0.20625909189975558,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.26 CI[-50.00,2.32] pairs=333 reversals=181",
+"T3": "transfers",
+"T3cov": 0.9522504009623095,
+"T3exH": "transfers"
+},
+{
+"rep": 44,
+"cov": {
+"RE-PI": 0.9655315614617941,
+"HB": 0.9271512909642755,
+"CONF": 0.9403654485049835
+},
+"p10fam": {
+"RE-PI": 0.9229235880398671,
+"HB": 0.7901827242524916,
+"CONF": 0.8732142857142857
+},
+"is": {
+"RE-PI": 1.918670066224268,
+"HB": 1.9620992586958557,
+"CONF": 1.9223400149225314
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0016355891930753,
+"conf_units": 218,
+"campaign": 0.1306924255189887,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.20 CI[-50.00,4.61] pairs=333 reversals=146",
+"T3": "breaks",
+"T3cov": 0.89359542266519,
+"T3exH": "breaks"
+},
+{
+"rep": 45,
+"cov": {
+"RE-PI": 0.9662998338870432,
+"HB": 0.9706551720602109,
+"CONF": 0.9728820598006644
+},
+"p10fam": {
+"RE-PI": 0.9523671096345515,
+"HB": 0.8473468069398302,
+"CONF": 0.9957641196013289
+},
+"is": {
+"RE-PI": 1.6615348266307624,
+"HB": 1.1592985404366156,
+"CONF": 1.7793506644119617
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0015494102225708,
+"conf_units": 218,
+"campaign": 0.07519750312927562,
+"T1": "reverses",
+"T1x": "rd=-0.535 CI[-1.143,-0.119]",
+"T2": "inconclusive",
+"T2x": "b=2.31 CI[0.95,4.52] pairs=333 reversals=167",
+"T3": "transfers",
+"T3cov": 0.9325764427217914,
+"T3exH": "transfers"
+},
+{
+"rep": 46,
+"cov": {
+"RE-PI": 0.9180024916943521,
+"HB": 0.7531240002460933,
+"CONF": 0.9178571428571429
+},
+"p10fam": {
+"RE-PI": 0.8214285714285714,
+"HB": 0.26279069767441865,
+"CONF": 0.8214285714285714
+},
+"is": {
+"RE-PI": 3.1639716847439905,
+"HB": 3.384408988322501,
+"CONF": 3.253693990875854
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0013126302624709,
+"conf_units": 218,
+"campaign": 0.22334556421426105,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.54 CI[-0.59,4.44] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9629310344827586,
+"T3exH": "transfers"
+},
+{
+"rep": 47,
+"cov": {
+"RE-PI": 0.9583430232558138,
+"HB": 0.8613127666010417,
+"CONF": 0.99
+},
+"p10fam": {
+"RE-PI": 0.788546511627907,
+"HB": 0.5558035714285714,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 2.1813818549140214,
+"HB": 2.1885145495124863,
+"CONF": 2.423331294734943
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0033561650320848,
+"conf_units": 218,
+"campaign": 0.13573062213934317,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.91 CI[-0.35,4.75] pairs=333 reversals=152",
+"T3": "transfers",
+"T3cov": 0.9571947674418605,
+"T3exH": "breaks"
+},
+{
+"rep": 48,
+"cov": {
+"RE-PI": 0.9517857142857142,
+"HB": 0.8782816537467701,
+"CONF": 0.9517857142857142
+},
+"p10fam": {
+"RE-PI": 0.9535714285714286,
+"HB": 0.6015116279069768,
+"CONF": 0.9535714285714286
+},
+"is": {
+"RE-PI": 4.446372245720207,
+"HB": 4.0120823300660575,
+"CONF": 4.455453412376535
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0020608367894805,
+"conf_units": 218,
+"campaign": 0.2743265285973149,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.32 CI[-50.00,9.20] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 0.9354005167958657,
+"T3exH": "transfers"
+},
+{
+"rep": 49,
+"cov": {
+"RE-PI": 0.9600022558549691,
+"HB": 0.9332138114720478,
+"CONF": 0.9661461794019933
+},
+"p10fam": {
+"RE-PI": 0.7486046511627907,
+"HB": 0.7374434754521964,
+"CONF": 0.8369767441860465
+},
+"is": {
+"RE-PI": 1.9497333868947142,
+"HB": 1.361072478242415,
+"CONF": 2.0303081028675285
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0032319295951084,
+"conf_units": 218,
+"campaign": 0.07920978321300301,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.10 CI[-50.00,1.04] pairs=333 reversals=166",
+"T3": "breaks",
+"T3cov": 0.8981892520886104,
+"T3exH": "breaks"
+},
+{
+"rep": 50,
+"cov": {
+"RE-PI": 0.9825228405315615,
+"HB": 0.9175177392231655,
+"CONF": 0.96140573089701
+},
+"p10fam": {
+"RE-PI": 0.9346968438538206,
+"HB": 0.7494601328903655,
+"CONF": 0.8564285714285714
+},
+"is": {
+"RE-PI": 2.302921093401033,
+"HB": 1.6792711216077756,
+"CONF": 1.872538217425379
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0021832127301564,
+"conf_units": 218,
+"campaign": 0.16839717474102087,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.77 CI[-0.33,5.80] pairs=333 reversals=152",
+"T3": "transfers",
+"T3cov": 0.9788032945736435,
+"T3exH": "transfers"
+},
+{
+"rep": 51,
+"cov": {
+"RE-PI": 0.9846977667035807,
+"HB": 0.9497152495795909,
+"CONF": 0.9783065706902917
+},
+"p10fam": {
+"RE-PI": 0.9343207825765965,
+"HB": 0.7523671096345516,
+"CONF": 0.888828903654485
+},
+"is": {
+"RE-PI": 3.5635342196604634,
+"HB": 1.5327834883663263,
+"CONF": 3.4028816029712985
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0048528452511656,
+"conf_units": 218,
+"campaign": 0.4423090082927987,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.16 CI[-50.00,5.95] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9564922480620156,
+"T3exH": "transfers"
+},
+{
+"rep": 52,
+"cov": {
+"RE-PI": 0.9582566214470283,
+"HB": 0.9253846745416514,
+"CONF": 0.9339066537467702
+},
+"p10fam": {
+"RE-PI": 0.8817587209302326,
+"HB": 0.9013842746400886,
+"CONF": 0.7414244186046511
+},
+"is": {
+"RE-PI": 2.4428537479756955,
+"HB": 1.8005374801799583,
+"CONF": 2.4913604608946214
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0013691497267616,
+"conf_units": 218,
+"campaign": 0.13111090064359224,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.14 CI[-50.00,3.65] pairs=333 reversals=161",
+"T3": "transfers",
+"T3cov": 0.9485222868217055,
+"T3exH": "transfers"
+},
+{
+"rep": 53,
+"cov": {
+"RE-PI": 0.9780835999343752,
+"HB": 0.8991856363561791,
+"CONF": 0.9641570280136171
+},
+"p10fam": {
+"RE-PI": 0.9131044665928387,
+"HB": 0.709233111849391,
+"CONF": 0.8401624215577703
+},
+"is": {
+"RE-PI": 1.9218364696310999,
+"HB": 1.3753312103341817,
+"CONF": 1.8107439661723717
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0018543103777053,
+"conf_units": 218,
+"campaign": 0.11771408675217507,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.66 CI[-50.00,6.54] pairs=333 reversals=168",
+"T3": "transfers",
+"T3cov": 0.9832256675279932,
+"T3exH": "transfers"
+},
+{
+"rep": 54,
+"cov": {
+"RE-PI": 0.9914211886304909,
+"HB": 0.9274892077847504,
+"CONF": 0.9927542451088962
+},
+"p10fam": {
+"RE-PI": 0.9846511627906976,
+"HB": 0.8531110290800213,
+"CONF": 0.9956229235880399
+},
+"is": {
+"RE-PI": 2.5171197664189626,
+"HB": 1.7988721558861112,
+"CONF": 2.6309090652025873
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0010796755398315,
+"conf_units": 218,
+"campaign": 0.27802052512615766,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.94 CI[-1.81,3.29] pairs=333 reversals=150",
+"T3": "transfers",
+"T3cov": 0.9279438138304417,
+"T3exH": "breaks"
+},
+{
+"rep": 55,
+"cov": {
+"RE-PI": 0.9839977851605759,
+"HB": 0.8595311538698167,
+"CONF": 0.9802602436323367
+},
+"p10fam": {
+"RE-PI": 0.9795127353266888,
+"HB": 0.6279069767441862,
+"CONF": 0.9513473606496863
+},
+"is": {
+"RE-PI": 1.3065106403013274,
+"HB": 1.3524794390788142,
+"CONF": 1.267674325440697
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0016178895085917,
+"conf_units": 218,
+"campaign": 0.07021886230938677,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.03 CI[-1.73,1.78] pairs=333 reversals=148",
+"T3": "transfers",
+"T3cov": 0.9809539190353144,
+"T3exH": "transfers"
+},
+{
+"rep": 56,
+"cov": {
+"RE-PI": 0.9246096345514951,
+"HB": 0.869734680693983,
+"CONF": 0.9331644518272425
+},
+"p10fam": {
+"RE-PI": 0.8364617940199335,
+"HB": 0.6688353636028055,
+"CONF": 0.8863787375415283
+},
+"is": {
+"RE-PI": 2.2598686686878517,
+"HB": 2.7187819399431774,
+"CONF": 2.1884483081897246
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0008179816425364,
+"conf_units": 218,
+"campaign": 0.06770809940596303,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.71 CI[-0.83,3.29] pairs=333 reversals=149",
+"T3": "breaks",
+"T3cov": 0.8879968007874984,
+"T3exH": "transfers"
+},
+{
+"rep": 57,
+"cov": {
+"RE-PI": 0.9829378409417169,
+"HB": 0.9494072484721711,
+"CONF": 0.9966250358886019
+},
+"p10fam": {
+"RE-PI": 0.9950617283950617,
+"HB": 0.9174464747139165,
+"CONF": 0.9974418604651163
+},
+"is": {
+"RE-PI": 1.774466731086892,
+"HB": 1.12920512613559,
+"CONF": 2.2579325733686244
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.00066353506227,
+"conf_units": 218,
+"campaign": 0.1197279910408161,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.47 CI[0.38,3.50] pairs=333 reversals=151",
+"T3": "transfers",
+"T3cov": 0.9738372093023256,
+"T3exH": "transfers"
+},
+{
+"rep": 58,
+"cov": {
+"RE-PI": 0.8525800828514007,
+"HB": 0.9126827755219228,
+"CONF": 0.8631132849349903
+},
+"p10fam": {
+"RE-PI": 0.45000000000000007,
+"HB": 0.749967700258398,
+"CONF": 0.45000000000000007
+},
+"is": {
+"RE-PI": 3.7295650387870323,
+"HB": 2.950070739711518,
+"CONF": 3.1964175604385128
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.00318282984818,
+"conf_units": 218,
+"campaign": 0.07127230441988845,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.02 CI[-1.02,2.59] pairs=333 reversals=151",
+"T3": "breaks",
+"T3cov": 0.8210857539576466,
+"T3exH": "breaks"
+},
+{
+"rep": 59,
+"cov": {
+"RE-PI": 0.9596428571428571,
+"HB": 0.8923123538821214,
+"CONF": 0.9938953488372093
+},
+"p10fam": {
+"RE-PI": 0.9362292358803987,
+"HB": 0.7415697674418605,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 1.3284092623584645,
+"HB": 1.2002987460888894,
+"CONF": 1.9094761154543218
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0017210045294855,
+"conf_units": 218,
+"campaign": 0.05465204296010839,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.41 CI[-50.00,1.28] pairs=333 reversals=138",
+"T3": "transfers",
+"T3cov": 0.9470058652229195,
+"T3exH": "breaks"
+},
+{
+"rep": 60,
+"cov": {
+"RE-PI": 0.984375,
+"HB": 0.8646882305893934,
+"CONF": 0.9658764765596161
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.533637873754153,
+"CONF": 0.9726328903654485
+},
+"is": {
+"RE-PI": 2.9124773908895536,
+"HB": 1.8664263968202348,
+"CONF": 2.338498699853228
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0014661730311094,
+"conf_units": 218,
+"campaign": 0.30790022894275404,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.01 CI[-1.09,9.90] pairs=333 reversals=173",
+"T3": "transfers",
+"T3cov": 0.9589389534883721,
+"T3exH": "transfers"
+},
+{
+"rep": 61,
+"cov": {
+"RE-PI": 0.9725043066322137,
+"HB": 0.9394812558959845,
+"CONF": 0.9730813953488372
+},
+"p10fam": {
+"RE-PI": 0.9791946597760551,
+"HB": 0.7790697674418604,
+"CONF": 0.9840697674418604
+},
+"is": {
+"RE-PI": 2.3204595853840275,
+"HB": 1.5434044431481904,
+"CONF": 2.3286807087681654
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.001713641704963,
+"conf_units": 218,
+"campaign": 0.2108772227384931,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.17 CI[-1.57,2.95] pairs=333 reversals=154",
+"T3": "breaks",
+"T3cov": 0.8782552941875316,
+"T3exH": "breaks"
+},
+{
+"rep": 62,
+"cov": {
+"RE-PI": 0.8940712029859317,
+"HB": 0.8759473565481317,
+"CONF": 0.9409883720930232
+},
+"p10fam": {
+"RE-PI": 0.7932816537467702,
+"HB": 0.704186046511628,
+"CONF": 0.9819767441860465
+},
+"is": {
+"RE-PI": 4.982919830106104,
+"HB": 2.715663908169433,
+"CONF": 4.56946129480168
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0023557416331692,
+"conf_units": 218,
+"campaign": 0.07929733802791608,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.19 CI[-50.00,2.24] pairs=333 reversals=157",
+"T3": "breaks",
+"T3cov": 0.887939635371806,
+"T3exH": "transfers"
+},
+{
+"rep": 63,
+"cov": {
+"RE-PI": 0.9290503875968993,
+"HB": 0.8194453672942045,
+"CONF": 0.9355103359173127
+},
+"p10fam": {
+"RE-PI": 0.7340116279069767,
+"HB": 0.47500000000000003,
+"CONF": 0.7383720930232558
+},
+"is": {
+"RE-PI": 2.506147782265674,
+"HB": 2.5051475880749483,
+"CONF": 2.425962743534419
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0029428173427248,
+"conf_units": 218,
+"campaign": 0.0849137342423853,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.27 CI[-50.00,4.21] pairs=333 reversals=157",
+"T3": "breaks",
+"T3cov": 0.8961563307493541,
+"T3exH": "transfers"
+},
+{
+"rep": 64,
+"cov": {
+"RE-PI": 0.9633854230753457,
+"HB": 0.90835066240105,
+"CONF": 0.9479490176776999
+},
+"p10fam": {
+"RE-PI": 0.8535991140642303,
+"HB": 0.7494186046511628,
+"CONF": 0.7707364341085272
+},
+"is": {
+"RE-PI": 1.4074138883941931,
+"HB": 1.4144376859225107,
+"CONF": 1.3993975859108725
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0014507023588057,
+"conf_units": 218,
+"campaign": 0.03738104998568058,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.54 CI[-0.44,1.95] pairs=333 reversals=148",
+"T3": "transfers",
+"T3cov": 0.9828335359359818,
+"T3exH": "transfers"
+},
+{
+"rep": 65,
+"cov": {
+"RE-PI": 0.9845930232558139,
+"HB": 0.8845408309749396,
+"CONF": 0.9946802325581394
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.7342192691029901,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 3.066708050238533,
+"HB": 1.9120891485204534,
+"CONF": 3.626444345164823
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0019916077456676,
+"conf_units": 218,
+"campaign": 0.37246635666529904,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.79 CI[-50.00,7.07] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9779823428079242,
+"T3exH": "breaks"
+},
+{
+"rep": 66,
+"cov": {
+"RE-PI": 0.9623015873015873,
+"HB": 0.8995534432549936,
+"CONF": 0.9628829826504246
+},
+"p10fam": {
+"RE-PI": 0.8857142857142857,
+"HB": 0.6496124031007753,
+"CONF": 0.8857142857142857
+},
+"is": {
+"RE-PI": 2.602257829484846,
+"HB": 1.7134775915560563,
+"CONF": 2.6434453403920144
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0049391744785656,
+"conf_units": 218,
+"campaign": 0.1843990929908745,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.56 CI[-0.97,2.30] pairs=333 reversals=152",
+"T3": "transfers",
+"T3cov": 0.9916666666666667,
+"T3exH": "transfers"
+},
+{
+"rep": 67,
+"cov": {
+"RE-PI": 0.9442621816168328,
+"HB": 0.8511830933923958,
+"CONF": 0.8439461055740125
+},
+"p10fam": {
+"RE-PI": 0.9482142857142858,
+"HB": 0.44825581395348846,
+"CONF": 0.22500000000000003
+},
+"is": {
+"RE-PI": 2.7323376057130653,
+"HB": 3.9411751539876447,
+"CONF": 4.141532938139448
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.00125819088438,
+"conf_units": 218,
+"campaign": 0.17988926429686414,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.82 CI[-0.47,6.71] pairs=333 reversals=175",
+"T3": "transfers",
+"T3cov": 0.9169435215946843,
+"T3exH": "transfers"
+},
+{
+"rep": 68,
+"cov": {
+"RE-PI": 0.9449515503875968,
+"HB": 0.8880449684180304,
+"CONF": 0.9884219269102991
+},
+"p10fam": {
+"RE-PI": 0.7391279069767442,
+"HB": 0.7641957364341085,
+"CONF": 0.996843853820598
+},
+"is": {
+"RE-PI": 2.7663725957043703,
+"HB": 2.7218476792222397,
+"CONF": 2.9434338744775936
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0020434600346726,
+"conf_units": 218,
+"campaign": 0.14114373157602064,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.26 CI[-50.00,3.55] pairs=333 reversals=173",
+"T3": "transfers",
+"T3cov": 0.944186046511628,
+"T3exH": "transfers"
+},
+{
+"rep": 69,
+"cov": {
+"RE-PI": 0.9741509782207457,
+"HB": 0.8238433616340594,
+"CONF": 0.9879198966408269
+},
+"p10fam": {
+"RE-PI": 0.9799741602067183,
+"HB": 0.11395348837209303,
+"CONF": 0.9979328165374677
+},
+"is": {
+"RE-PI": 1.408507393204838,
+"HB": 2.038090139855401,
+"CONF": 1.4663002969244034
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.003552151788274,
+"conf_units": 218,
+"campaign": 0.05978333543377695,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.93 CI[-0.58,2.30] pairs=333 reversals=161",
+"T3": "transfers",
+"T3cov": 0.9968877404536318,
+"T3exH": "breaks"
+},
+{
+"rep": 70,
+"cov": {
+"RE-PI": 0.9384492535170829,
+"HB": 0.8295754891103728,
+"CONF": 0.94984311554079
+},
+"p10fam": {
+"RE-PI": 0.8720284237726098,
+"HB": 0.35780730897009966,
+"CONF": 0.9888888888888889
+},
+"is": {
+"RE-PI": 4.927340857777771,
+"HB": 1.8586428612774355,
+"CONF": 4.824754648661097
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0012743439497926,
+"conf_units": 218,
+"campaign": 0.18422339338602498,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.31 CI[-50.00,2.92] pairs=333 reversals=157",
+"T3": "transfers",
+"T3cov": 0.9511494252873564,
+"T3exH": "transfers"
+},
+{
+"rep": 71,
+"cov": {
+"RE-PI": 0.964609634551495,
+"HB": 0.8299251722652885,
+"CONF": 0.8981713732004429
+},
+"p10fam": {
+"RE-PI": 0.995,
+"HB": 0.4563122923588041,
+"CONF": 0.5951827242524917
+},
+"is": {
+"RE-PI": 3.3240732999084317,
+"HB": 4.537728238602614,
+"CONF": 4.179776742538258
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0010483082602168,
+"conf_units": 218,
+"campaign": 0.37511867870509447,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.09 CI[-3.65,8.06] pairs=333 reversals=145",
+"T3": "transfers",
+"T3cov": 0.9772748246585455,
+"T3exH": "transfers"
+},
+{
+"rep": 72,
+"cov": {
+"RE-PI": 0.9499192506459948,
+"HB": 0.8905292799721096,
+"CONF": 0.9270187338501291
+},
+"p10fam": {
+"RE-PI": 0.9998385012919897,
+"HB": 0.7294896640826873,
+"CONF": 0.9429263565891474
+},
+"is": {
+"RE-PI": 7.8550659167479155,
+"HB": 2.306003479801929,
+"CONF": 7.88832116712206
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.001206784495544,
+"conf_units": 218,
+"campaign": 0.1879923699615959,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.52 CI[-50.00,5.65] pairs=333 reversals=159",
+"T3": "transfers",
+"T3cov": 0.9867032730404824,
+"T3exH": "transfers"
+},
+{
+"rep": 73,
+"cov": {
+"RE-PI": 0.925254552725483,
+"HB": 0.8685024199171485,
+"CONF": 0.9418484680693983
+},
+"p10fam": {
+"RE-PI": 0.8413544358311801,
+"HB": 0.7064599483204135,
+"CONF": 0.953672942045035
+},
+"is": {
+"RE-PI": 3.890720337760409,
+"HB": 2.3723141161833428,
+"CONF": 3.578948972693092
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0025466932017315,
+"conf_units": 218,
+"campaign": 0.09993577955838906,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.12 CI[-50.00,3.38] pairs=333 reversals=147",
+"T3": "transfers",
+"T3cov": 0.9695412199154515,
+"T3exH": "transfers"
+},
+{
+"rep": 74,
+"cov": {
+"RE-PI": 0.9425000000000001,
+"HB": 0.9161320546737214,
+"CONF": 0.9425000000000001
+},
+"p10fam": {
+"RE-PI": 0.8564285714285714,
+"HB": 0.7797157622739018,
+"CONF": 0.8564285714285714
+},
+"is": {
+"RE-PI": 4.071050628433321,
+"HB": 1.7644069487783547,
+"CONF": 4.084629899993264
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0009209107714843,
+"conf_units": 218,
+"campaign": 0.27267740266083923,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.83 CI[-50.00,5.64] pairs=333 reversals=145",
+"T3": "transfers",
+"T3cov": 0.9211443337024732,
+"T3exH": "transfers"
+},
+{
+"rep": 75,
+"cov": {
+"RE-PI": 0.975218715393134,
+"HB": 0.9291611039333907,
+"CONF": 0.9695044296788483
+},
+"p10fam": {
+"RE-PI": 0.9432392026578073,
+"HB": 0.6441445182724252,
+"CONF": 0.8653654485049834
+},
+"is": {
+"RE-PI": 3.327485056107873,
+"HB": 1.3467661482574018,
+"CONF": 3.207298598610991
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0027184012115793,
+"conf_units": 218,
+"campaign": 0.16520780964080647,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.28 CI[-50.00,4.88] pairs=333 reversals=148",
+"T3": "breaks",
+"T3cov": 0.8939075509618144,
+"T3exH": "breaks"
+},
+{
+"rep": 76,
+"cov": {
+"RE-PI": 0.9875,
+"HB": 0.9396064302120506,
+"CONF": 0.9875
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.7864987080103358,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 1.891062833040324,
+"HB": 1.2050491127405234,
+"CONF": 2.287992084518465
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0024572030268797,
+"conf_units": 218,
+"campaign": 0.1015038168311059,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.50 CI[-0.44,3.71] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9746985357450474,
+"T3exH": "transfers"
+},
+{
+"rep": 77,
+"cov": {
+"RE-PI": 0.9699397071490093,
+"HB": 0.9197973063040893,
+"CONF": 0.9792414174972315
+},
+"p10fam": {
+"RE-PI": 0.9445736434108527,
+"HB": 0.7563235716336492,
+"CONF": 0.9825858250276854
+},
+"is": {
+"RE-PI": 1.748559634368857,
+"HB": 1.25209485566346,
+"CONF": 1.9608988440596267
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0019216653652345,
+"conf_units": 218,
+"campaign": 0.09445127934020184,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.24 CI[-0.01,3.00] pairs=333 reversals=164",
+"T3": "transfers",
+"T3cov": 0.9117018127456512,
+"T3exH": "breaks"
+},
+{
+"rep": 78,
+"cov": {
+"RE-PI": 0.9599552417866372,
+"HB": 0.9152123451663179,
+"CONF": 0.9561775562938355
+},
+"p10fam": {
+"RE-PI": 0.8563630490956073,
+"HB": 0.7145348837209302,
+"CONF": 0.8492709486895533
+},
+"is": {
+"RE-PI": 3.0024466123534457,
+"HB": 2.756644606910746,
+"CONF": 2.994852038739144
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.001144537962198,
+"conf_units": 218,
+"campaign": 0.11775852263657062,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.63 CI[-50.00,4.10] pairs=333 reversals=153",
+"T3": "transfers",
+"T3cov": 0.9423137381567613,
+"T3exH": "transfers"
+},
+{
+"rep": 79,
+"cov": {
+"RE-PI": 0.9875,
+"HB": 0.8989724067921742,
+"CONF": 0.9875
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.6779069767441861,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 4.352743785881652,
+"HB": 1.8173324405954787,
+"CONF": 4.405087448293218
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0022552413269472,
+"conf_units": 218,
+"campaign": 0.3198718125557731,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.92 CI[-0.16,5.71] pairs=333 reversals=192",
+"T3": "transfers",
+"T3cov": 0.9801587301587302,
+"T3exH": "transfers"
+},
+{
+"rep": 80,
+"cov": {
+"RE-PI": 0.9995431893687707,
+"HB": 0.8383881916246256,
+"CONF": 1.0
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.4848837209302326,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 1.9362756906986303,
+"HB": 2.0783569138573004,
+"CONF": 2.583434890904134
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.001272497954532,
+"conf_units": 218,
+"campaign": 0.16831391281258365,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.25 CI[-0.69,4.04] pairs=333 reversals=158",
+"T3": "transfers",
+"T3cov": 0.9876543209876543,
+"T3exH": "breaks"
+},
+{
+"rep": 81,
+"cov": {
+"RE-PI": 0.9038221873590091,
+"HB": 0.8875543455969812,
+"CONF": 0.9228923136868874
+},
+"p10fam": {
+"RE-PI": 0.7523255813953489,
+"HB": 0.6534883720930232,
+"CONF": 0.9260797342192691
+},
+"is": {
+"RE-PI": 4.463217376705513,
+"HB": 3.4751630912166136,
+"CONF": 3.97111075872364
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0021433180518438,
+"conf_units": 218,
+"campaign": 0.11253625912708543,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.41 CI[-2.44,2.29] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9428617571059431,
+"T3exH": "transfers"
+},
+{
+"rep": 82,
+"cov": {
+"RE-PI": 0.9338261351052048,
+"HB": 0.7877472981009802,
+"CONF": 0.9496156330749355
+},
+"p10fam": {
+"RE-PI": 0.7726744186046512,
+"HB": 0.2522009966777409,
+"CONF": 0.8084883720930233
+},
+"is": {
+"RE-PI": 4.236076925060454,
+"HB": 3.5745340609237437,
+"CONF": 4.1833057758192975
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0008502926210188,
+"conf_units": 218,
+"campaign": 0.12799343770632832,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.71 CI[-0.64,2.68] pairs=333 reversals=140",
+"T3": "transfers",
+"T3cov": 0.9907407407407408,
+"T3exH": "transfers"
+},
+{
+"rep": 83,
+"cov": {
+"RE-PI": 0.9434904485049834,
+"HB": 0.8400974375538329,
+"CONF": 0.9571428571428571
+},
+"p10fam": {
+"RE-PI": 0.8466777408637873,
+"HB": 0.522093023255814,
+"CONF": 0.85
+},
+"is": {
+"RE-PI": 2.875086801391428,
+"HB": 2.0656536504278398,
+"CONF": 2.8955796307149146
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.001717441221614,
+"conf_units": 218,
+"campaign": 0.06980813428627253,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.72 CI[-0.89,3.50] pairs=333 reversals=164",
+"T3": "transfers",
+"T3cov": 0.9986514857881138,
+"T3exH": "transfers"
+},
+{
+"rep": 84,
+"cov": {
+"RE-PI": 0.9141391349821582,
+"HB": 0.8570910750174316,
+"CONF": 0.9331016980435585
+},
+"p10fam": {
+"RE-PI": 0.7411821705426357,
+"HB": 0.6392441860465118,
+"CONF": 0.9101162790697676
+},
+"is": {
+"RE-PI": 2.9586826826757826,
+"HB": 2.521553450954026,
+"CONF": 2.8314292719243435
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.002295481721618,
+"conf_units": 218,
+"campaign": 0.09782990007551143,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.63 CI[-0.07,3.56] pairs=333 reversals=168",
+"T3": "transfers",
+"T3cov": 0.9168312415405439,
+"T3exH": "transfers"
+},
+{
+"rep": 85,
+"cov": {
+"RE-PI": 0.9412322351421188,
+"HB": 0.8628944670029941,
+"CONF": 0.9503289959394611
+},
+"p10fam": {
+"RE-PI": 0.8620348837209303,
+"HB": 0.5006589147286822,
+"CONF": 0.8782558139534884
+},
+"is": {
+"RE-PI": 3.041695344019046,
+"HB": 2.7105376707238507,
+"CONF": 3.0224331135642335
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0035269559230886,
+"conf_units": 218,
+"campaign": 0.0534093059608159,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.42 CI[-0.52,2.27] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9037108814240598,
+"T3exH": "breaks"
+},
+{
+"rep": 86,
+"cov": {
+"RE-PI": 0.9922685697879498,
+"HB": 0.8847314250851074,
+"CONF": 0.9848279654238956
+},
+"p10fam": {
+"RE-PI": 0.9988228538616135,
+"HB": 0.6632267441860465,
+"CONF": 0.973311184939092
+},
+"is": {
+"RE-PI": 2.0606293759389334,
+"HB": 1.4085078184070725,
+"CONF": 1.7499572207794247
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0012176909352908,
+"conf_units": 218,
+"campaign": 0.07398832437273337,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.18 CI[-0.17,6.88] pairs=333 reversals=162",
+"T3": "transfers",
+"T3cov": 0.9880952380952381,
+"T3exH": "transfers"
+},
+{
+"rep": 87,
+"cov": {
+"RE-PI": 0.9168212440014767,
+"HB": 0.7780241273942824,
+"CONF": 0.9214083200032814
+},
+"p10fam": {
+"RE-PI": 0.7747093023255813,
+"HB": 0.15016611295681065,
+"CONF": 0.7752583979328166
+},
+"is": {
+"RE-PI": 3.8649829783964456,
+"HB": 4.371546376611596,
+"CONF": 3.8142606628854656
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0030484235627637,
+"conf_units": 218,
+"campaign": 0.0873594212749623,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.14 CI[-50.00,2.13] pairs=333 reversals=167",
+"T3": "breaks",
+"T3cov": 0.8359996000984373,
+"T3exH": "breaks"
+},
+{
+"rep": 88,
+"cov": {
+"RE-PI": 0.9911129568106312,
+"HB": 0.8604628604241007,
+"CONF": 0.8944086071120955
+},
+"p10fam": {
+"RE-PI": 0.9926910299003322,
+"HB": 0.6622600590623847,
+"CONF": 0.6619186046511628
+},
+"is": {
+"RE-PI": 2.2005421473115487,
+"HB": 2.05219948084685,
+"CONF": 2.0235612939245886
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.001013719679981,
+"conf_units": 218,
+"campaign": 0.2281201188001064,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.29 CI[-1.40,4.40] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9380487879906485,
+"T3exH": "breaks"
+},
+{
+"rep": 89,
+"cov": {
+"RE-PI": 0.9458333333333332,
+"HB": 0.8679859573028178,
+"CONF": 0.907045957918051
+},
+"p10fam": {
+"RE-PI": 0.9916666666666667,
+"HB": 0.4546511627906977,
+"CONF": 0.8534883720930233
+},
+"is": {
+"RE-PI": 4.899404097661432,
+"HB": 4.052386907589525,
+"CONF": 5.116457306353847
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0021875935670805,
+"conf_units": 218,
+"campaign": 0.32071067691665867,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,7.00] pairs=333 reversals=152",
+"T3": "transfers",
+"T3cov": 0.9874461670973299,
+"T3exH": "transfers"
+},
+{
+"rep": 90,
+"cov": {
+"RE-PI": 0.9833333333333332,
+"HB": 0.8649169178868792,
+"CONF": 0.9833333333333332
+},
+"p10fam": {
+"RE-PI": 0.9916666666666667,
+"HB": 0.6372093023255814,
+"CONF": 0.9916666666666667
+},
+"is": {
+"RE-PI": 2.6541042574805633,
+"HB": 1.8246738606452824,
+"CONF": 2.7694237309215035
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0029652550958565,
+"conf_units": 218,
+"campaign": 0.1497144758207192,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.09 CI[-1.29,3.08] pairs=333 reversals=175",
+"T3": "transfers",
+"T3cov": 0.9612403100775193,
+"T3exH": "transfers"
+},
+{
+"rep": 91,
+"cov": {
+"RE-PI": 0.9680717054263566,
+"HB": 0.9606131823961281,
+"CONF": 0.957748708010336
+},
+"p10fam": {
+"RE-PI": 0.9648255813953489,
+"HB": 0.9312292358803987,
+"CONF": 0.8654974160206719
+},
+"is": {
+"RE-PI": 2.3078492928662184,
+"HB": 1.419693373055624,
+"CONF": 2.25479832808548
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0012454570541611,
+"conf_units": 218,
+"campaign": 0.2864606951316096,
+"T1": "inconclusive",
+"T1x": "rd=-0.588 CI[-1.530,0.048]",
+"T2": "inconclusive",
+"T2x": "b=0.46 CI[-1.02,3.85] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.9357127476313524,
+"T3exH": "transfers"
+},
+{
+"rep": 92,
+"cov": {
+"RE-PI": 0.9918217054263565,
+"HB": 0.8584601226364793,
+"CONF": 0.990891472868217
+},
+"p10fam": {
+"RE-PI": 0.9919767441860465,
+"HB": 0.4826411960132891,
+"CONF": 0.9916666666666667
+},
+"is": {
+"RE-PI": 1.9068518651416047,
+"HB": 1.3746872586684273,
+"CONF": 1.8435201779242973
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.003404335370876,
+"conf_units": 218,
+"campaign": 0.1463821725892982,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "over-confident",
+"T2x": "b=0.05 CI[-50.00,0.97] pairs=333 reversals=173",
+"T3": "transfers",
+"T3cov": 0.9872093023255815,
+"T3exH": "transfers"
+},
+{
+"rep": 93,
+"cov": {
+"RE-PI": 0.9342792543373939,
+"HB": 0.8782433042122963,
+"CONF": 0.9418770764119602
+},
+"p10fam": {
+"RE-PI": 0.8585548172757476,
+"HB": 0.7584625322997417,
+"CONF": 0.9428239202657807
+},
+"is": {
+"RE-PI": 4.272542995701031,
+"HB": 4.556898633399957,
+"CONF": 4.130306776955873
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0021277337192298,
+"conf_units": 218,
+"campaign": 0.07894552442424888,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.38 CI[-50.00,4.65] pairs=333 reversals=169",
+"T3": "transfers",
+"T3cov": 0.9468803832902669,
+"T3exH": "transfers"
+},
+{
+"rep": 94,
+"cov": {
+"RE-PI": 0.917024886181863,
+"HB": 0.8927757782699641,
+"CONF": 0.9477506049792872
+},
+"p10fam": {
+"RE-PI": 0.7401162790697675,
+"HB": 0.6441860465116279,
+"CONF": 0.7962403100775195
+},
+"is": {
+"RE-PI": 1.6980738385215883,
+"HB": 1.1875567787532206,
+"CONF": 1.6100497067198105
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0018605338034738,
+"conf_units": 218,
+"campaign": 0.054138219832257875,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.11 CI[-1.80,2.18] pairs=333 reversals=150",
+"T3": "transfers",
+"T3cov": 0.9521948443460072,
+"T3exH": "transfers"
+},
+{
+"rep": 95,
+"cov": {
+"RE-PI": 0.9547238372093023,
+"HB": 0.8972928202288667,
+"CONF": 0.9291735880398673
+},
+"p10fam": {
+"RE-PI": 0.75,
+"HB": 0.692857142857143,
+"CONF": 0.732765780730897
+},
+"is": {
+"RE-PI": 3.404067585946515,
+"HB": 2.486799158798478,
+"CONF": 3.4830736738705794
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0019564838392239,
+"conf_units": 218,
+"campaign": 0.2725986991904471,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.90 CI[-0.30,12.38] pairs=333 reversals=164",
+"T3": "transfers",
+"T3cov": 0.9812500000000001,
+"T3exH": "transfers"
+},
+{
+"rep": 96,
+"cov": {
+"RE-PI": 0.9484007526352487,
+"HB": 0.8315217792543376,
+"CONF": 0.9596207087486157
+},
+"p10fam": {
+"RE-PI": 0.8378322259136213,
+"HB": 0.6535299003322259,
+"CONF": 0.8464285714285714
+},
+"is": {
+"RE-PI": 2.4417744823955214,
+"HB": 1.8631592538181097,
+"CONF": 2.525314061930469
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.001578263840061,
+"conf_units": 218,
+"campaign": 0.08328551597197757,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.41 CI[-50.00,6.11] pairs=333 reversals=164",
+"T3": "breaks",
+"T3cov": 0.8778232572989991,
+"T3exH": "breaks"
+},
+{
+"rep": 97,
+"cov": {
+"RE-PI": 0.9584544573643411,
+"HB": 0.9096973565481317,
+"CONF": 0.9604997231450719
+},
+"p10fam": {
+"RE-PI": 0.8982881136950904,
+"HB": 0.7493781018005824,
+"CONF": 0.8996170173495756
+},
+"is": {
+"RE-PI": 2.6053237614882008,
+"HB": 1.2156750617435796,
+"CONF": 2.6367520653884333
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0022746191189236,
+"conf_units": 218,
+"campaign": 0.11674762316376439,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.00 CI[-0.25,18.75] pairs=333 reversals=154",
+"T3": "transfers",
+"T3cov": 0.9773148148148149,
+"T3exH": "transfers"
+},
+{
+"rep": 98,
+"cov": {
+"RE-PI": 0.9584786821705424,
+"HB": 0.9100726231491736,
+"CONF": 0.955718848693655
+},
+"p10fam": {
+"RE-PI": 0.9890503875968992,
+"HB": 0.7346589044747959,
+"CONF": 0.9655074648291703
+},
+"is": {
+"RE-PI": 2.649584363419022,
+"HB": 1.6658535548795719,
+"CONF": 2.6458154477580313
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0011420389400165,
+"conf_units": 218,
+"campaign": 0.25788744607787417,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.02 CI[-2.96,4.98] pairs=333 reversals=144",
+"T3": "transfers",
+"T3cov": 0.9961958082113122,
+"T3exH": "breaks"
+},
+{
+"rep": 99,
+"cov": {
+"RE-PI": 0.9403405315614618,
+"HB": 0.8895438302366596,
+"CONF": 0.9396285017021452
+},
+"p10fam": {
+"RE-PI": 0.8975581395348837,
+"HB": 0.6558036996021491,
+"CONF": 0.885
+},
+"is": {
+"RE-PI": 1.9353743874259028,
+"HB": 1.2951571216618725,
+"CONF": 1.9734528969055927
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0011454961099249,
+"conf_units": 218,
+"campaign": 0.08310693828028187,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.62 CI[-1.17,2.68] pairs=333 reversals=167",
+"T3": "transfers",
+"T3cov": 0.9783914728682171,
+"T3exH": "transfers"
+},
+{
+"rep": 100,
+"cov": {
+"RE-PI": 0.9086273635207744,
+"HB": 0.8860103666789714,
+"CONF": 0.9063269041466716
+},
+"p10fam": {
+"RE-PI": 0.692857142857143,
+"HB": 0.6871262458471761,
+"CONF": 0.692857142857143
+},
+"is": {
+"RE-PI": 5.0150924647694435,
+"HB": 1.999329027468864,
+"CONF": 5.105436070366356
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0010884536718887,
+"conf_units": 218,
+"campaign": 0.1224507250374402,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.34 CI[-50.00,2.09] pairs=333 reversals=159",
+"T3": "transfers",
+"T3cov": 0.9522179155900087,
+"T3exH": "breaks"
+},
+{
+"rep": 101,
+"cov": {
+"RE-PI": 0.9303571428571429,
+"HB": 0.839771492145523,
+"CONF": 0.9303755998523441
+},
+"p10fam": {
+"RE-PI": 0.8464285714285714,
+"HB": 0.47392026578073093,
+"CONF": 0.8467607973421928
+},
+"is": {
+"RE-PI": 3.6520062370844775,
+"HB": 3.0625961711478418,
+"CONF": 3.565360822721959
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0023952318822649,
+"conf_units": 218,
+"campaign": 0.1387487342031443,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.49 CI[0.15,9.65] pairs=333 reversals=153",
+"T3": "transfers",
+"T3cov": 0.9757583014048531,
+"T3exH": "breaks"
+},
+{
+"rep": 102,
+"cov": {
+"RE-PI": 0.929893769738731,
+"HB": 0.9221218879455314,
+"CONF": 0.9519912790697674
+},
+"p10fam": {
+"RE-PI": 0.7316860465116279,
+"HB": 0.6862015503875969,
+"CONF": 0.795
+},
+"is": {
+"RE-PI": 2.9483706189174153,
+"HB": 1.9533300896246388,
+"CONF": 2.91432877602181
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0050726410768798,
+"conf_units": 218,
+"campaign": 0.14452119463880087,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.33 CI[-50.00,2.02] pairs=333 reversals=172",
+"T3": "breaks",
+"T3cov": 0.8270046259170156,
+"T3exH": "breaks"
+},
+{
+"rep": 103,
+"cov": {
+"RE-PI": 0.8875,
+"HB": 0.7919373692629506,
+"CONF": 0.8875
+},
+"p10fam": {
+"RE-PI": 0.5,
+"HB": 0.2174418604651163,
+"CONF": 0.5
+},
+"is": {
+"RE-PI": 5.648990919003739,
+"HB": 5.120877630331174,
+"CONF": 5.299609160703184
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0025858177200755,
+"conf_units": 218,
+"campaign": 0.12082464654718772,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.23 CI[-50.00,3.64] pairs=333 reversals=159",
+"T3": "breaks",
+"T3cov": 0.866656642608928,
+"T3exH": "transfers"
+},
+{
+"rep": 104,
+"cov": {
+"RE-PI": 0.9360434354620402,
+"HB": 0.9599054078995938,
+"CONF": 0.9729041056560437
+},
+"p10fam": {
+"RE-PI": 0.8262273901808785,
+"HB": 0.8560908084163898,
+"CONF": 0.8762273901808785
+},
+"is": {
+"RE-PI": 1.5713015891207198,
+"HB": 1.1234334260944325,
+"CONF": 1.630834300605526
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0021294240156688,
+"conf_units": 218,
+"campaign": 0.07149088675749182,
+"T1": "reverses",
+"T1x": "rd=-0.452 CI[-0.836,-0.144]",
+"T2": "inconclusive",
+"T2x": "b=0.66 CI[-0.40,2.73] pairs=333 reversals=166",
+"T3": "breaks",
+"T3cov": 0.8553644089730698,
+"T3exH": "transfers"
+},
+{
+"rep": 105,
+"cov": {
+"RE-PI": 0.9916666666666666,
+"HB": 0.897389834809893,
+"CONF": 0.9916666666666666
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.6952906976744186,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 1.79624820944111,
+"HB": 1.9169327998940016,
+"CONF": 1.7945217700849394
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0024827798798417,
+"conf_units": 218,
+"campaign": 0.05175877948185658,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.90 CI[-0.57,2.69] pairs=333 reversals=162",
+"T3": "transfers",
+"T3cov": 0.999177125630614,
+"T3exH": "transfers"
+},
+{
+"rep": 106,
+"cov": {
+"RE-PI": 0.8627035396415241,
+"HB": 0.8098432180796522,
+"CONF": 0.8889760469217833
+},
+"p10fam": {
+"RE-PI": 0.45000000000000007,
+"HB": 0.46308139534883724,
+"CONF": 0.4971760797342193
+},
+"is": {
+"RE-PI": 5.613659829484454,
+"HB": 3.983769429328993,
+"CONF": 5.093264569375138
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0022376780464386,
+"conf_units": 218,
+"campaign": 0.11282940668301629,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.68 CI[-0.61,4.05] pairs=333 reversals=165",
+"T3": "breaks",
+"T3cov": 0.8124307862679956,
+"T3exH": "transfers"
+},
+{
+"rep": 107,
+"cov": {
+"RE-PI": 0.9228855204872646,
+"HB": 0.9117433657356138,
+"CONF": 0.9427510151347361
+},
+"p10fam": {
+"RE-PI": 0.6984011627906977,
+"HB": 0.7250000000000001,
+"CONF": 0.7929401993355482
+},
+"is": {
+"RE-PI": 1.5032755665238184,
+"HB": 1.2901094562102988,
+"CONF": 1.4738015702719074
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0026427901640633,
+"conf_units": 218,
+"campaign": 0.04522045387875189,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.72 CI[-0.97,2.23] pairs=333 reversals=143",
+"T3": "transfers",
+"T3cov": 0.9215815178650985,
+"T3exH": "transfers"
+},
+{
+"rep": 108,
+"cov": {
+"RE-PI": 0.9375,
+"HB": 0.773423195828719,
+"CONF": 0.8244545957918051
+},
+"p10fam": {
+"RE-PI": 0.9750000000000001,
+"HB": 0.0,
+"CONF": 0.0
+},
+"is": {
+"RE-PI": 13.185735586946787,
+"HB": 6.532064442383062,
+"CONF": 14.632214394729028
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0035261590905158,
+"conf_units": 218,
+"campaign": 0.6275772966977731,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.94 CI[-1.89,5.62] pairs=333 reversals=167",
+"T3": "transfers",
+"T3cov": 0.9906869078380707,
+"T3exH": "breaks"
+},
+{
+"rep": 109,
+"cov": {
+"RE-PI": 0.9367700258397933,
+"HB": 0.91409608147738,
+"CONF": 0.9489793281653747
+},
+"p10fam": {
+"RE-PI": 0.7346511627906976,
+"HB": 0.6705048244534679,
+"CONF": 0.795
+},
+"is": {
+"RE-PI": 3.228672891896429,
+"HB": 1.5424372284577672,
+"CONF": 3.2192564739515026
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0022747356210568,
+"conf_units": 218,
+"campaign": 0.09509569447547633,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.17 CI[-50.00,4.13] pairs=333 reversals=164",
+"T3": "transfers",
+"T3cov": 0.900873118411878,
+"T3exH": "breaks"
+},
+{
+"rep": 110,
+"cov": {
+"RE-PI": 0.95,
+"HB": 0.8558867560805545,
+"CONF": 0.9501661129568106
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.6818106312292359,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 5.048440051596508,
+"HB": 5.701833826441774,
+"CONF": 5.035496001530691
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0016671410282127,
+"conf_units": 218,
+"campaign": 0.048669523509446116,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,3.00] pairs=333 reversals=167",
+"T3": "transfers",
+"T3cov": 0.9186046511627907,
+"T3exH": "transfers"
+},
+{
+"rep": 111,
+"cov": {
+"RE-PI": 0.9737112403100776,
+"HB": 0.90668476477585,
+"CONF": 0.9394822812846069
+},
+"p10fam": {
+"RE-PI": 0.932906976744186,
+"HB": 0.728313953488372,
+"CONF": 0.7602676264304171
+},
+"is": {
+"RE-PI": 2.8244565696058723,
+"HB": 1.781934644957565,
+"CONF": 2.6808004245851924
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0012503452333286,
+"conf_units": 218,
+"campaign": 0.15852018734498163,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.24 CI[-50.00,5.52] pairs=333 reversals=179",
+"T3": "transfers",
+"T3cov": 0.9930555555555555,
+"T3exH": "transfers"
+},
+{
+"rep": 112,
+"cov": {
+"RE-PI": 0.9707848837209301,
+"HB": 0.9574112526147409,
+"CONF": 0.9604005167958656
+},
+"p10fam": {
+"RE-PI": 0.9811046511627908,
+"HB": 0.7924418604651162,
+"CONF": 0.9494186046511628
+},
+"is": {
+"RE-PI": 2.8466837246291012,
+"HB": 1.3161934107268183,
+"CONF": 2.762012886083871
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0018862868774692,
+"conf_units": 218,
+"campaign": 0.24004582436282867,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.16 CI[-50.00,5.06] pairs=333 reversals=159",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 113,
+"cov": {
+"RE-PI": 0.943391472868217,
+"HB": 0.9111361690455683,
+"CONF": 0.9434237726098191
+},
+"p10fam": {
+"RE-PI": 0.795,
+"HB": 0.7435954226651901,
+"CONF": 0.795
+},
+"is": {
+"RE-PI": 1.611591517734589,
+"HB": 1.4281940113720257,
+"CONF": 1.6113635409371334
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0014201933489586,
+"conf_units": 218,
+"campaign": 0.044571050204717313,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.72 CI[0.23,2.79] pairs=333 reversals=156",
+"T3": "transfers",
+"T3cov": 0.9452273286575612,
+"T3exH": "breaks"
+},
+{
+"rep": 114,
+"cov": {
+"RE-PI": 0.9189484126984127,
+"HB": 0.8999562671752595,
+"CONF": 0.9223883351790327
+},
+"p10fam": {
+"RE-PI": 0.8527131782945736,
+"HB": 0.7158822443706165,
+"CONF": 0.8697535991140642
+},
+"is": {
+"RE-PI": 2.3007098440982565,
+"HB": 1.8574900268356533,
+"CONF": 2.2519788164053667
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.00341902774001,
+"conf_units": 218,
+"campaign": 0.09040525126751842,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.55 CI[-0.55,2.65] pairs=333 reversals=155",
+"T3": "transfers",
+"T3cov": 0.9940649224806202,
+"T3exH": "transfers"
+},
+{
+"rep": 115,
+"cov": {
+"RE-PI": 0.8637053443254994,
+"HB": 0.7638227000533202,
+"CONF": 0.8680740125507567
+},
+"p10fam": {
+"RE-PI": 0.45000000000000007,
+"HB": 0.0,
+"CONF": 0.45000000000000007
+},
+"is": {
+"RE-PI": 9.016174862875234,
+"HB": 10.430237731445164,
+"CONF": 7.155060733273824
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.003448036435322,
+"conf_units": 218,
+"campaign": 0.12089310135266566,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "over-confident",
+"T2x": "b=-0.61 CI[-6.37,0.87] pairs=333 reversals=153",
+"T3": "transfers",
+"T3cov": 0.9048615751878583,
+"T3exH": "transfers"
+},
+{
+"rep": 116,
+"cov": {
+"RE-PI": 0.9384946013289037,
+"HB": 0.8662674059718632,
+"CONF": 0.91140665374677
+},
+"p10fam": {
+"RE-PI": 0.8243313953488373,
+"HB": 0.7125,
+"CONF": 0.7713081395348838
+},
+"is": {
+"RE-PI": 4.374112849863568,
+"HB": 4.626952177619023,
+"CONF": 4.697638498764409
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0021037135276736,
+"conf_units": 218,
+"campaign": 0.08598483334014448,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.53 CI[-50.00,3.32] pairs=333 reversals=164",
+"T3": "breaks",
+"T3cov": 0.8891657438169066,
+"T3exH": "transfers"
+},
+{
+"rep": 117,
+"cov": {
+"RE-PI": 0.8530361757105943,
+"HB": 0.8197204277921332,
+"CONF": 0.964338009105451
+},
+"p10fam": {
+"RE-PI": 0.4751384274640089,
+"HB": 0.5,
+"CONF": 0.8946105574012552
+},
+"is": {
+"RE-PI": 4.2200394500593585,
+"HB": 4.25391053186462,
+"CONF": 3.7933774559206377
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0007390248983294,
+"conf_units": 218,
+"campaign": 0.0545088139492305,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "over-confident",
+"T2x": "b=-0.30 CI[-50.00,0.94] pairs=333 reversals=147",
+"T3": "breaks",
+"T3cov": 0.8756304018533368,
+"T3exH": "transfers"
+},
+{
+"rep": 118,
+"cov": {
+"RE-PI": 0.9652154854189738,
+"HB": 0.9070041092449038,
+"CONF": 0.9626914913252123
+},
+"p10fam": {
+"RE-PI": 0.967732558139535,
+"HB": 0.7602470930232559,
+"CONF": 0.962749169435216
+},
+"is": {
+"RE-PI": 1.7996343017947107,
+"HB": 1.327893948425754,
+"CONF": 1.7728800659068003
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0013651078189136,
+"conf_units": 218,
+"campaign": 0.08167096582877145,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.80 CI[-0.87,4.99] pairs=333 reversals=146",
+"T3": "breaks",
+"T3cov": 0.8923995366657757,
+"T3exH": "breaks"
+},
+{
+"rep": 119,
+"cov": {
+"RE-PI": 0.9916666666666666,
+"HB": 0.8412403228948773,
+"CONF": 0.9702450166112957
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.47254983388704325,
+"CONF": 0.9741279069767442
+},
+"is": {
+"RE-PI": 4.8683797109008555,
+"HB": 2.91443215919572,
+"CONF": 2.5823417588103363
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0009652878813775,
+"conf_units": 218,
+"campaign": 0.01107927772921035,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,2.27] pairs=333 reversals=163",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 120,
+"cov": {
+"RE-PI": 0.92734426910299,
+"HB": 0.8912349780566835,
+"CONF": 0.9811607142857142
+},
+"p10fam": {
+"RE-PI": 0.8084468438538206,
+"HB": 0.6964784053156147,
+"CONF": 0.9257142857142857
+},
+"is": {
+"RE-PI": 4.267770030175264,
+"HB": 5.490181184991843,
+"CONF": 4.263979899539993
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0025844341133368,
+"conf_units": 218,
+"campaign": 0.44856436880165573,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.23 CI[-50.00,2.38] pairs=333 reversals=140",
+"T3": "transfers",
+"T3cov": 0.9659710686600222,
+"T3exH": "transfers"
+},
+{
+"rep": 121,
+"cov": {
+"RE-PI": 0.8992907899593945,
+"HB": 0.7873422695951765,
+"CONF": 0.9283960871170173
+},
+"p10fam": {
+"RE-PI": 0.7143272425249169,
+"HB": 0.0,
+"CONF": 0.8786544850498339
+},
+"is": {
+"RE-PI": 3.200624523769818,
+"HB": 5.027406667817997,
+"CONF": 2.9699667194911
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0016992259113093,
+"conf_units": 218,
+"campaign": 0.11583542799934388,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.39 CI[-2.98,1.83] pairs=333 reversals=168",
+"T3": "breaks",
+"T3cov": 0.8584170050449121,
+"T3exH": "breaks"
+},
+{
+"rep": 122,
+"cov": {
+"RE-PI": 0.9192543373938722,
+"HB": 0.900766836881178,
+"CONF": 0.9482779623477299
+},
+"p10fam": {
+"RE-PI": 0.7703322259136214,
+"HB": 0.7867109634551495,
+"CONF": 0.7812403100775195
+},
+"is": {
+"RE-PI": 2.7464127365823963,
+"HB": 1.468310109127279,
+"CONF": 2.670610847609591
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0020157599422477,
+"conf_units": 218,
+"campaign": 0.10060699346603254,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.08 CI[-1.38,2.70] pairs=333 reversals=166",
+"T3": "transfers",
+"T3cov": 0.9477421738097359,
+"T3exH": "transfers"
+},
+{
+"rep": 123,
+"cov": {
+"RE-PI": 0.9661129568106313,
+"HB": 0.8898329129239982,
+"CONF": 0.9928571428571429
+},
+"p10fam": {
+"RE-PI": 0.9857142857142858,
+"HB": 0.6495478036175711,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 1.3727399289629403,
+"HB": 1.1151730076917659,
+"CONF": 1.671101547519367
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0025783652032383,
+"conf_units": 218,
+"campaign": 0.05138044457914986,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=2.49 CI[0.94,5.65] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 0.953294573643411,
+"T3exH": "transfers"
+},
+{
+"rep": 124,
+"cov": {
+"RE-PI": 0.8465578729338418,
+"HB": 0.7770208358968048,
+"CONF": 0.9166482096714657
+},
+"p10fam": {
+"RE-PI": 0.4714470284237726,
+"HB": 0.44447674418604655,
+"CONF": 0.8214285714285714
+},
+"is": {
+"RE-PI": 4.358827658219305,
+"HB": 4.207673408376914,
+"CONF": 3.770584464384073
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0013231066634483,
+"conf_units": 218,
+"campaign": 0.04958666816032811,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.20 CI[-50.00,2.52] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 0.9202601676121457,
+"T3exH": "breaks"
+},
+{
+"rep": 125,
+"cov": {
+"RE-PI": 0.9482142857142858,
+"HB": 0.9139935810672245,
+"CONF": 0.9482142857142858
+},
+"p10fam": {
+"RE-PI": 0.9964285714285714,
+"HB": 0.7897674418604652,
+"CONF": 0.9964285714285714
+},
+"is": {
+"RE-PI": 3.644723887612912,
+"HB": 2.4861323464885796,
+"CONF": 3.735243469855688
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0007764910994994,
+"conf_units": 218,
+"campaign": 0.30404476969855165,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.11 CI[-2.17,6.51] pairs=333 reversals=163",
+"T3": "transfers",
+"T3cov": 0.9892526455026455,
+"T3exH": "transfers"
+},
+{
+"rep": 126,
+"cov": {
+"RE-PI": 0.9749246339362619,
+"HB": 0.9201038718674377,
+"CONF": 0.9977749066896354
+},
+"p10fam": {
+"RE-PI": 0.9039836347975883,
+"HB": 0.7652823920265781,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 2.2226312149848018,
+"HB": 1.3975579439356225,
+"CONF": 3.1666860765013576
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.003619465673798,
+"conf_units": 218,
+"campaign": 0.1827427269529387,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.79 CI[-0.23,9.64] pairs=333 reversals=162",
+"T3": "transfers",
+"T3cov": 0.9380463111467523,
+"T3exH": "breaks"
+},
+{
+"rep": 127,
+"cov": {
+"RE-PI": 0.9859414092941226,
+"HB": 0.9629950576268405,
+"CONF": 0.9866612321069684
+},
+"p10fam": {
+"RE-PI": 0.9897953324309914,
+"HB": 0.8806201550387597,
+"CONF": 0.9980271522907183
+},
+"is": {
+"RE-PI": 1.8933359209748057,
+"HB": 1.1436416363738873,
+"CONF": 1.9763430086636453
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0009646131973269,
+"conf_units": 218,
+"campaign": 0.13213077137136967,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.27 CI[0.19,3.01] pairs=333 reversals=172",
+"T3": "transfers",
+"T3cov": 0.9638888888888889,
+"T3exH": "transfers"
+},
+{
+"rep": 128,
+"cov": {
+"RE-PI": 0.9350617283950617,
+"HB": 0.9203657304868547,
+"CONF": 0.9840281366637955
+},
+"p10fam": {
+"RE-PI": 0.7700000000000001,
+"HB": 0.7416630778064887,
+"CONF": 0.9425064599483205
+},
+"is": {
+"RE-PI": 3.7413654010687254,
+"HB": 3.760770098733258,
+"CONF": 3.632398674397842
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.002033849439021,
+"conf_units": 218,
+"campaign": 0.24259069892686708,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.09 CI[-1.47,3.37] pairs=333 reversals=162",
+"T3": "transfers",
+"T3cov": 0.9986541774332472,
+"T3exH": "transfers"
+},
+{
+"rep": 129,
+"cov": {
+"RE-PI": 0.8611906299987696,
+"HB": 0.8439838270579549,
+"CONF": 0.98828165374677
+},
+"p10fam": {
+"RE-PI": 0.47558139534883725,
+"HB": 0.6043189368770765,
+"CONF": 0.9431524547803618
+},
+"is": {
+"RE-PI": 1.9862094193462447,
+"HB": 1.6470439904843193,
+"CONF": 1.7983357379420863
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0015965210661852,
+"conf_units": 218,
+"campaign": 0.07120460996003924,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.86 CI[-0.24,3.13] pairs=333 reversals=161",
+"T3": "transfers",
+"T3cov": 0.9923054837783519,
+"T3exH": "transfers"
+},
+{
+"rep": 130,
+"cov": {
+"RE-PI": 0.8899759033673762,
+"HB": 0.871984947295025,
+"CONF": 0.9104188199827735
+},
+"p10fam": {
+"RE-PI": 0.7646179401993356,
+"HB": 0.7257705795496494,
+"CONF": 0.7700000000000001
+},
+"is": {
+"RE-PI": 4.102145399097268,
+"HB": 3.400028464674463,
+"CONF": 3.7691297008177385
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0020496315389922,
+"conf_units": 218,
+"campaign": 0.15147142357276477,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.43 CI[-0.90,2.69] pairs=333 reversals=170",
+"T3": "breaks",
+"T3cov": 0.842469545957918,
+"T3exH": "breaks"
+},
+{
+"rep": 131,
+"cov": {
+"RE-PI": 0.9637158545588779,
+"HB": 0.8308867560805547,
+"CONF": 0.9802602436323367
+},
+"p10fam": {
+"RE-PI": 0.917483388704319,
+"HB": 0.4951827242524917,
+"CONF": 0.9857142857142858
+},
+"is": {
+"RE-PI": 3.4067540415938176,
+"HB": 1.598641021459898,
+"CONF": 3.993716794397387
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0027304788969311,
+"conf_units": 218,
+"campaign": 0.24511793497474121,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.82 CI[-1.71,2.67] pairs=333 reversals=156",
+"T3": "breaks",
+"T3cov": 0.8884874492432632,
+"T3exH": "transfers"
+},
+{
+"rep": 132,
+"cov": {
+"RE-PI": 0.975266703580657,
+"HB": 0.9011892585414873,
+"CONF": 0.9797434477667035
+},
+"p10fam": {
+"RE-PI": 0.940016611295681,
+"HB": 0.6554909560723514,
+"CONF": 0.9746677740863787
+},
+"is": {
+"RE-PI": 2.1721751609835502,
+"HB": 1.607560569575997,
+"CONF": 2.4331890951912456
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0012384342293819,
+"conf_units": 218,
+"campaign": 0.13465311923539577,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.13 CI[-50.00,2.02] pairs=333 reversals=168",
+"T3": "transfers",
+"T3cov": 0.964130060292851,
+"T3exH": "transfers"
+},
+{
+"rep": 133,
+"cov": {
+"RE-PI": 0.9779613223411673,
+"HB": 0.9393895348837209,
+"CONF": 0.9816342643862024
+},
+"p10fam": {
+"RE-PI": 0.9097822074566261,
+"HB": 0.8390365448504983,
+"CONF": 0.9150978220745664
+},
+"is": {
+"RE-PI": 1.6948984121333102,
+"HB": 1.365716330849573,
+"CONF": 1.746460542119711
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0015655504490124,
+"conf_units": 218,
+"campaign": 0.07493901270553373,
+"T1": "inconclusive",
+"T1x": "rd=-0.279 CI[-1.132,0.075]",
+"T2": "inconclusive",
+"T2x": "b=0.24 CI[-50.00,4.12] pairs=333 reversals=171",
+"T3": "transfers",
+"T3cov": 0.9635497416020672,
+"T3exH": "transfers"
+},
+{
+"rep": 134,
+"cov": {
+"RE-PI": 0.9601227390180878,
+"HB": 0.8351864412862475,
+"CONF": 0.983845514950166
+},
+"p10fam": {
+"RE-PI": 0.9322093023255814,
+"HB": 0.5225913621262459,
+"CONF": 0.9926910299003322
+},
+"is": {
+"RE-PI": 3.5163445285639683,
+"HB": 2.2451808252677137,
+"CONF": 3.7339684622624594
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.000821893768316,
+"conf_units": 218,
+"campaign": 0.24508334436538823,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.67 CI[-1.32,3.90] pairs=333 reversals=167",
+"T3": "transfers",
+"T3cov": 0.9365546942291129,
+"T3exH": "breaks"
+},
+{
+"rep": 135,
+"cov": {
+"RE-PI": 0.9951019748984866,
+"HB": 0.9357609921660309,
+"CONF": 0.9996262458471762
+},
+"p10fam": {
+"RE-PI": 0.9982142857142857,
+"HB": 0.9025029736270046,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 1.5544031242155634,
+"HB": 1.2678182025418636,
+"CONF": 1.9301401144386428
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0027742385334055,
+"conf_units": 218,
+"campaign": 0.10606928315002037,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.07 CI[-1.25,3.82] pairs=333 reversals=147",
+"T3": "transfers",
+"T3cov": 0.9607968383379369,
+"T3exH": "transfers"
+},
+{
+"rep": 136,
+"cov": {
+"RE-PI": 0.9617928663713547,
+"HB": 0.9103738566916861,
+"CONF": 0.987938353636028
+},
+"p10fam": {
+"RE-PI": 0.8857142857142857,
+"HB": 0.8086563307493541,
+"CONF": 0.9846622369878183
+},
+"is": {
+"RE-PI": 2.055556856919425,
+"HB": 1.337489236819421,
+"CONF": 2.481910401238355
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0026858873376758,
+"conf_units": 218,
+"campaign": 0.10509256324190697,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.61 CI[-0.28,4.55] pairs=333 reversals=152",
+"T3": "transfers",
+"T3cov": 0.9531492248062016,
+"T3exH": "transfers"
+},
+{
+"rep": 137,
+"cov": {
+"RE-PI": 0.9425096386530495,
+"HB": 0.8893896374225833,
+"CONF": 0.9352274311964234
+},
+"p10fam": {
+"RE-PI": 0.7522425249169435,
+"HB": 0.7250000000000001,
+"CONF": 0.7464285714285714
+},
+"is": {
+"RE-PI": 2.6803235624022905,
+"HB": 2.4081909222903737,
+"CONF": 2.7174958126131683
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0031748335947772,
+"conf_units": 218,
+"campaign": 0.08778698055773751,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.14 CI[-0.77,4.06] pairs=333 reversals=169",
+"T3": "transfers",
+"T3cov": 0.9644738730979041,
+"T3exH": "transfers"
+},
+{
+"rep": 138,
+"cov": {
+"RE-PI": 0.8812188538205981,
+"HB": 0.8342249471924859,
+"CONF": 0.8741694352159468
+},
+"p10fam": {
+"RE-PI": 0.4838662790697675,
+"HB": 0.5025193798449612,
+"CONF": 0.46976744186046515
+},
+"is": {
+"RE-PI": 3.3498067424325306,
+"HB": 3.401577528997349,
+"CONF": 3.7496620193483485
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.001309433644562,
+"conf_units": 218,
+"campaign": 0.12953537283883862,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.74 CI[-1.24,3.98] pairs=333 reversals=163",
+"T3": "transfers",
+"T3cov": 0.9405281007751937,
+"T3exH": "transfers"
+},
+{
+"rep": 139,
+"cov": {
+"RE-PI": 0.9683817829457364,
+"HB": 0.8598281961363355,
+"CONF": 0.965687984496124
+},
+"p10fam": {
+"RE-PI": 0.8935465116279071,
+"HB": 0.5012458471760798,
+"CONF": 0.8873837209302327
+},
+"is": {
+"RE-PI": 2.450685508907846,
+"HB": 2.0388018209339864,
+"CONF": 2.4420687164294526
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0033533075392886,
+"conf_units": 218,
+"campaign": 0.17191889989995474,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.09 CI[-50.00,3.83] pairs=333 reversals=145",
+"T3": "transfers",
+"T3cov": 0.9702662934252082,
+"T3exH": "breaks"
+},
+{
+"rep": 140,
+"cov": {
+"RE-PI": 0.9751204831631188,
+"HB": 0.9290455426356591,
+"CONF": 0.9833358968048891
+},
+"p10fam": {
+"RE-PI": 0.9596253229974161,
+"HB": 0.8785091362126246,
+"CONF": 0.9704780361757106
+},
+"is": {
+"RE-PI": 1.5447197532433854,
+"HB": 1.7064477991764835,
+"CONF": 1.572899752454535
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0018734401561364,
+"conf_units": 218,
+"campaign": 0.0959065343810943,
+"T1": "inconclusive",
+"T1x": "rd=0.078 CI[-0.841,0.484]",
+"T2": "inconclusive",
+"T2x": "b=0.68 CI[-50.00,4.11] pairs=333 reversals=143",
+"T3": "breaks",
+"T3cov": 0.8959997539067307,
+"T3exH": "transfers"
+},
+{
+"rep": 141,
+"cov": {
+"RE-PI": 0.9633577375825437,
+"HB": 0.9060670194003528,
+"CONF": 0.9676495016611296
+},
+"p10fam": {
+"RE-PI": 0.9764857881136951,
+"HB": 0.5920265780730898,
+"CONF": 0.9852990033222592
+},
+"is": {
+"RE-PI": 4.109987882216701,
+"HB": 2.132138173409055,
+"CONF": 4.159384437351796
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0019561425984593,
+"conf_units": 218,
+"campaign": 0.13015294138066236,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.52 CI[-50.00,3.55] pairs=333 reversals=157",
+"T3": "breaks",
+"T3cov": 0.8947914359542266,
+"T3exH": "breaks"
+},
+{
+"rep": 142,
+"cov": {
+"RE-PI": 0.9292220376522703,
+"HB": 0.9208619929453263,
+"CONF": 0.9097009966777408
+},
+"p10fam": {
+"RE-PI": 0.9492524916943522,
+"HB": 0.7470182724252492,
+"CONF": 0.7571428571428571
+},
+"is": {
+"RE-PI": 4.385827239140544,
+"HB": 2.155422899854151,
+"CONF": 4.679078844012761
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0016820114982201,
+"conf_units": 218,
+"campaign": 0.17187869176323223,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.34 CI[-50.00,2.33] pairs=333 reversals=166",
+"T3": "transfers",
+"T3cov": 0.9922443706164636,
+"T3exH": "transfers"
+},
+{
+"rep": 143,
+"cov": {
+"RE-PI": 0.9618230384315656,
+"HB": 0.9105803186907838,
+"CONF": 0.9911467946351668
+},
+"p10fam": {
+"RE-PI": 0.8602436323366556,
+"HB": 0.7691860465116279,
+"CONF": 0.9749354005167958
+},
+"is": {
+"RE-PI": 1.0432486683728677,
+"HB": 0.9337646100192822,
+"CONF": 1.1441526899428023
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0014915981754737,
+"conf_units": 218,
+"campaign": 0.04050907656554733,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "over-confident",
+"T2x": "b=-0.00 CI[-0.80,0.80] pairs=333 reversals=150",
+"T3": "transfers",
+"T3cov": 0.9192596181452771,
+"T3exH": "transfers"
+},
+{
+"rep": 144,
+"cov": {
+"RE-PI": 0.98406007751938,
+"HB": 0.9307282309995488,
+"CONF": 0.891389811738649
+},
+"p10fam": {
+"RE-PI": 0.9875,
+"HB": 0.7895348837209302,
+"CONF": 0.707890365448505
+},
+"is": {
+"RE-PI": 2.6543477703343292,
+"HB": 1.4645954269797903,
+"CONF": 2.6642520395853153
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0031988844872994,
+"conf_units": 218,
+"campaign": 0.2495490906748245,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.13 CI[-50.00,4.46] pairs=333 reversals=168",
+"T3": "transfers",
+"T3cov": 0.9714327613786313,
+"T3exH": "breaks"
+},
+{
+"rep": 145,
+"cov": {
+"RE-PI": 0.943031330749354,
+"HB": 0.9034192352651654,
+"CONF": 0.949358850129199
+},
+"p10fam": {
+"RE-PI": 0.9443313953488373,
+"HB": 0.6816029900332226,
+"CONF": 0.9965988372093023
+},
+"is": {
+"RE-PI": 1.6772304160801212,
+"HB": 1.1809754112684743,
+"CONF": 1.6878941253834718
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.001899387394322,
+"conf_units": 218,
+"campaign": 0.07650468713176244,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "under-confident",
+"T2x": "b=2.56 CI[1.16,6.75] pairs=333 reversals=172",
+"T3": "transfers",
+"T3cov": 0.9687257751937984,
+"T3exH": "transfers"
+},
+{
+"rep": 146,
+"cov": {
+"RE-PI": 0.9367842787416432,
+"HB": 0.8841369303966203,
+"CONF": 0.946188630490956
+},
+"p10fam": {
+"RE-PI": 0.9625968992248062,
+"HB": 0.7530915466961979,
+"CONF": 0.9923772609819121
+},
+"is": {
+"RE-PI": 2.43556291409594,
+"HB": 1.356580340896224,
+"CONF": 2.412470520426641
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.001467350758325,
+"conf_units": 218,
+"campaign": 0.07932999878057723,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.94 CI[0.05,2.22] pairs=333 reversals=153",
+"T3": "transfers",
+"T3cov": 0.9615966838931955,
+"T3exH": "transfers"
+},
+{
+"rep": 147,
+"cov": {
+"RE-PI": 0.9652013863254174,
+"HB": 0.8877270210409746,
+"CONF": 0.9624958984455109
+},
+"p10fam": {
+"RE-PI": 0.9379106681432263,
+"HB": 0.7482558139534884,
+"CONF": 0.9295773348098929
+},
+"is": {
+"RE-PI": 3.6518295285430695,
+"HB": 2.4341114368099555,
+"CONF": 3.575339110150631
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0016192488198552,
+"conf_units": 218,
+"campaign": 0.19563688394736814,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.04 CI[-50.00,3.40] pairs=333 reversals=165",
+"T3": "transfers",
+"T3cov": 0.9305997356618848,
+"T3exH": "transfers"
+},
+{
+"rep": 148,
+"cov": {
+"RE-PI": 0.9754715762273902,
+"HB": 0.876349219166564,
+"CONF": 0.9289082687338501
+},
+"p10fam": {
+"RE-PI": 0.9383333333333334,
+"HB": 0.7099483204134368,
+"CONF": 0.876937984496124
+},
+"is": {
+"RE-PI": 2.814160465436483,
+"HB": 2.5604242145820333,
+"CONF": 2.8711837953336365
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0033381870634857,
+"conf_units": 218,
+"campaign": 0.29795279374532657,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.16 CI[-0.43,4.44] pairs=333 reversals=158",
+"T3": "transfers",
+"T3cov": 0.9614463601532567,
+"T3exH": "transfers"
+},
+{
+"rep": 149,
+"cov": {
+"RE-PI": 0.9374709302325581,
+"HB": 0.8968670404208196,
+"CONF": 0.9315697674418605
+},
+"p10fam": {
+"RE-PI": 0.9494767441860466,
+"HB": 0.7593023255813954,
+"CONF": 0.8432558139534884
+},
+"is": {
+"RE-PI": 3.643768896157878,
+"HB": 1.8508141921600196,
+"CONF": 3.9286735609583032
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0026053372716968,
+"conf_units": 218,
+"campaign": 0.26505856135950334,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.70 CI[-1.06,4.18] pairs=333 reversals=164",
+"T3": "transfers",
+"T3cov": 0.9856818834338213,
+"T3exH": "transfers"
+},
+{
+"rep": 150,
+"cov": {
+"RE-PI": 0.8825004614248801,
+"HB": 0.8424331190271112,
+"CONF": 0.9465690496698249
+},
+"p10fam": {
+"RE-PI": 0.6245847176079734,
+"HB": 0.5151162790697675,
+"CONF": 0.9931380993396497
+},
+"is": {
+"RE-PI": 2.6521589513749957,
+"HB": 3.2526564880434243,
+"CONF": 2.344793685889959
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0022785981010647,
+"conf_units": 218,
+"campaign": 0.05996796489713414,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.13 CI[-1.89,2.00] pairs=333 reversals=169",
+"T3": "transfers",
+"T3cov": 0.9922040728436077,
+"T3exH": "transfers"
+},
+{
+"rep": 151,
+"cov": {
+"RE-PI": 0.9812901439645625,
+"HB": 0.8884471386530495,
+"CONF": 0.9773403469915097
+},
+"p10fam": {
+"RE-PI": 0.9475802879291251,
+"HB": 0.7308139534883721,
+"CONF": 0.9407142857142857
+},
+"is": {
+"RE-PI": 3.1729807176150535,
+"HB": 2.499926011687077,
+"CONF": 3.0006170533049685
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0014619722722,
+"conf_units": 218,
+"campaign": 0.187015457641416,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.93 CI[-1.38,5.42] pairs=333 reversals=166",
+"T3": "transfers",
+"T3cov": 0.9930555555555555,
+"T3exH": "transfers"
+},
+{
+"rep": 152,
+"cov": {
+"RE-PI": 0.9121450617283952,
+"HB": 0.9274008192855092,
+"CONF": 0.9121450617283952
+},
+"p10fam": {
+"RE-PI": 0.7875,
+"HB": 0.7401162790697674,
+"CONF": 0.7875
+},
+"is": {
+"RE-PI": 3.5020366601626884,
+"HB": 2.734962992612021,
+"CONF": 3.658239004319525
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0016963565089558,
+"conf_units": 218,
+"campaign": 0.172778827547439,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.77 CI[-0.79,3.71] pairs=333 reversals=155",
+"T3": "transfers",
+"T3cov": 0.9864341085271318,
+"T3exH": "transfers"
+},
+{
+"rep": 153,
+"cov": {
+"RE-PI": 0.9144186046511628,
+"HB": 0.9062924767236782,
+"CONF": 0.9151744186046512
+},
+"p10fam": {
+"RE-PI": 0.7488372093023256,
+"HB": 0.7330772425249168,
+"CONF": 0.7531395348837209
+},
+"is": {
+"RE-PI": 3.545715636365872,
+"HB": 2.0343966019114244,
+"CONF": 3.2057810360641796
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.002865394305734,
+"conf_units": 218,
+"campaign": 0.08612332563588863,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.05 CI[-0.09,5.50] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 0.9182963680734999,
+"T3exH": "transfers"
+},
+{
+"rep": 154,
+"cov": {
+"RE-PI": 0.9256811656617858,
+"HB": 0.9193973791066814,
+"CONF": 0.9719638242894056
+},
+"p10fam": {
+"RE-PI": 0.7435400516795866,
+"HB": 0.7604651162790698,
+"CONF": 0.9884043927648579
+},
+"is": {
+"RE-PI": 2.040569578855084,
+"HB": 1.032314737285203,
+"CONF": 2.1267128000333715
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0015832771398354,
+"conf_units": 218,
+"campaign": 0.06407081417991496,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.16 CI[0.08,4.33] pairs=333 reversals=157",
+"T3": "transfers",
+"T3cov": 0.9436304909560723,
+"T3exH": "transfers"
+},
+{
+"rep": 155,
+"cov": {
+"RE-PI": 0.9360252860834256,
+"HB": 0.8306577355317664,
+"CONF": 0.9717784468438537
+},
+"p10fam": {
+"RE-PI": 0.7526162790697675,
+"HB": 0.5954734219269102,
+"CONF": 0.9782558139534884
+},
+"is": {
+"RE-PI": 2.7554566959818994,
+"HB": 2.109576867071256,
+"CONF": 2.815144602289103
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0014946240796652,
+"conf_units": 218,
+"campaign": 0.10918692310687389,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.07 CI[-2.56,1.17] pairs=333 reversals=165",
+"T3": "transfers",
+"T3cov": 0.9122380132070055,
+"T3exH": "breaks"
+},
+{
+"rep": 156,
+"cov": {
+"RE-PI": 0.95,
+"HB": 0.8982533786555104,
+"CONF": 0.95
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.8865633074935403,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 11.005470472640624,
+"HB": 4.556414651848499,
+"CONF": 10.953778831755905
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.004155364640917,
+"conf_units": 218,
+"campaign": 1.0534778608681588,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,4.77] pairs=333 reversals=166",
+"T3": "transfers",
+"T3cov": 0.9156438415159345,
+"T3exH": "transfers"
+},
+{
+"rep": 157,
+"cov": {
+"RE-PI": 0.944865110126738,
+"HB": 0.9296293220130429,
+"CONF": 0.9741950699315041
+},
+"p10fam": {
+"RE-PI": 0.6875230712440014,
+"HB": 0.7474806201550388,
+"CONF": 0.9445695418563635
+},
+"is": {
+"RE-PI": 1.1684966207333078,
+"HB": 1.3135849056364794,
+"CONF": 1.1954173045200356
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0025382824349005,
+"conf_units": 218,
+"campaign": 0.04220060582947641,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.22 CI[-50.00,1.21] pairs=333 reversals=147",
+"T3": "transfers",
+"T3cov": 0.9878662016352472,
+"T3exH": "transfers"
+},
+{
+"rep": 158,
+"cov": {
+"RE-PI": 0.9955357142857142,
+"HB": 0.9285773245560067,
+"CONF": 0.9899667774086378
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.8273486526393503,
+"CONF": 0.9963372093023256
+},
+"is": {
+"RE-PI": 2.109943510040433,
+"HB": 0.9327194483569411,
+"CONF": 1.5101656629172644
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0014256009430609,
+"conf_units": 218,
+"campaign": 0.16498699671254166,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.30 CI[-50.00,8.79] pairs=333 reversals=174",
+"T3": "transfers",
+"T3cov": 0.9916666666666667,
+"T3exH": "transfers"
+},
+{
+"rep": 159,
+"cov": {
+"RE-PI": 0.8813953488372093,
+"HB": 0.8984849883105698,
+"CONF": 0.9248338870431894
+},
+"p10fam": {
+"RE-PI": 0.5257475083056479,
+"HB": 0.7687707641196013,
+"CONF": 0.9470099667774087
+},
+"is": {
+"RE-PI": 5.456618262111155,
+"HB": 2.363977437420187,
+"CONF": 5.190246571555906
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0014185076071844,
+"conf_units": 218,
+"campaign": 0.14538672251159895,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.02 CI[-50.00,2.74] pairs=333 reversals=160",
+"T3": "breaks",
+"T3cov": 0.8567862870890136,
+"T3exH": "breaks"
+},
+{
+"rep": 160,
+"cov": {
+"RE-PI": 0.9604628091546695,
+"HB": 0.8245348580862146,
+"CONF": 0.9718429309708381
+},
+"p10fam": {
+"RE-PI": 0.9018687707641196,
+"HB": 0.4537790697674419,
+"CONF": 0.9235529715762274
+},
+"is": {
+"RE-PI": 2.046727075565737,
+"HB": 2.4386753966084695,
+"CONF": 2.158783409346169
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0023428702656367,
+"conf_units": 218,
+"campaign": 0.1127624822000095,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.59 CI[-0.99,2.69] pairs=333 reversals=143",
+"T3": "transfers",
+"T3cov": 0.9682985213896068,
+"T3exH": "breaks"
+},
+{
+"rep": 161,
+"cov": {
+"RE-PI": 0.9517718715393133,
+"HB": 0.8936609449981543,
+"CONF": 0.9177256367663343
+},
+"p10fam": {
+"RE-PI": 0.9069767441860466,
+"HB": 0.6517441860465116,
+"CONF": 0.6956395348837209
+},
+"is": {
+"RE-PI": 1.6361796564391278,
+"HB": 1.2949173507564833,
+"CONF": 1.7570754276424867
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0015003410019057,
+"conf_units": 218,
+"campaign": 0.06366162339458074,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=1.00 CI[-0.49,3.22] pairs=333 reversals=145",
+"T3": "transfers",
+"T3cov": 0.9215116279069768,
+"T3exH": "transfers"
+},
+{
+"rep": 162,
+"cov": {
+"RE-PI": 0.9830236659694023,
+"HB": 0.8491638596653133,
+"CONF": 0.9873015873015873
+},
+"p10fam": {
+"RE-PI": 0.9857142857142858,
+"HB": 0.6878875968992249,
+"CONF": 0.9888888888888889
+},
+"is": {
+"RE-PI": 1.915111606496873,
+"HB": 1.6499477363430972,
+"CONF": 2.1927979240169018
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0038763061263625,
+"conf_units": 218,
+"campaign": 0.08833991949298027,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.22 CI[-50.00,4.53] pairs=333 reversals=182",
+"T3": "transfers",
+"T3cov": 0.9822593669250645,
+"T3exH": "transfers"
+},
+{
+"rep": 163,
+"cov": {
+"RE-PI": 0.9377255854969034,
+"HB": 0.8684736577662935,
+"CONF": 0.9215039374923096
+},
+"p10fam": {
+"RE-PI": 0.7409468438538206,
+"HB": 0.5026162790697675,
+"CONF": 0.6363787375415283
+},
+"is": {
+"RE-PI": 2.0576295783479592,
+"HB": 2.7912808913555436,
+"CONF": 2.0800852668823797
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0018578887152951,
+"conf_units": 218,
+"campaign": 0.054015114057201434,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,3.05] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 0.9938261351052048,
+"T3exH": "transfers"
+},
+{
+"rep": 164,
+"cov": {
+"RE-PI": 0.9398255813953489,
+"HB": 0.830779743960461,
+"CONF": 0.9625
+},
+"p10fam": {
+"RE-PI": 0.9796511627906977,
+"HB": 0.49534883720930234,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 5.145493944144042,
+"HB": 2.077387030845359,
+"CONF": 5.6240862395220494
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0019918267145218,
+"conf_units": 218,
+"campaign": 0.42462863573792753,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.41 CI[-2.35,2.80] pairs=333 reversals=166",
+"T3": "transfers",
+"T3cov": 0.9166666666666666,
+"T3exH": "transfers"
+},
+{
+"rep": 165,
+"cov": {
+"RE-PI": 0.8053774455518642,
+"HB": 0.8572466777408639,
+"CONF": 0.8829277408637874
+},
+"p10fam": {
+"RE-PI": 0.02944352159468439,
+"HB": 0.46602067183462537,
+"CONF": 0.6181063122923588
+},
+"is": {
+"RE-PI": 4.207357567079995,
+"HB": 3.5531507104560935,
+"CONF": 3.584310243626645
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0021175916621032,
+"conf_units": 218,
+"campaign": 0.06596295531202387,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,1.02] pairs=333 reversals=173",
+"T3": "breaks",
+"T3cov": 0.8764308785529714,
+"T3exH": "transfers"
+},
+{
+"rep": 166,
+"cov": {
+"RE-PI": 0.9663067552602437,
+"HB": 0.8330863172142241,
+"CONF": 0.9748920265780731
+},
+"p10fam": {
+"RE-PI": 0.8516611295681062,
+"HB": 0.4572259136212625,
+"CONF": 0.8564285714285714
+},
+"is": {
+"RE-PI": 2.1124490028173604,
+"HB": 1.4734640743334015,
+"CONF": 2.2505364087253343
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0013119184886297,
+"conf_units": 218,
+"campaign": 0.11287119563169659,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.52 CI[-0.73,3.97] pairs=333 reversals=167",
+"T3": "transfers",
+"T3cov": 0.9064061154177433,
+"T3exH": "breaks"
+},
+{
+"rep": 167,
+"cov": {
+"RE-PI": 0.9887596899224806,
+"HB": 0.8608685554325091,
+"CONF": 0.9720930232558139
+},
+"p10fam": {
+"RE-PI": 0.9997416020671834,
+"HB": 0.5052325581395349,
+"CONF": 0.9777777777777779
+},
+"is": {
+"RE-PI": 4.016360214620825,
+"HB": 1.945633545833705,
+"CONF": 3.2322261327363413
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0025201562035417,
+"conf_units": 218,
+"campaign": 0.6736265897390861,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.57 CI[-2.08,6.96] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 0.9727320878750977,
+"T3exH": "transfers"
+},
+{
+"rep": 168,
+"cov": {
+"RE-PI": 0.9009995616463641,
+"HB": 0.878561969361388,
+"CONF": 0.9434005988269554
+},
+"p10fam": {
+"RE-PI": 0.742732558139535,
+"HB": 0.6029069767441861,
+"CONF": 0.9354169230138223
+},
+"is": {
+"RE-PI": 3.0240956925480553,
+"HB": 1.3710300827078892,
+"CONF": 2.7883199004011585
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0024520558861176,
+"conf_units": 218,
+"campaign": 0.05597326215469449,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.13 CI[-50.00,4.32] pairs=333 reversals=163",
+"T3": "transfers",
+"T3cov": 0.988148825700199,
+"T3exH": "transfers"
+},
+{
+"rep": 169,
+"cov": {
+"RE-PI": 0.9323218899963086,
+"HB": 0.8361668666174481,
+"CONF": 0.9000959763750462
+},
+"p10fam": {
+"RE-PI": 0.8514285714285714,
+"HB": 0.6165374677002584,
+"CONF": 0.7638538205980068
+},
+"is": {
+"RE-PI": 2.4124055214272637,
+"HB": 2.795857765091411,
+"CONF": 2.5655608678706736
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.000661977075557,
+"conf_units": 218,
+"campaign": 0.08876167748157562,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.06 CI[-1.89,3.00] pairs=333 reversals=138",
+"T3": "transfers",
+"T3cov": 0.9617248062015503,
+"T3exH": "breaks"
+},
+{
+"rep": 170,
+"cov": {
+"RE-PI": 0.996234772978959,
+"HB": 0.9583291805094131,
+"CONF": 0.9952380952380953
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.8930647840531561,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 2.4648310814971084,
+"HB": 1.2939640926515468,
+"CONF": 2.2855267576662373
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0016576777141049,
+"conf_units": 218,
+"campaign": 0.2708800904902018,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.21 CI[-1.20,3.30] pairs=333 reversals=169",
+"T3": "transfers",
+"T3cov": 0.9972222222222222,
+"T3exH": "transfers"
+},
+{
+"rep": 171,
+"cov": {
+"RE-PI": 0.99,
+"HB": 0.9665358014437471,
+"CONF": 0.99
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.8873754152823919,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 2.5820564772620704,
+"HB": 1.128480202204227,
+"CONF": 2.5853058809625664
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0030299516284775,
+"conf_units": 218,
+"campaign": 0.1952447786828831,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.78 CI[-0.17,6.03] pairs=333 reversals=175",
+"T3": "transfers",
+"T3cov": 0.9692691029900331,
+"T3exH": "transfers"
+},
+{
+"rep": 172,
+"cov": {
+"RE-PI": 0.910477318403675,
+"HB": 0.8790822002789056,
+"CONF": 0.9224418604651163
+},
+"p10fam": {
+"RE-PI": 0.809767441860465,
+"HB": 0.7556847545219639,
+"CONF": 0.903953488372093
+},
+"is": {
+"RE-PI": 5.322173170742016,
+"HB": 3.2662517075910835,
+"CONF": 4.90418822371589
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0008727372187167,
+"conf_units": 218,
+"campaign": 0.08548175128070745,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,2.08] pairs=333 reversals=165",
+"T3": "transfers",
+"T3cov": 0.9335400516795866,
+"T3exH": "breaks"
+},
+{
+"rep": 173,
+"cov": {
+"RE-PI": 0.9478097699027931,
+"HB": 0.8224097401665231,
+"CONF": 0.9896774127394282
+},
+"p10fam": {
+"RE-PI": 0.8116279069767443,
+"HB": 0.20930232558139536,
+"CONF": 0.9872093023255815
+},
+"is": {
+"RE-PI": 1.986528386688573,
+"HB": 1.4767700806337243,
+"CONF": 2.370146064262361
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.001466816686318,
+"conf_units": 218,
+"campaign": 0.11019204428821805,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.63 CI[-50.00,6.78] pairs=333 reversals=150",
+"T3": "transfers",
+"T3cov": 0.9233620689655173,
+"T3exH": "breaks"
+},
+{
+"rep": 174,
+"cov": {
+"RE-PI": 0.8660963455149503,
+"HB": 0.9019194249620608,
+"CONF": 0.9290051679586563
+},
+"p10fam": {
+"RE-PI": 0.46827242524916945,
+"HB": 0.6930297157622739,
+"CONF": 0.9500000000000001
+},
+"is": {
+"RE-PI": 4.328964762079668,
+"HB": 1.6060025993573948,
+"CONF": 3.963929131840471
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0023630725263089,
+"conf_units": 218,
+"campaign": 0.10047624208962615,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.03 CI[-1.54,2.28] pairs=333 reversals=155",
+"T3": "transfers",
+"T3cov": 0.9218489454054811,
+"T3exH": "transfers"
+},
+{
+"rep": 175,
+"cov": {
+"RE-PI": 0.9772773881301013,
+"HB": 0.7936761720191953,
+"CONF": 0.9793494421885894
+},
+"p10fam": {
+"RE-PI": 0.9751158689143186,
+"HB": 0.14136212624584718,
+"CONF": 0.9844879209220294
+},
+"is": {
+"RE-PI": 1.3581510038795297,
+"HB": 1.7221164673823115,
+"CONF": 1.3745318889807752
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0008761815823242,
+"conf_units": 218,
+"campaign": 0.04532823801818991,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.22 CI[-1.15,3.91] pairs=333 reversals=158",
+"T3": "transfers",
+"T3cov": 0.9536364125753661,
+"T3exH": "transfers"
+},
+{
+"rep": 176,
+"cov": {
+"RE-PI": 0.9553571428571429,
+"HB": 0.9095353964152414,
+"CONF": 0.9928571428571429
+},
+"p10fam": {
+"RE-PI": 0.9857142857142858,
+"HB": 0.746110188261351,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 2.463537571611434,
+"HB": 1.5640548587823675,
+"CONF": 3.0769487278031207
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0020777381859807,
+"conf_units": 218,
+"campaign": 0.1337325500071693,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.04 CI[-0.75,3.28] pairs=333 reversals=141",
+"T3": "transfers",
+"T3cov": 0.9010021892047085,
+"T3exH": "breaks"
+},
+{
+"rep": 177,
+"cov": {
+"RE-PI": 0.975643226282761,
+"HB": 0.8999957061851441,
+"CONF": 0.9912089331856773
+},
+"p10fam": {
+"RE-PI": 0.895797342192691,
+"HB": 0.8393007105943154,
+"CONF": 0.9997674418604651
+},
+"is": {
+"RE-PI": 1.8054545608515329,
+"HB": 1.5811195772981406,
+"CONF": 2.2752591372287236
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0015688250327328,
+"conf_units": 218,
+"campaign": 0.09708965209231887,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.27 CI[-50.00,1.66] pairs=333 reversals=152",
+"T3": "transfers",
+"T3cov": 0.9593607727328658,
+"T3exH": "transfers"
+},
+{
+"rep": 178,
+"cov": {
+"RE-PI": 0.942282668881506,
+"HB": 0.8449581897789262,
+"CONF": 0.9339377999261721
+},
+"p10fam": {
+"RE-PI": 0.724640088593577,
+"HB": 0.5436854005167958,
+"CONF": 0.6789405684754523
+},
+"is": {
+"RE-PI": 5.559389620720063,
+"HB": 2.185022467319068,
+"CONF": 5.601978484300935
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.002063489760112,
+"conf_units": 218,
+"campaign": 0.2717654619092119,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.20 CI[-50.00,5.10] pairs=333 reversals=151",
+"T3": "transfers",
+"T3cov": 0.9328062349639135,
+"T3exH": "transfers"
+},
+{
+"rep": 179,
+"cov": {
+"RE-PI": 0.9389606660924491,
+"HB": 0.9172446782330501,
+"CONF": 0.9405038759689923
+},
+"p10fam": {
+"RE-PI": 0.9566588737131373,
+"HB": 0.7918592346499324,
+"CONF": 0.9743632336655592
+},
+"is": {
+"RE-PI": 2.2357648014077873,
+"HB": 2.3931902800456006,
+"CONF": 2.2097652229743003
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.002307235863499,
+"conf_units": 218,
+"campaign": 0.08210409116738941,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.58 CI[-0.69,4.57] pairs=333 reversals=166",
+"T3": "transfers",
+"T3cov": 0.90625,
+"T3exH": "transfers"
+},
+{
+"rep": 180,
+"cov": {
+"RE-PI": 0.9799270948689554,
+"HB": 0.9282889083712726,
+"CONF": 0.9974999999999999
+},
+"p10fam": {
+"RE-PI": 0.9338778146917682,
+"HB": 0.84906146179402,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 3.168953141852287,
+"HB": 3.2190457761992257,
+"CONF": 4.587892507218609
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0008625181898987,
+"conf_units": 218,
+"campaign": 0.3514247826467561,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.52 CI[-2.49,3.60] pairs=333 reversals=145",
+"T3": "transfers",
+"T3cov": 0.9174598401242346,
+"T3exH": "transfers"
+},
+{
+"rep": 181,
+"cov": {
+"RE-PI": 0.9046188630490957,
+"HB": 0.8213762509741193,
+"CONF": 0.9356450719822813
+},
+"p10fam": {
+"RE-PI": 0.5761627906976744,
+"HB": 0.11362126245847176,
+"CONF": 0.9583333333333334
+},
+"is": {
+"RE-PI": 2.7653811293735764,
+"HB": 2.571118079927909,
+"CONF": 2.5259644489105106
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.002757216700846,
+"conf_units": 218,
+"campaign": 0.0917966585264156,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.61 CI[-0.51,2.50] pairs=333 reversals=163",
+"T3": "transfers",
+"T3cov": 0.9931201550387597,
+"T3exH": "transfers"
+},
+{
+"rep": 182,
+"cov": {
+"RE-PI": 0.9300664451827242,
+"HB": 0.9055447761576637,
+"CONF": 0.9403377630121816
+},
+"p10fam": {
+"RE-PI": 0.8466223698781838,
+"HB": 0.771390503875969,
+"CONF": 0.9037375415282393
+},
+"is": {
+"RE-PI": 3.1005110822225506,
+"HB": 3.93175641553637,
+"CONF": 2.963584925875115
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0038466562912065,
+"conf_units": 218,
+"campaign": 0.20688224380828796,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.32 CI[-0.91,3.89] pairs=333 reversals=159",
+"T3": "transfers",
+"T3cov": 0.9724483204134368,
+"T3exH": "transfers"
+},
+{
+"rep": 183,
+"cov": {
+"RE-PI": 0.9710271317829458,
+"HB": 0.9377692926869283,
+"CONF": 0.9710271317829458
+},
+"p10fam": {
+"RE-PI": 0.9750000000000001,
+"HB": 0.7483850129198967,
+"CONF": 0.9750000000000001
+},
+"is": {
+"RE-PI": 3.0276250760773764,
+"HB": 2.00338590853716,
+"CONF": 3.023388585562642
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0029493264519287,
+"conf_units": 218,
+"campaign": 0.2736678936896652,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.49 CI[-1.20,3.75] pairs=333 reversals=164",
+"T3": "transfers",
+"T3cov": 0.9982504306632213,
+"T3exH": "transfers"
+},
+{
+"rep": 184,
+"cov": {
+"RE-PI": 0.9596624677002584,
+"HB": 0.9511663282884213,
+"CONF": 0.9666589506172839
+},
+"p10fam": {
+"RE-PI": 0.8250581395348837,
+"HB": 0.798557278208441,
+"CONF": 0.8829715762273903
+},
+"is": {
+"RE-PI": 2.5427175530250037,
+"HB": 1.772174099766593,
+"CONF": 2.6060431942875453
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.000877870891984,
+"conf_units": 218,
+"campaign": 0.07095874274802898,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=-0.00 CI[-50.00,5.05] pairs=333 reversals=145",
+"T3": "transfers",
+"T3cov": 0.9352673267694319,
+"T3exH": "transfers"
+},
+{
+"rep": 185,
+"cov": {
+"RE-PI": 0.9859209015216767,
+"HB": 0.9264443624133547,
+"CONF": 0.9468928161273122
+},
+"p10fam": {
+"RE-PI": 0.9968418030433535,
+"HB": 0.8136627906976744,
+"CONF": 0.9934534063410032
+},
+"is": {
+"RE-PI": 2.8212554936339256,
+"HB": 3.5852612133406567,
+"CONF": 2.713478960009213
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0027481394076385,
+"conf_units": 218,
+"campaign": 0.32573810216791776,
+"T1": "inconclusive",
+"T1x": "rd=0.243 CI[-0.999,0.499]",
+"T2": "inconclusive",
+"T2x": "b=1.93 CI[-0.01,4.73] pairs=333 reversals=146",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 186,
+"cov": {
+"RE-PI": 0.9836431801402732,
+"HB": 0.9812666625651122,
+"CONF": 0.9915003229974161
+},
+"p10fam": {
+"RE-PI": 0.9420058139534884,
+"HB": 0.9488197776957467,
+"CONF": 0.99375
+},
+"is": {
+"RE-PI": 1.3361271248371431,
+"HB": 1.2223803441318637,
+"CONF": 1.5267622751561585
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.002407695031754,
+"conf_units": 218,
+"campaign": 0.06566393220860364,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.37 CI[-50.00,4.30] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 0.9619324473975638,
+"T3exH": "transfers"
+},
+{
+"rep": 187,
+"cov": {
+"RE-PI": 0.8690281366637956,
+"HB": 0.7915701006931627,
+"CONF": 0.8044753086419754
+},
+"p10fam": {
+"RE-PI": 0.45000000000000007,
+"HB": 0.39767441860465125,
+"CONF": 0.0
+},
+"is": {
+"RE-PI": 11.249076561452295,
+"HB": 6.7300451579706095,
+"CONF": 13.879116698524285
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0009922080023668,
+"conf_units": 218,
+"campaign": 0.24210347441000907,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.75 CI[-50.00,5.21] pairs=333 reversals=170",
+"T3": "transfers",
+"T3cov": 1.0,
+"T3exH": "transfers"
+},
+{
+"rep": 188,
+"cov": {
+"RE-PI": 0.9420577242524917,
+"HB": 0.8909489330831384,
+"CONF": 0.9156607604282023
+},
+"p10fam": {
+"RE-PI": 0.9713247508305649,
+"HB": 0.5593023255813954,
+"CONF": 0.8228820598006644
+},
+"is": {
+"RE-PI": 2.9566391709855813,
+"HB": 1.743767396885314,
+"CONF": 3.1534909201991943
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0037970048872964,
+"conf_units": 218,
+"campaign": 0.18035408270961378,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.53 CI[-50.00,3.30] pairs=333 reversals=160",
+"T3": "transfers",
+"T3cov": 0.943712316968131,
+"T3exH": "transfers"
+},
+{
+"rep": 189,
+"cov": {
+"RE-PI": 0.9694444444444444,
+"HB": 0.8034224780566834,
+"CONF": 0.932763473606497
+},
+"p10fam": {
+"RE-PI": 0.875,
+"HB": 0.46395348837209305,
+"CONF": 0.75
+},
+"is": {
+"RE-PI": 4.517578278009204,
+"HB": 2.644557188299633,
+"CONF": 3.867018739944732
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0015206232628169,
+"conf_units": 218,
+"campaign": 0.5306359636214483,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,3.76] pairs=333 reversals=162",
+"T3": "transfers",
+"T3cov": 0.97593669250646,
+"T3exH": "transfers"
+},
+{
+"rep": 190,
+"cov": {
+"RE-PI": 0.9429622451909274,
+"HB": 0.9503441204216398,
+"CONF": 0.9436692506459948
+},
+"p10fam": {
+"RE-PI": 0.9661570485213896,
+"HB": 0.863422849760059,
+"CONF": 0.9749354005167958
+},
+"is": {
+"RE-PI": 2.6270727402447203,
+"HB": 1.241720565101957,
+"CONF": 2.6227826776876313
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0028320562412951,
+"conf_units": 218,
+"campaign": 0.09894476796920354,
+"T1": "reverses",
+"T1x": "rd=-1.112 CI[-1.725,-0.491]",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,3.86] pairs=333 reversals=158",
+"T3": "transfers",
+"T3cov": 0.9680403868755915,
+"T3exH": "transfers"
+},
+{
+"rep": 191,
+"cov": {
+"RE-PI": 0.9834403839055001,
+"HB": 0.9000755839588205,
+"CONF": 0.938094776670358
+},
+"p10fam": {
+"RE-PI": 0.9386563307493541,
+"HB": 0.748172757475083,
+"CONF": 0.8161184939091916
+},
+"is": {
+"RE-PI": 1.6427765156580005,
+"HB": 1.3858137319940818,
+"CONF": 1.5842726904861206
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0026449638805606,
+"conf_units": 218,
+"campaign": 0.07057207196367615,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.68 CI[-0.44,3.99] pairs=333 reversals=159",
+"T3": "transfers",
+"T3cov": 0.9639447212993724,
+"T3exH": "breaks"
+},
+{
+"rep": 192,
+"cov": {
+"RE-PI": 0.9499584717607974,
+"HB": 0.9323666353923137,
+"CONF": 0.975
+},
+"p10fam": {
+"RE-PI": 0.9492524916943522,
+"HB": 0.8085465116279069,
+"CONF": 1.0
+},
+"is": {
+"RE-PI": 7.822288493024298,
+"HB": 1.755664416822143,
+"CONF": 8.32637170962607
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": true
+},
+"hb_rhat": 1.0011003364914222,
+"conf_units": 218,
+"campaign": 0.34820358624345166,
+"T1": "reverses",
+"T1x": "rd=-3.743 CI[-5.292,-1.754]",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,3.98] pairs=333 reversals=171",
+"T3": "transfers",
+"T3cov": 0.937581287683032,
+"T3exH": "transfers"
+},
+{
+"rep": 193,
+"cov": {
+"RE-PI": 0.9641196013289036,
+"HB": 0.9172052520405233,
+"CONF": 0.8866279069767442
+},
+"p10fam": {
+"RE-PI": 1.0,
+"HB": 0.8191998892580288,
+"CONF": 0.7718023255813955
+},
+"is": {
+"RE-PI": 3.2763680340676857,
+"HB": 2.212429692415562,
+"CONF": 3.832599300897204
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0022315514179159,
+"conf_units": 218,
+"campaign": 0.1850474648348621,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.88 CI[-0.98,4.75] pairs=333 reversals=159",
+"T3": "transfers",
+"T3cov": 0.9410299003322259,
+"T3exH": "transfers"
+},
+{
+"rep": 194,
+"cov": {
+"RE-PI": 0.9325581395348838,
+"HB": 0.872036165456708,
+"CONF": 0.8940753045404207
+},
+"p10fam": {
+"RE-PI": 0.9651162790697675,
+"HB": 0.46627906976744193,
+"CONF": 0.7953488372093025
+},
+"is": {
+"RE-PI": 5.653899742730772,
+"HB": 2.1388178468122616,
+"CONF": 6.52294974841457
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.004146846237692,
+"conf_units": 218,
+"campaign": 0.2570813327786278,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-50.00 CI[-50.00,4.85] pairs=333 reversals=167",
+"T3": "breaks",
+"T3cov": 0.8974806201550388,
+"T3exH": "transfers"
+},
+{
+"rep": 195,
+"cov": {
+"RE-PI": 0.9584173126614987,
+"HB": 0.7340905700135351,
+"CONF": 0.973360557401255
+},
+"p10fam": {
+"RE-PI": 0.8604651162790697,
+"HB": 0.4598837209302326,
+"CONF": 0.891611295681063
+},
+"is": {
+"RE-PI": 2.2927498397491326,
+"HB": 2.8029990677491368,
+"CONF": 2.349811339171923
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.003104364150038,
+"conf_units": 218,
+"campaign": 0.12538870285879372,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.51 CI[-50.00,3.70] pairs=333 reversals=159",
+"T3": "transfers",
+"T3cov": 0.9668812292358804,
+"T3exH": "transfers"
+},
+{
+"rep": 196,
+"cov": {
+"RE-PI": 0.9606473791066815,
+"HB": 0.9283855897009966,
+"CONF": 0.8870155038759691
+},
+"p10fam": {
+"RE-PI": 0.9203903654485049,
+"HB": 0.7466050664451828,
+"CONF": 0.7596899224806203
+},
+"is": {
+"RE-PI": 2.8413133541434363,
+"HB": 1.8235727883313113,
+"CONF": 3.1754588969445274
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.001270279429024,
+"conf_units": 218,
+"campaign": 0.2923091326113449,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=-0.68 CI[-3.08,4.85] pairs=333 reversals=179",
+"T3": "transfers",
+"T3cov": 0.9088608957795005,
+"T3exH": "breaks"
+},
+{
+"rep": 197,
+"cov": {
+"RE-PI": 0.9552325581395349,
+"HB": 0.8417932380747304,
+"CONF": 0.9851582687338502
+},
+"p10fam": {
+"RE-PI": 0.8246770025839794,
+"HB": 0.5313953488372093,
+"CONF": 0.975872093023256
+},
+"is": {
+"RE-PI": 2.0080619874269963,
+"HB": 2.3013590785341953,
+"CONF": 2.098527971510734
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": false,
+"CONF": false
+},
+"hb_rhat": 1.0014419278110283,
+"conf_units": 218,
+"campaign": 0.16669362464936924,
+"T1": "inconclusive",
+"T1x": "neither eligible",
+"T2": "inconclusive",
+"T2x": "b=0.96 CI[-0.26,7.25] pairs=333 reversals=174",
+"T3": "transfers",
+"T3cov": 0.9226435110932906,
+"T3exH": "transfers"
+},
+{
+"rep": 198,
+"cov": {
+"RE-PI": 0.9830980066445182,
+"HB": 0.9606118493909191,
+"CONF": 0.9853612956810631
+},
+"p10fam": {
+"RE-PI": 0.9888704318936877,
+"HB": 0.8958536360280547,
+"CONF": 0.9957225913621263
+},
+"is": {
+"RE-PI": 1.5197897931796651,
+"HB": 1.0222123229054232,
+"CONF": 1.5618284770597501
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": true,
+"HB": true,
+"CONF": false
+},
+"hb_rhat": 1.0029067251612973,
+"conf_units": 218,
+"campaign": 0.07376461568560186,
+"T1": "reverses",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=1.33 CI[0.47,3.33] pairs=333 reversals=150",
+"T3": "transfers",
+"T3cov": 0.9669996616217545,
+"T3exH": "transfers"
+},
+{
+"rep": 199,
+"cov": {
+"RE-PI": 0.8858333333333333,
+"HB": 0.8228396087117018,
+"CONF": 0.910093669250646
+},
+"p10fam": {
+"RE-PI": 0.7200000000000002,
+"HB": 0.4823089700996678,
+"CONF": 0.8934431524547805
+},
+"is": {
+"RE-PI": 5.949185326214006,
+"HB": 2.0615264906457957,
+"CONF": 4.634335820615801
+},
+"finite": {
+"RE-PI": 1.0,
+"HB": 1.0,
+"CONF": 1.0
+},
+"eligible": {
+"RE-PI": false,
+"HB": false,
+"CONF": true
+},
+"hb_rhat": 1.0013951305289885,
+"conf_units": 218,
+"campaign": 0.24126115751248023,
+"T1": "replicates",
+"T1x": "eligibility only",
+"T2": "inconclusive",
+"T2x": "b=0.60 CI[-0.51,12.05] pairs=333 reversals=158",
+"T3": "breaks",
+"T3cov": 0.8888888888888888,
+"T3exH": "breaks"
+}
+]
+}

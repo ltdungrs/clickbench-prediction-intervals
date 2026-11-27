@@ -1,0 +1,26 @@
+{
+ "_cpu_s": 0.328125,
+ "_utc": "2026-11-27T09:22:48.959274Z",
+ "dbb_scope": "full",
+ "keys_ge2_batches": 685,
+ "per_solution": {
+  "R-arrow": 39,
+  "chdb": 15,
+  "clickhouse": 66,
+  "collapse": 49,
+  "dask": 20,
+  "data.table": 19,
+  "datafusion": 42,
+  "dplyr": 16,
+  "duckdb": 193,
+  "duckdb-latest": 12,
+  "haskell": 4,
+  "juliadf": 55,
+  "juliads": 39,
+  "pandas": 26,
+  "polars": 23,
+  "pydatatable": 14,
+  "spark": 53
+ },
+ "solutions_with_ge3_keys": 17
+}

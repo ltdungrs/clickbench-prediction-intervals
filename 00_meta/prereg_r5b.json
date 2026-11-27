@@ -1,0 +1,74 @@
+{
+ "_doc": "H08 plan round 5b pre-registration. Supersedes prereg_r5.json (kept unchanged as the record). Every field not restated here is inherited from prereg_r5.json verbatim. LF line endings only; the sha256 of these LF bytes is recorded in plan_H08_round5b.md section 7 together with the sha256 of every analysis-code file. P0 recomputes all hashes and ABORTS on any mismatch. No field changes after P0 starts; changes are logged deviations in a new file.",
+ "version": "r5b",
+ "frozen_on": "2026-11-27",
+ "tier_label": "Q2 + sub-0.60 user exception",
+ "inherits": "00_meta/prereg_r5.json (sha256 45b7c5ac71fa670ea2bd35d4c7ca3036795d1b86d63edc169c5124bdef36111d, committed 87cffddf)",
+ "analysis_code": {
+  "core": "evidence/r5b_2026-11-27/h08_r5b_core.py",
+  "design_extraction": "evidence/r5b_2026-11-27/design_r5b.py",
+  "pilot_design": "evidence/r5b_2026-11-27/pilot_design_r5b.json",
+  "sealed_design": "evidence/r5b_2026-11-27/sealed_design_r5b.json",
+  "synthetic_G4_G4b": "evidence/r5b_2026-11-27/g4b_synth_r5b.py",
+  "synthetic_summary": "evidence/r5b_2026-11-27/g4b_summary_r5b.py",
+  "environment": "Python 3.11.9, numpy 2.2.6, scipy 1.16.3 (scipy.stats.norm only); no PyMC/Stan (not installed; HB is the numpy Gibbs sampler in the core file)"
+ },
+ "data_rules_B3": {
+  "y": "ln(max(t_hot, 0.001)), t_hot = min of the non-null hot tries (t2, t3); the 0.001 s floor is applied and the number of floored values is reported",
+  "null_rule": "a null try is dropped; if both hot tries of a query are null the (file, query) row is missing; a missing row is never imputed; a query is kept for all other files; a file with fewer than 22 of 43 non-missing queries is dropped and counted",
+  "tie_rule_same_week": "if a system has 2+ files on the same machine label in the same 7-day week, only the latest-dated file is kept; earlier files are excluded from every analysis (listing count: pilot 38, sealed 320 files excluded; design_r5b_stdout.txt)",
+  "weeks": "W = 7 days from 2024-01-01; H_s = the system's last week with >= 2 machine labels (hold-out for T1 and T2); calibration = all kept files with week < H_s; files with week > H_s are not used in T1/T2",
+  "weighting": "every coverage, interval score and calibration summary is FAMILY-weighted: rows -> system mean -> family mean -> unweighted mean over families (M4a). System-weighted versions and versions without the datafusion_spark family are reported descriptively, never gated (M4b)",
+  "bootstrap": "families resampled with replacement, B = 2000, seed 20261127, percentile 95% CI"
+ },
+ "statements_B3": {
+  "T-A": "reference only (unchanged)",
+  "RE-PI": "model y[s,m,w,q] = mu[s,m,q] (fixed cell mean) + campaign shock (system-week and system-machine-week) + query-level residual. Estimator: method of moments, system-weighted pooling: tau2 = mean over systems of (mean over cells with >= 2 calibration weeks of sum D^2/(n-1)); VG = same for the per-(s,m,week) query-mean deviation; se2 = (tau2 - VG)/(1 - 1/Qbar); campaign = VG - se2/Qbar (both truncated at 0). Cell interval: prior-weeks mean +/- 1.959964 * sqrt(tau2 * (1 + 1/n_prior)) (normal quantile; pooled over thousands of cells, so no t correction). No REML: method of moments is the frozen estimator.",
+  "HB": "tau2_s ~ InvGamma(2, beta); beta ~ Gamma(shape 1, rate 1); likelihood nu_s * tau2hat_s / tau2_s ~ chi2(nu_s), nu_s = sum over machines of (calibration weeks - 1). Numpy Gibbs sampler, 4 chains, 500 warm-up + 1000 draws each, seeds 20261127 + chain. Convergence: split-Rhat of log beta < 1.01; if not, rerun once with 4000 draws; if still >= 1.01, HB is NOT eligible in T1 (logged). Interval: symmetric 95% posterior predictive, Monte Carlo 10 normals per draw (seed 20261127 + 99).",
+  "CONF_B1": {
+   "score": "|y - prior-weeks mean| / sqrt(1 + 1/n_prior) per cell row; at test the half-width is qhat * sqrt(1 + 1/n_prior)",
+   "calibration_unit": "system-week: every calibration week w < H_s of a system that has >= 1 cell with an earlier week (pseudo-hold-out of that week from all earlier weeks)",
+   "quantile": "pooled-CDF split conformal: each of the N calibration units carries weight 1/(N+1) spread equally over its cells; the test unit's 1/(N+1) sits at +inf; qhat = smallest score with cumulative weight >= 0.95; finite iff N >= 19",
+   "unit_counts_by_script": "pilot N = 102 system-weeks (families: datafusion_spark 73, polars 17, databend 7, siglens 3, cratedb 2; 3 single-system families contribute 0); sealed N = 218 over 20 families (design_r5b_stdout.txt)",
+   "exchangeability": "assumed: the campaign shock of a system-week is exchangeable across systems and weeks (stationarity). It is NOT guaranteed: (i) units of one family can share upstream releases, (ii) drift over time breaks it. Handling: family-weighted reporting and family bootstrap; datafusion_spark-free sensitivity (descriptive); T3 tests drift directly. G4(a) checks coverage on synthetic data with the pilot's own cell pattern."
+  }
+ },
+ "targets": {
+  "T1_RQ2_replication": {
+   "status": "domain-transfer REPLICATION of Jahns, Dorn, Weber, Apel, Siegmund, ASE 2026, 10.1145/3832783.3837425 (abstract read; full text unread). Not claimed as novel (M3).",
+   "hypothesis": "CONF interval score is lower than HB's by >= 5% with both coverage-eligible (Jahns direction: conformal intervals correct and narrower than the Bayesian standard)",
+   "data": "sealed set; hold-out = week H_s; calibration = weeks < H_s",
+   "eligibility": "family-weighted marginal coverage in [0.90, 0.985] AND 10th-percentile per-family coverage >= 0.80 (HB also needs convergence)",
+   "rd": "(IS_HB - IS_CONF) / IS_HB, family-weighted mean interval score (Gneiting-Raftery, alpha 0.05, log scale)",
+   "outcomes": {"replicates": "rd >= 0.05 and bootstrap CI lower > 0; OR only CONF eligible (flagged 'by eligibility')", "reverses": "rd <= -0.05 and CI upper < 0; OR only HB eligible (flagged)", "equivalent": "CI of rd inside (-0.05, 0.05)", "inconclusive": "otherwise, including neither eligible"},
+   "RE_PI": "reported descriptively against both, no decision",
+   "downstream": "the T1 result is NOT used by T2 or T3 (B4)"
+  },
+  "T2_RQ3": {
+   "statement": "RE-PI, fixed a priori (B4); not the T1 winner",
+   "pre_named_claim": "In the sealed set, the RE-PI reversal probabilities of adjacent-rank geometric-mean claims are calibrated against reversals observed in each system's hold-out week (logistic recalibration slope CI contains 1 and lies within [0.5, 2]).",
+   "claim_unit": "PRIMARY: geometric-mean claim (mean log time over the 43 queries) per (machine label, adjacent pair) in the leaderboard view at the end of calibration (each system's latest calibration file on that machine), among systems that have a hold-out file on that machine. Per-query pairs: descriptive only. Listing counts: pilot 110, sealed 333 pairs. Changed from r5 'last common calibration week' to the leaderboard view (what a reader sees), decided from listing counts only, before any value.",
+   "p": "P(hold-out order differs from leaderboard order) = Phi(-sign(L1-L2) * (c1-c2) / sqrt(VG * (2 + 1/n1 + 1/n2))), c = prior-weeks mean of the system's geometric mean on that machine",
+   "test": "logistic slope of reversal on logit(p), family bootstrap (pair weight = product of family multiplicities; same-family pairs = multiplicity), slope clipped to [-50, 50]; < 30 pairs -> inconclusive",
+   "outcomes": {"calibrated": "CI contains 1 and within [0.5, 2]", "over-confident": "CI upper < 1", "under-confident": "CI lower > 1", "inconclusive": "otherwise"},
+   "inconclusive_rule_B2c": "'inconclusive' is NOT a non-calibrated outcome, for G4b and for the paper",
+   "which_scenarios_carry_noncalibration_B2d": "data simulated from the RE-PI model (S0-S2) are calibrated by construction; non-calibrated outcomes can arise only from mis-specification: S3 (heavy tails) and S4 (heterogeneous campaign variance)"
+  },
+  "T3_RQ4": {
+   "statement": "RE-PI refit on pre-cut data only, fixed a priori (B4)",
+   "pre_named_claim": "RE-PI intervals fitted on files dated <= 2026-06-30 cover >= 90% (family-weighted) of post-cut published numbers.",
+   "test_set_M5": "PRIMARY: all post-cut rows whose cell has >= 1 pre-cut week, INCLUDING the H_s weeks; this overlaps the T1/T2 hold-out and is reported as NOT independent of T1/T2. SECONDARY (descriptive): post-cut rows excluding H_s weeks. Reason: excluding H_s leaves 4 pilot / 8 sealed usable systems, below G1 (design_r5b_stdout.txt); including it leaves 11 pilot / 23 sealed.",
+   "outcomes": {"transfers": "coverage >= 0.90", "breaks": "coverage < 0.90"}
+  }
+ },
+ "pilot_P0_gate_changes": {
+  "G4_pipeline": "on synthetic data with the pilot's own cell pattern: RE-PI, HB and CONF mean family-weighted coverage within 0.95 +/- 0.02 in S0-S2 (r5's T-A clause referred to the round-4 design and is dropped; T-A is reference only)",
+  "G4b_target_identifiability": "UNCHANGED thresholds from r5: on 500 synthetic replicates per scenario S0-S4 with the pilot design, >= 3 of the 4 T1 outcomes each >= 5% of all replicates, AND T2 'calibrated' >= 10% and a non-calibrated outcome (over/under-confident only) >= 10%. ADDED (informative, not KILL): T3 both outcomes >= 10% over S0-S5, S5 = S2 + per-system post-cut shift N(0, 0.30), declared before any run.",
+  "G2_campaign_M2": "KILL unless the campaign component (RE-PI 'campaign', between-week variance of a system-machine query mean net of se2/Qbar) has a family-bootstrap 95% CI excluding 0 AND sqrt(campaign) >= sigma_try, where sigma_try = pooled SD of (ln t2 - ln t3)/sqrt(2) over all pilot rows with both tries (the campaign SD must at least equal the try SD on the log scale, otherwise the 3-try statement misses little). The r5 'share of total variance of y < 0.90' clause is replaced (denominator dominated by query/system effects).",
+  "G3_informative": "unchanged: >= 80% finite intervals for RE-PI, HB, CONF on held-out cells (CONF finite iff N >= 19; pilot N = 102) AND >= 30 primary claim pairs (pilot 110)",
+  "G1_temporal": "unchanged threshold (>= 10 pilot systems); counted on the T3 primary test set (pilot 11)",
+  "descriptive_M4b": "G2 and G3 quantities also reported without the datafusion_spark family; not a gate"
+ },
+ "RQ1_m1": "variance components reported per system within each merged family (not only per family)",
+ "unchanged_from_r5": ["inputs", "population", "measurand (except y floor and null rule above)", "model_labels_N1", "RQ_S", "pilot_P0 machine, budget, downloads, abort_if, step0", "decision rule GO iff G0, G4, G4b, G2, G3; KILL on G4b or G2; thresholds never changed after the first real value", "stop_rule"]
+}

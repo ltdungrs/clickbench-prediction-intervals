@@ -1,0 +1,16 @@
+{
+ "G1_scope": "T3 kept",
+ "G1_systems": 12,
+ "G3": true,
+ "_cpu_s": 0.25,
+ "_utc": "2026-11-27T09:22:49.485272Z",
+ "conf_units": 130,
+ "finite": {
+  "CONF": 1.0,
+  "HB": 1.0,
+  "RE-PI": 1.0
+ },
+ "hb_conv": true,
+ "n_test_rows": 6282,
+ "t2_pairs": 139
+}

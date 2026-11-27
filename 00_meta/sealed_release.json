@@ -1,0 +1,40 @@
+{
+ "_doc": "H08 producer release for the sealed run (prereg_r5d.json key sealed_release). Written by research-producer 2026-11-27 after pilot decision GO (run/pilot/decision.json) and investor audit GO-WITH-FIXES (investor_H08_pilot_audit_2026-11-27.md, fix F1). It changes no analysis rule, threshold, seed or code: it only pins the sealed design file, the command, and the checks done before any sealed result file is read. LF only. Its own sha256 is recorded in plan_H08_sealed_release.md, not here.",
+ "topic": "h08_gum_uncertainty_latency",
+ "tier_label": "Q2 + sub-0.60 user exception",
+ "released_on": "2026-11-27",
+ "pilot_decision": {"file": "evidence/r5d_2026-11-27/run/pilot/decision.json", "decision": "GO", "G1_systems": 12, "G1_scope": "T3 kept"},
+ "prereg": {"file": "00_meta/prereg_r5d.json", "sha256": "009bd23922b913aebde6dda619e17d754b7e7b4235a890da3fd21c9c17dec7c2"},
+ "driver": {"file": "evidence/r5d_2026-11-27/run_r5d.py", "sha256": "fade2f721b7e99238f35f630bd838fc0c64bb1dcb7f17fa5c0b8e64d134ac114"},
+ "design": {
+  "file": "evidence/r5d_2026-11-27/design_step0/sealed_design_r5b.json",
+  "sha256": "741f3985e250c47ca1e392ee7f0181891d44acaea7cd3c4e1bf7846799263cc0",
+  "systems": 46, "kept_files": 1344,
+  "expected_listing": {"n": 1628, "bytes": 3180600, "tree_sha256": "dc2ab63d33a2fa8830e8eb6adcf95be8a741c9525dab72038f3bef7f172ef708"},
+  "pilot_overlap_systems": [],
+  "forbidden_design": {"file": "evidence/r5b_2026-11-27/sealed_design_r5b.json", "reason": "driver default; contains 8 systems used as pilot data in P0 (citus, greenplum, hyper, hyper-web, pgpro_tam, ravel, rayforce, timescaledb); its listing is n 1874 / 3,639,506 bytes"},
+  "provenance": "deviation D1, evidence/r5d_2026-11-27/deviation_step0_design.md; step0_lineage.json sha256 f8e6866e1c635fc8bd765aa246a95f895d5d023de07e1e2285890d6e1d44a349"
+ },
+ "analyses": {
+  "T1": "confirmatory, rule unchanged from prereg_r5d.confirmatory_targets.T1 (stage t1_t2)",
+  "T3": "confirmatory, rule unchanged from prereg_r5d.confirmatory_targets.T3; this is the temporal hold-out (stage t3)",
+  "T2": "descriptive only, no label, prereg_r5d.T2_descriptive (stage t1_t2)",
+  "not_added": "no other analysis; db-benchmark has no frozen sealed analysis in prereg_r5d (only the P0 scope count, full scope), so no db-benchmark replication is run under this release"
+ },
+ "command_powershell_from_h08_dir": "$ts = (Get-Date).ToUniversalTime().ToString('yyyyMMddTHHmmssZ'); $p = Start-Process python -ArgumentList '-I','evidence/r5d_2026-11-27/run_r5d.py','--h08','.','--phase','sealed','--expect-prereg','009bd23922b913aebde6dda619e17d754b7e7b4235a890da3fd21c9c17dec7c2','--design','evidence/r5d_2026-11-27/design_step0/sealed_design_r5b.json','--release','00_meta/sealed_release.json' -NoNewWindow -PassThru -RedirectStandardOutput \"evidence/r5d_2026-11-27/driver_stdout_sealed_$ts.txt\" -RedirectStandardError \"evidence/r5d_2026-11-27/driver_stderr_sealed_$ts.txt\"; $p.PriorityClass = 'BelowNormal'; $p.WaitForExit(); $p.ExitCode",
+ "preconditions": [
+  "working tree D:\\CODE\\odoo-ltdungrs (engine_map_r5.json is hashed in its CRLF working-copy form; a clean LF checkout aborts by design)",
+  "Python 3.11.9, numpy 2.2.6, scipy 1.16.3, Machine 1, one process, BelowNormal, CPU only",
+  "evidence/r5d_2026-11-27/run/sealed/ does not exist before the first start",
+  "sha256 of this file equals the value in plan_H08_sealed_release.md"
+ ],
+ "resume": "rerun the identical command (new timestamped stdout/stderr files). Stages s1_listing, s2_download, t1_t2, t3 write run/sealed/<stage>.json atomically and are skipped when present; downloads are per-file atomic and blob-sha1 verified. Never delete or edit a finished stage file; never rerun without --design.",
+ "checks_before_reading_results": [
+  "every driver_stdout_sealed_*.txt contains the line 'DEVIATION: design override evidence/r5d_2026-11-27/design_step0/sealed_design_r5b.json 741f3985e250c47ca1e392ee7f0181891d44acaea7cd3c4e1bf7846799263cc0'",
+  "run/sealed/s1_listing.json has n 1628, bytes 3180600, tree_sha256 dc2ab63d...ef708; no listed system is in design_step0/pilot_design_r5b.json",
+  "run/sealed/s2_download.json has blob_sha_mismatch 0",
+  "exit code 0 and both t1_t2.json and t3.json present",
+  "if any check fails: do not open t1_t2.json or t3.json; report to the producer"
+ ],
+ "budget": {"downloads_bytes": 3180600, "cap_bytes": 15000000, "estimate": "see plan_H08_sealed_release.md section 3", "frozen_cpu_cap": "sealed < 30 CPU-minutes; r5 cap 4-8 machine-hours"}
+}

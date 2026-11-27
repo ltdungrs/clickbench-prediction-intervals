@@ -1,0 +1,61 @@
+{
+ "_doc": "H08 plan round 5d pre-registration (frozen analysis plan for pilot P0 on real data and for the later sealed run). User decision 2026-11-27 (research_pipeline/NEEDS_USER.md, end): H08 is not killed; the r5c KILL came from the T2 calibration band being underpowered on synthetic data, a limit of our own target. r5, r5b, r5c files are not edited and stay in git as the record. Every field not restated here is inherited verbatim from prereg_r5c.json -> prereg_r5b.json -> prereg_r5.json. Written before any archive byte is downloaded. LF only; the sha256 of these bytes is passed to run_r5d.py on the command line and the run ABORTS on mismatch; run_r5d.py then checks every file in frozen_hashes and ABORTS on any mismatch. No field changes after the first real value is parsed; any change is a logged deviation in a new file.",
+ "version": "r5d",
+ "frozen_on": "2026-11-27",
+ "tier_label": "Q2 + sub-0.60 user exception",
+ "inherits": "00_meta/prereg_r5c.json (sha256 64e686ddb9055b885f05375c03d9ad4a6a82918ba5c5f7197817f83c2fd23e3e, committed c1b251c9)",
+ "confirmatory_targets": {
+  "T1": "UNCHANGED from prereg_r5b targets.T1_RQ2_replication with the r5c HB (Kish nu_eff, prereg_r5c HB_G4a_fix): hypothesis, sealed data, eligibility [0.90, 0.985] and 10th-percentile family coverage >= 0.80, rd = (IS_HB - IS_CONF)/IS_HB, outcomes replicates / reverses / equivalent / inconclusive, family bootstrap B 2000 seed 20261127. Code: h08_r5c_core.statements_holdout + t1_decide.",
+  "T3": "UNCHANGED from prereg_r5b targets.T3_RQ4: RE-PI refit on files dated <= 2026-06-30; primary test set includes H_s weeks (disclosed overlap); transfers iff family-weighted coverage >= 0.90, else breaks; excl-H_s set descriptive. Code: h08_r5c_core.t3.",
+  "both_outcomes_informative": "every T1 outcome and both T3 outcomes are reportable results; none ends the topic"
+ },
+ "T2_descriptive": {
+  "status": "DESCRIPTIVE ONLY, no pass/fail or calibrated/non-calibrated label, no gate, not a confirmatory target",
+  "reason": "underpowered at this size: synthetic G4b gave 'calibrated' 0.000 at pilot size (110 pairs, mean CI width of r 1.29-1.83) and 0.058 at sealed size (333 pairs; S2 0.000) against a required 0.10 (plan_H08_round5c.md section 4; r5b logistic-slope version non-calibrated 0.022 pilot / 0.019 sealed, plan_H08_round5b.md)",
+  "report": "on the sealed set: number of adjacent pairs, observed reversal rate with family-bootstrap 95% CI (same pair weights as prereg_r5c T2), r = median|z|/0.67449 with family-bootstrap 95% CI, Brier score with Murphy decomposition, calibration-in-the-large, mean z; the paper states the CI width and that the test cannot confirm calibration at this size",
+  "code": "h08_r5c_core.t2_claims + t2_decide (label discarded by run_r5d.py)"
+ },
+ "G4a_known_deviations": {
+  "status": "reported as known coverage deviations of the methods on synthetic data, NOT gates; they do not block P0 or the sealed run",
+  "items": ["RE-PI pilot-design S2 coverage 0.932 (target 0.95 +/- 0.02; same value in r5b and r5c)", "HB sealed-design S2 coverage 0.908 after the r5c Kish fix (r5b 0.953); the fix overshoots when campaign shocks dominate"],
+  "handling": "stated in the paper's threats to validity next to every T1 result; if the real-data G2 split shows the campaign component dominating (rho close to 1), the T1 result is flagged as operating in the regime where HB under-covers on synthetic data. No further method change."
+ },
+ "pilot_P0_gates": {
+  "set": "pilot design only (19 systems, 8 families, 618 kept files of 656 EC2-label files, evidence/r5b_2026-11-27/pilot_design_r5b.json); the sealed set is not downloaded in P0",
+  "G0_data": "UNCHANGED r5 threshold: loader parse_ok_share >= 0.95 AND >= 17 of 19 pilot systems keep a crossed block after the loader rules (operationalised: the system still meets the r5 listing eligibility rule on the files the loader keeps: >= 2 multi-machine weeks and the last shares >= 2 machine labels with an earlier one). db-benchmark: number of (solution, version, machine_type, task, data) keys with >= 2 batches REPORTED; if < 5 solutions have >= 3 such keys the db-benchmark leg is cut to per-machine RQ1 only (scope cut, not NO-GO).",
+  "G2_campaign": "UNCHANGED r5b M2 threshold: RE-PI campaign component on calibration weeks has a family-bootstrap 95% CI excluding 0 (bootstrap: families resampled B 2000 seed 20261127; system weight = family multiplicity in the resample; tau2 and VG = weighted means over systems; Qbar fixed at its point value) AND sqrt(campaign) >= sigma_try, sigma_try = sqrt(mean((ln t2 - ln t3)^2)/2) over all rows of kept pilot files with both tries valid (0.001 s floor)",
+  "G3_informative": "UNCHANGED: finite intervals on >= 80% of held-out rows for each of RE-PI, HB, CONF AND >= 30 primary adjacent claim pairs",
+  "G1_scope": "UNCHANGED threshold, scope rule not a gate: >= 10 pilot systems with T3 primary test rows on >= 2 machine labels, else T3 dropped",
+  "dropped_as_gates": "G4(a) (now known deviations), G4b (T1 G4b already PASSED in r5c on both designs; T2 is descriptive)",
+  "decision": "KILL iff G2 fails. NO-GO iff G2 passes and G0 or G3 fails. GO iff G0, G2, G3 pass. The pilot writes no coverage, interval score, T1/T2/T3 outcome or effect size.",
+  "meaning": {
+   "archive_cannot_support_paper": "G2 FAIL (no between-campaign variance beyond the 3-try spread: the paper's premise is absent -> KILL); G0 FAIL (archive files do not parse or too few systems keep a crossed block -> NO-GO); G3 FAIL (intervals not finite or < 30 claims -> NO-GO)",
+   "results_go_either_way": "after GO, the sealed T1 (replicates / reverses / equivalent / inconclusive), T3 (transfers / breaks) and the descriptive T2 numbers are all publishable results; none of them is a kill condition"
+  }
+ },
+ "sealed_release": "the sealed phase runs only after decision.json says GO AND a separate written producer release file is passed with --release",
+ "run": {
+  "driver": "evidence/r5d_2026-11-27/run_r5d.py",
+  "command_pilot": "python -I evidence/r5d_2026-11-27/run_r5d.py --h08 <h08 dir> --phase pilot --expect-prereg <sha256 of this file>",
+  "command_sealed": "python -I evidence/r5d_2026-11-27/run_r5d.py --h08 <h08 dir> --phase sealed --expect-prereg <sha256> --release <release file>",
+  "resume": "rerun the same command; stages s1_listing, s2_download (per-file atomic write, verified by git blob sha1), s3_step0, s4_G0, s5_dbbench, s6_G2, s7_G3, decision (pilot) and s1, s2, t1_t2, t3 (sealed) each write evidence/r5d_2026-11-27/run/<phase>/<stage>.json atomically and are skipped when present; no stage is recomputed or changed",
+  "step0": "worker writes evidence/r5d_2026-11-27/step0_lineage.json {checked: [all 38 inferred-lineage capped systems], corrections: [...]} from README/scripts at 8efccc91 only; if corrections move a family across the split, redraw with design_r5b.py on the corrected map (same seed) before any value is parsed, log a deviation file, and pass --design",
+  "seeds": "20261127 everywhere (bootstrap, HB chains 20261127+c, HB Monte Carlo 20261127+99)",
+  "machine_and_budget": "Máy 1, one Python process at BelowNormal priority, CPU only; pilot analysis < 5 CPU-minutes (synthetic smoke 6 s wall), sealed < 30 CPU-minutes; r5 budget cap 4-8 machine-hours unchanged",
+  "downloads": {"clickbench": "raw.githubusercontent.com/ClickHouse/ClickBench/8efccc91ad98c25540a932b93d2ed1bd3cf2911b/<path>, list from api.github.com/repos/ClickHouse/ClickBench/git/trees/3ac1f70546061af55b3e847292aff83f9b283c64?recursive=1; pilot 656 files 1,313,411 bytes; sealed 1,874 files 3,639,506 bytes", "dbbenchmark": "raw.githubusercontent.com/duckdblabs/db-benchmark/2f05a6fca95116ab65e9cf8af53f9dc144a8023f/time.csv, 9,555,344 bytes, blob 9accf2e4653fd85e3396048895b5d17891c5d5e7", "cap_bytes": 15000000, "abort_if": "listing count/bytes differ from the frozen listing, any blob sha1 mismatch, size off by > 10%, or cap exceeded"},
+  "outputs": "evidence/r5d_2026-11-27/run/<phase>/*.json (results), evidence/r5d_2026-11-27/raw/ (tree.json, clickbench/, dbbench/time.csv)"
+ },
+ "frozen_hashes": {
+  "00_meta/prereg_r5.json": "45b7c5ac71fa670ea2bd35d4c7ca3036795d1b86d63edc169c5124bdef36111d",
+  "00_meta/prereg_r5b.json": "fd57d4190bc707bf2e662cc2d5f785d432ee1244902c68432f87dc084d3ee694",
+  "00_meta/prereg_r5c.json": "64e686ddb9055b885f05375c03d9ad4a6a82918ba5c5f7197817f83c2fd23e3e",
+  "00_meta/engine_map_r5.json": "8d5d473c4092c0df4657f844b6f2b5346b4dc26a2c47ce16c800af893387f642",
+  "evidence/r5c_2026-11-27/h08_r5c_core.py": "697701cfe64fc6c2aa324351c1a9b98053ad6aa915ee6f301f782201f055f837",
+  "evidence/r5c_2026-11-27/load_clickbench_r5c.py": "497620b972b36635387ad1a7239190e088861b115991ce02c0de9dcf25b6fb88",
+  "evidence/r5b_2026-11-27/pilot_design_r5b.json": "fd886d882bbbf4613a32a5a278969bb896eb5eb90c1cd389c638a355a39d3ce2",
+  "evidence/r5b_2026-11-27/sealed_design_r5b.json": "7fecc79029f6c11ced90373becd42bd9aff5582eaf359001bb3adb38313d0a77",
+  "evidence/r5b_2026-11-27/design_r5b.py": "5c40e2cb0c14a01f815e265b32b515f52d4f06a03aedccb5f01e5144a18badba",
+  "evidence/r5d_2026-11-27/run_r5d.py": "fade2f721b7e99238f35f630bd838fc0c64bb1dcb7f17fa5c0b8e64d134ac114"
+ },
+ "unchanged": ["T1 rule and outcomes", "T3 rule and outcomes", "RE-PI", "HB (r5c)", "CONF", "data rules B3", "loader rules", "weighting", "bootstrap", "G0, G2, G3, G1 thresholds", "population and split", "stop rule"]
+}

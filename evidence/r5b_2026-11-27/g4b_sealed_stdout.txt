@@ -1,0 +1,50 @@
+design: sealed | scenarios: ['S0', 'S1', 'S2', 'S3', 'S4'] | total CPU minutes: 36.6
+S0: n=200 conf_units=218 max HB rhat=1.001
+   RE-PI  mean cov 0.950 | mean p10 family cov 0.937 | mean IS 0.095 | eligible share 1.000
+   HB     mean cov 0.971 | mean p10 family cov 0.953 | mean IS 0.101 | eligible share 1.000
+   CONF   mean cov 0.954 | mean p10 family cov 0.942 | mean IS 0.095 | eligible share 1.000
+   T1: inconclusive 0.140, replicates 0.860
+   T2: calibrated 0.110, inconclusive 0.875, under-confident 0.015
+   T3: transfers 1.000
+   T3exH: transfers 1.000
+   T1 decided by eligibility rule: {}
+S1: n=200 conf_units=218 max HB rhat=1.001
+   RE-PI  mean cov 0.950 | mean p10 family cov 0.937 | mean IS 0.196 | eligible share 1.000
+   HB     mean cov 0.972 | mean p10 family cov 0.953 | mean IS 0.208 | eligible share 1.000
+   CONF   mean cov 0.954 | mean p10 family cov 0.942 | mean IS 0.196 | eligible share 1.000
+   T1: inconclusive 0.135, replicates 0.865
+   T2: calibrated 0.395, inconclusive 0.585, under-confident 0.020
+   T3: transfers 1.000
+   T3exH: transfers 1.000
+   T1 decided by eligibility rule: {}
+S2: n=200 conf_units=218 max HB rhat=1.004
+   RE-PI  mean cov 0.956 | mean p10 family cov 0.874 | mean IS 0.860 | eligible share 0.635
+   HB     mean cov 0.932 | mean p10 family cov 0.793 | mean IS 0.959 | eligible share 0.510
+   CONF   mean cov 0.959 | mean p10 family cov 0.885 | mean IS 0.862 | eligible share 0.630
+   T1: inconclusive 0.410, replicates 0.385, reverses 0.205
+   T2: inconclusive 0.985, over-confident 0.010, under-confident 0.005
+   T3: breaks 0.090, transfers 0.910
+   T3exH: breaks 0.170, transfers 0.830
+   T1 decided by eligibility rule: {'eligibility only': 104, 'neither eligible': 34}
+S3: n=200 conf_units=218 max HB rhat=1.004
+   RE-PI  mean cov 0.953 | mean p10 family cov 0.871 | mean IS 2.007 | eligible share 0.565
+   HB     mean cov 0.909 | mean p10 family cov 0.705 | mean IS 1.948 | eligible share 0.360
+   CONF   mean cov 0.952 | mean p10 family cov 0.868 | mean IS 1.988 | eligible share 0.520
+   T1: inconclusive 0.510, replicates 0.300, reverses 0.190
+   T2: inconclusive 0.980, over-confident 0.015, under-confident 0.005
+   T3: breaks 0.125, transfers 0.875
+   T3exH: breaks 0.215, transfers 0.785
+   T1 decided by eligibility rule: {'eligibility only': 88, 'neither eligible': 68}
+S4: n=200 conf_units=218 max HB rhat=1.005
+   RE-PI  mean cov 0.944 | mean p10 family cov 0.843 | mean IS 3.290 | eligible share 0.585
+   HB     mean cov 0.884 | mean p10 family cov 0.645 | mean IS 2.432 | eligible share 0.145
+   CONF   mean cov 0.948 | mean p10 family cov 0.864 | mean IS 3.305 | eligible share 0.565
+   T1: inconclusive 0.400, replicates 0.495, reverses 0.105
+   T2: inconclusive 0.975, over-confident 0.020, under-confident 0.005
+   T3: breaks 0.170, transfers 0.830
+   T3exH: breaks 0.250, transfers 0.750
+   T1 decided by eligibility rule: {'eligibility only': 114, 'neither eligible': 72}
+G4(a) pipeline: FAIL
+G4b pooled S0-S4 n=1000 T1: {'inconclusive': 0.319, 'replicates': 0.581, 'reverses': 0.1} | outcomes >= 5%: 3 (need >= 3)
+G4b pooled S0-S4 T2: {'calibrated': 0.101, 'inconclusive': 0.88, 'over-confident': 0.009, 'under-confident': 0.01} | calibrated 0.101 non-calibrated 0.019 (each need >= 0.10)
+G4b T1: PASS | G4b T2: FAIL

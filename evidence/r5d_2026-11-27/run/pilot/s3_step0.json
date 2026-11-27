@@ -1,0 +1,32 @@
+{
+ "_cpu_s": 0.0,
+ "_utc": "2026-11-27T09:22:40.392470Z",
+ "checked": 38,
+ "corrections": [
+  {
+   "from_engine": "hardcharger",
+   "grade": "direct",
+   "quote": "Hardcharger 2.14.0 runs on its own engine, [Hardcharger Engine](...) v2.0.1, a fork derived from DuckDB 2.0.1 and modified for performance",
+   "source": "hardcharger/README.md @8efccc91",
+   "system": "hardcharger",
+   "to_engine": "duckdb"
+  },
+  {
+   "from_engine": "ursa",
+   "grade": "direct",
+   "quote": "Ursa is a research project based on ClickHouse to make ClickHouse faster than Umbra.",
+   "source": "ursa/README.md @8efccc91",
+   "system": "ursa",
+   "to_engine": "clickhouse"
+  },
+  {
+   "from_engine": "ravel",
+   "grade": "indirect (merge-when-plausible rule of engine_map_r5 _doc)",
+   "quote": "q28 averages `octet_length(\"URL\")`. ClickHouse's `length()` counts bytes and DataFusion's counts characters, so `octet_length` is the faithful translation",
+   "source": "ravel/README.md @8efccc91 line 280-282",
+   "system": "ravel",
+   "to_engine": "datafusion_spark"
+  }
+ ],
+ "step0_sha256": "f8e6866e1c635fc8bd765aa246a95f895d5d023de07e1e2285890d6e1d44a349"
+}

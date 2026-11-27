@@ -1,0 +1,22 @@
+currim2016metrology	CROSSREF	10.1145/2996454	HTTP 200	DBMS Metrology	journal-article
+kalibera2013rigorous	CROSSREF	10.1145/2464157.2464160	HTTP 200	Rigorous benchmarking in reasonable time	proceedings-article
+jahns2026conformal	CROSSREF	10.1145/3832783.3837425	HTTP 200	Assessing Uncertainty in Performance Modeling: Conformal Prediction vs. Bayesian Regressio	proceedings-article
+baresi2023vm	CROSSREF	10.1002/spe.3244	HTTP 200	A multi‐faceted analysis of the performance variability of virtual machines	journal-article
+laaber2019cloud	CROSSREF	10.1007/s10664-019-09681-1	HTTP 200	Software microbenchmarking in the cloud. How bad is it really?	journal-article
+raasveldt2018fair	CROSSREF	10.1145/3209950.3209955	HTTP 200	Fair Benchmarking Considered Difficult	proceedings-article
+mytkowicz2009wrong	CROSSREF	10.1145/1508244.1508275	HTTP 200	Producing wrong data without doing anything obviously wrong!	proceedings-article
+georges2007rigorous	CROSSREF	10.1145/1297027.1297033	HTTP 200	Statistically rigorous java performance evaluation	proceedings-article
+hoefler2015scientific	CROSSREF	10.1145/2807591.2807644	HTTP 200	Scientific benchmarking of parallel computing systems	proceedings-article
+fleming1986lie	CROSSREF	10.1145/5666.5673	HTTP 200	How not to lie with statistics: the correct way to summarize benchmark results	journal-article
+gneiting2007scoring	CROSSREF	10.1198/016214506000001437	HTTP 200	Strictly Proper Scoring Rules, Prediction, and Estimation	journal-article
+lei2018conformal	CROSSREF	10.1080/01621459.2017.1307116	HTTP 200	Distribution-Free Predictive Inference for Regression	journal-article
+brier1950	CASE-FIX	Crossref stores title/author in all capitals; converted to sentence/title case: Verification of forecasts expressed in terms of probability
+brier1950	CROSSREF	10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2	HTTP 200	Verification of forecasts expressed in terms of probability	journal-article
+murphy1973partition	CROSSREF	10.1175/1520-0450(1973)012<0595:ANVPOT>2.0.CO;2	HTTP 200	A New Vector Partition of the Probability Score	journal-article
+vehtari2021rhat	CROSSREF	10.1214/20-BA1221	HTTP 200	Rank-Normalization, Folding, and Localization: An Improved Rˆ for Assessing Convergence of	journal-article
+field2007cluster	CROSSREF	10.1111/j.1467-9868.2007.00593.x	HTTP 200	Bootstrapping Clustered Data	journal-article
+henning2025cloud	CROSSREF	10.1145/3696630.3728563	HTTP 200	When Should I Run My Application Benchmark?	proceedings-article
+henning2025cloud	SWITCH	arXiv 2504.11826 replaced by published version (FSE Companion '25, DOI 10.1145/3696630.3728563; Crossref authors and title match the preprint), checked 2026-11-27
+hassanzadeh2026same	ARXIV	2610.13823	HTTP 200	Same Query, Different Answer: Run-to-Run Variance in Semantic Query Processing
+maricq2018taming	PUBLISHER-META	https://www.usenix.org/conference/osdi18/presentation/maricq	HTTP 200	fetched 2026-11-27	  author = {Maricq, Aleksander and Duplyakin, Dmitry and Jimenez, Ivo and Maltzahn, Carlos and Stutsman, Ryan and Ricci, Robert},   title = {{Taming Performance
+steinert2026cloudspecs	PUBLISHER-META	https://www.vldb.org/cidrdb/papers/2026/p17-steinert.pdf	HTTP 200	fetched 2026-11-27	  author = {Steinert, Till and Kuschewski, Maximilian and Leis, Viktor},   title = {{Cloudspecs: Cloud Hardware Evolution Through the Looking Glass}},

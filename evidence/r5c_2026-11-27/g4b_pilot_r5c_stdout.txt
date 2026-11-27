@@ -1,0 +1,66 @@
+design: pilot | scenarios: ['S0', 'S1', 'S2', 'S3', 'S4', 'S5'] | total CPU minutes: 25.9
+S0: n=500 conf_units=102 max HB rhat=1.003 cpu_min=4.3
+   RE-PI  mean cov 0.950 | mean p10 family cov 0.936 | mean IS 0.101 | eligible share 1.000
+   HB     mean cov 0.967 | mean p10 family cov 0.940 | mean IS 0.110 | eligible share 1.000
+   CONF   mean cov 0.959 | mean p10 family cov 0.947 | mean IS 0.101 | eligible share 1.000
+   T1: inconclusive 0.148, replicates 0.852
+   T2: inconclusive 0.934, over-confident 0.008, under-confident 0.058
+   T3: transfers 1.000
+   T3exH: transfers 1.000
+   T2 desc: mean r 0.993 | mean CI width 1.301 | pairs 110 | mean reversals 5.7 | Brier 0.031 (REL 0.0096 RES 0.0261 UNC 0.048) | CITL mean(Y-p) +0.0005 | mean z +0.000
+   T1 decided by eligibility rule: {}
+S1: n=500 conf_units=102 max HB rhat=1.003 cpu_min=4.3
+   RE-PI  mean cov 0.951 | mean p10 family cov 0.937 | mean IS 0.208 | eligible share 1.000
+   HB     mean cov 0.967 | mean p10 family cov 0.940 | mean IS 0.227 | eligible share 1.000
+   CONF   mean cov 0.960 | mean p10 family cov 0.947 | mean IS 0.209 | eligible share 1.000
+   T1: inconclusive 0.146, replicates 0.854
+   T2: inconclusive 0.950, over-confident 0.006, under-confident 0.044
+   T3: transfers 1.000
+   T3exH: transfers 1.000
+   T2 desc: mean r 0.991 | mean CI width 1.287 | pairs 110 | mean reversals 10.5 | Brier 0.057 (REL 0.0121 RES 0.0396 UNC 0.085) | CITL mean(Y-p) +0.0012 | mean z +0.004
+   T1 decided by eligibility rule: {}
+S2: n=500 conf_units=102 max HB rhat=1.008 cpu_min=4.3
+   RE-PI  mean cov 0.932 | mean p10 family cov 0.807 | mean IS 0.997 | eligible share 0.344
+   HB     mean cov 0.937 | mean p10 family cov 0.819 | mean IS 1.040 | eligible share 0.414
+   CONF   mean cov 0.952 | mean p10 family cov 0.860 | mean IS 0.982 | eligible share 0.348
+   T1: inconclusive 0.562, replicates 0.206, reverses 0.232
+   T2: inconclusive 0.950, over-confident 0.014, under-confident 0.036
+   T3: breaks 0.184, transfers 0.816
+   T3exH: breaks 0.188, transfers 0.812
+   T2 desc: mean r 1.022 | mean CI width 1.737 | pairs 110 | mean reversals 50.1 | Brier 0.233 (REL 0.0383 RES 0.0499 UNC 0.245) | CITL mean(Y-p) +0.0159 | mean z +0.056
+   T1 decided by eligibility rule: {'eligibility only': 195, 'neither eligible': 212}
+S3: n=500 conf_units=102 max HB rhat=1.010 cpu_min=4.3
+   RE-PI  mean cov 0.943 | mean p10 family cov 0.841 | mean IS 2.161 | eligible share 0.264
+   HB     mean cov 0.912 | mean p10 family cov 0.741 | mean IS 2.048 | eligible share 0.298
+   CONF   mean cov 0.956 | mean p10 family cov 0.876 | mean IS 2.101 | eligible share 0.210
+   T1: inconclusive 0.644, replicates 0.124, reverses 0.232
+   T2: inconclusive 0.710, over-confident 0.004, under-confident 0.286
+   T3: breaks 0.140, transfers 0.860
+   T3exH: breaks 0.222, transfers 0.778
+   T2 desc: mean r 0.699 | mean CI width 1.711 | pairs 110 | mean reversals 50.2 | Brier 0.237 (REL 0.0412 RES 0.0481 UNC 0.244) | CITL mean(Y-p) +0.0053 | mean z +0.069
+   T1 decided by eligibility rule: {'neither eligible': 289, 'eligibility only': 168}
+S4: n=500 conf_units=102 max HB rhat=1.009 cpu_min=4.4
+   RE-PI  mean cov 0.922 | mean p10 family cov 0.773 | mean IS 3.885 | eligible share 0.304
+   HB     mean cov 0.848 | mean p10 family cov 0.555 | mean IS 3.629 | eligible share 0.206
+   CONF   mean cov 0.941 | mean p10 family cov 0.830 | mean IS 3.930 | eligible share 0.196
+   T1: inconclusive 0.658, replicates 0.140, reverses 0.202
+   T2: inconclusive 0.670, under-confident 0.330
+   T3: breaks 0.254, transfers 0.746
+   T3exH: breaks 0.328, transfers 0.672
+   T2 desc: mean r 0.573 | mean CI width 1.830 | pairs 110 | mean reversals 50.2 | Brier 0.249 (REL 0.0522 RES 0.0461 UNC 0.244) | CITL mean(Y-p) -0.0002 | mean z +0.097
+   T1 decided by eligibility rule: {'eligibility only': 145, 'neither eligible': 327}
+S5: n=500 conf_units=102 max HB rhat=1.009 cpu_min=4.3
+   RE-PI  mean cov 0.896 | mean p10 family cov 0.699 | mean IS 1.479 | eligible share 0.356
+   HB     mean cov 0.890 | mean p10 family cov 0.677 | mean IS 1.615 | eligible share 0.300
+   CONF   mean cov 0.923 | mean p10 family cov 0.778 | mean IS 1.415 | eligible share 0.402
+   T1: inconclusive 0.654, replicates 0.232, reverses 0.114
+   T2: inconclusive 0.968, over-confident 0.026, under-confident 0.006
+   T3: breaks 0.914, transfers 0.086
+   T3exH: breaks 0.952, transfers 0.048
+   T2 desc: mean r 1.209 | mean CI width 2.174 | pairs 110 | mean reversals 47.0 | Brier 0.240 (REL 0.0441 RES 0.0452 UNC 0.241) | CITL mean(Y-p) +0.0005 | mean z -0.012
+   T1 decided by eligibility rule: {'eligibility only': 155, 'neither eligible': 247}
+G4(a) pipeline: PASS {('S0', 'RE-PI'): 0.95, ('S0', 'HB'): 0.967, ('S0', 'CONF'): 0.959, ('S1', 'RE-PI'): 0.951, ('S1', 'HB'): 0.967, ('S1', 'CONF'): 0.96, ('S2', 'RE-PI'): 0.932, ('S2', 'HB'): 0.937, ('S2', 'CONF'): 0.952}
+G4b pooled S0-S4 n=2500 T1: {'inconclusive': 0.432, 'replicates': 0.435, 'reverses': 0.133} | outcomes >= 5%: 3 (need >= 3)
+G4b pooled S0-S4 T2: {'inconclusive': 0.843, 'over-confident': 0.006, 'under-confident': 0.151} | calibrated 0.0 non-calibrated 0.157 (each need >= 0.10) | size S0-S2 non-calibrated {'S0': 0.066, 'S1': 0.05, 'S2': 0.05} (each need <= 0.10)
+T3 pooled S0-S5: {'breaks': 0.249, 'transfers': 0.751}
+G4b T1: PASS | G4b T2: FAIL

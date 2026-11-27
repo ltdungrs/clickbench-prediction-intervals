@@ -1,0 +1,531 @@
+{
+ "_doc": "r5d step-0 corrected copy of 00_meta/engine_map_r5.json (frozen file not edited). Changes: hardcharger: engine hardcharger -> duckdb; ursa: engine ursa -> clickhouse; ravel: engine ravel -> datafusion_spark",
+ "commit": "8efccc91ad98c25540a932b93d2ed1bd3cf2911b",
+ "systems": {
+  "arc": {
+   "basis": "inferred",
+   "engine": "duckdb",
+   "product": "arc"
+  },
+  "cedardb": {
+   "basis": "inferred",
+   "engine": "umbra",
+   "product": "cedardb"
+  },
+  "cedardb-parquet": {
+   "basis": "inferred",
+   "engine": "umbra",
+   "product": "cedardb"
+  },
+  "chdb": {
+   "basis": "inferred",
+   "engine": "clickhouse",
+   "product": "chdb"
+  },
+  "chdb-dataframe": {
+   "basis": "inferred",
+   "engine": "clickhouse",
+   "product": "chdb"
+  },
+  "chdb-parquet-partitioned": {
+   "basis": "inferred",
+   "engine": "clickhouse",
+   "product": "chdb"
+  },
+  "citus": {
+   "basis": "inferred",
+   "engine": "postgres",
+   "product": "citus"
+  },
+  "clickhouse": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-datalake": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-datalake-partitioned": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-iceberg": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-memory": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-parquet": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-parquet-partitioned": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-vortex": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-vortex-partitioned": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "clickhouse-web": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "clickhouse"
+  },
+  "cratedb": {
+   "basis": "name",
+   "engine": "cratedb",
+   "product": "cratedb"
+  },
+  "ctrlb": {
+   "basis": "own-unverified",
+   "engine": "ctrlb",
+   "product": "ctrlb"
+  },
+  "daft-parquet": {
+   "basis": "name",
+   "engine": "daft",
+   "product": "daft"
+  },
+  "daft-parquet-partitioned": {
+   "basis": "name",
+   "engine": "daft",
+   "product": "daft"
+  },
+  "dask": {
+   "basis": "inferred",
+   "engine": "pandas",
+   "product": "dask"
+  },
+  "databend": {
+   "basis": "name",
+   "engine": "databend",
+   "product": "databend"
+  },
+  "datafusion": {
+   "basis": "name",
+   "engine": "datafusion_spark",
+   "product": "datafusion"
+  },
+  "datafusion-partitioned": {
+   "basis": "name",
+   "engine": "datafusion_spark",
+   "product": "datafusion"
+  },
+  "datafusion-vortex": {
+   "basis": "name",
+   "engine": "datafusion_spark",
+   "product": "datafusion"
+  },
+  "datafusion-vortex-partitioned": {
+   "basis": "name",
+   "engine": "datafusion_spark",
+   "product": "datafusion"
+  },
+  "doris": {
+   "basis": "name",
+   "engine": "doris",
+   "product": "doris"
+  },
+  "doris-parquet": {
+   "basis": "name",
+   "engine": "doris",
+   "product": "doris"
+  },
+  "duckdb": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-dataframe": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-datalake": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-datalake-partitioned": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-iceberg": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-memory": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-parquet": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-parquet-partitioned": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-vortex": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckdb-vortex-tuned": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "duckdb"
+  },
+  "duckflight": {
+   "basis": "inferred",
+   "engine": "duckdb",
+   "product": "duckflight"
+  },
+  "elosdb": {
+   "basis": "own-unverified",
+   "engine": "elosdb",
+   "product": "elosdb"
+  },
+  "firebolt": {
+   "basis": "inferred",
+   "engine": "clickhouse",
+   "product": "firebolt"
+  },
+  "firebolt-parquet": {
+   "basis": "inferred",
+   "engine": "clickhouse",
+   "product": "firebolt"
+  },
+  "firebolt-parquet-partitioned": {
+   "basis": "inferred",
+   "engine": "clickhouse",
+   "product": "firebolt"
+  },
+  "gizmosql": {
+   "basis": "inferred",
+   "engine": "duckdb",
+   "product": "gizmosql"
+  },
+  "glaredb": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "glaredb"
+  },
+  "glaredb-partitioned": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "glaredb"
+  },
+  "greenplum": {
+   "basis": "inferred",
+   "engine": "postgres",
+   "product": "greenplum"
+  },
+  "hardcharger": {
+   "basis": "readme-8efccc91",
+   "engine": "duckdb",
+   "product": "hardcharger"
+  },
+  "hyper": {
+   "basis": "name",
+   "engine": "hyper",
+   "product": "hyper"
+  },
+  "hyper-parquet-partitioned": {
+   "basis": "name",
+   "engine": "hyper",
+   "product": "hyper"
+  },
+  "hyper-parquet-single": {
+   "basis": "name",
+   "engine": "hyper",
+   "product": "hyper"
+  },
+  "hyper-web": {
+   "basis": "name",
+   "engine": "hyper",
+   "product": "hyper"
+  },
+  "infino": {
+   "basis": "own-unverified",
+   "engine": "infino",
+   "product": "infino"
+  },
+  "intent-gizmosql": {
+   "basis": "inferred",
+   "engine": "duckdb",
+   "product": "intent-gizmosql"
+  },
+  "kinetica": {
+   "basis": "name",
+   "engine": "kinetica",
+   "product": "kinetica"
+  },
+  "mariadb-columnstore": {
+   "basis": "name",
+   "engine": "mariadb_columnstore",
+   "product": "mariadb-columnstore"
+  },
+  "mariadb-duckdb": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "mariadb-duckdb"
+  },
+  "octosql": {
+   "basis": "name",
+   "engine": "octosql",
+   "product": "octosql"
+  },
+  "opteryx": {
+   "basis": "name",
+   "engine": "opteryx",
+   "product": "opteryx"
+  },
+  "opteryx-parquet": {
+   "basis": "name",
+   "engine": "opteryx",
+   "product": "opteryx"
+  },
+  "opteryx-skene": {
+   "basis": "name",
+   "engine": "opteryx",
+   "product": "opteryx"
+  },
+  "pandas": {
+   "basis": "name",
+   "engine": "pandas",
+   "product": "pandas"
+  },
+  "parseable": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "parseable"
+  },
+  "particledb": {
+   "basis": "own-unverified",
+   "engine": "particledb",
+   "product": "particledb"
+  },
+  "pg_clickhouse": {
+   "basis": "name",
+   "engine": "clickhouse",
+   "product": "pg_clickhouse"
+  },
+  "pg_duckdb-parquet": {
+   "basis": "name",
+   "engine": "duckdb",
+   "product": "pg_duckdb-parquet"
+  },
+  "pg_mooncake": {
+   "basis": "inferred",
+   "engine": "duckdb",
+   "product": "pg_mooncake"
+  },
+  "pgpro_tam": {
+   "basis": "inferred",
+   "engine": "postgres",
+   "product": "pgpro_tam"
+  },
+  "polars": {
+   "basis": "name",
+   "engine": "polars",
+   "product": "polars"
+  },
+  "polars-dataframe": {
+   "basis": "name",
+   "engine": "polars",
+   "product": "polars"
+  },
+  "presto": {
+   "basis": "name",
+   "engine": "presto_trino",
+   "product": "presto"
+  },
+  "presto-datalake": {
+   "basis": "name",
+   "engine": "presto_trino",
+   "product": "presto"
+  },
+  "presto-datalake-partitioned": {
+   "basis": "name",
+   "engine": "presto_trino",
+   "product": "presto"
+  },
+  "presto-iceberg": {
+   "basis": "name",
+   "engine": "presto_trino",
+   "product": "presto"
+  },
+  "presto-partitioned": {
+   "basis": "name",
+   "engine": "presto_trino",
+   "product": "presto"
+  },
+  "questdb": {
+   "basis": "name",
+   "engine": "questdb",
+   "product": "questdb"
+  },
+  "ravel": {
+   "basis": "readme-8efccc91",
+   "engine": "datafusion_spark",
+   "product": "ravel"
+  },
+  "rayforce": {
+   "basis": "own-unverified",
+   "engine": "rayforce",
+   "product": "rayforce"
+  },
+  "sail": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "sail"
+  },
+  "sail-partitioned": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "sail"
+  },
+  "siglens": {
+   "basis": "name",
+   "engine": "siglens",
+   "product": "siglens"
+  },
+  "spark": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "spark"
+  },
+  "spark-auron": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "spark"
+  },
+  "spark-comet": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "spark"
+  },
+  "spark-gluten": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "spark"
+  },
+  "spark-velox": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "spark"
+  },
+  "spiceai-cayenne": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "spiceai"
+  },
+  "spiceai-parquet": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "spiceai"
+  },
+  "spiceai-parquet-partitioned": {
+   "basis": "inferred",
+   "engine": "datafusion_spark",
+   "product": "spiceai"
+  },
+  "starrocks": {
+   "basis": "inferred",
+   "engine": "doris",
+   "product": "starrocks"
+  },
+  "starrocks-parquet": {
+   "basis": "inferred",
+   "engine": "doris",
+   "product": "starrocks"
+  },
+  "starrocks-parquet-partitioned": {
+   "basis": "inferred",
+   "engine": "doris",
+   "product": "starrocks"
+  },
+  "timescaledb": {
+   "basis": "inferred",
+   "engine": "postgres",
+   "product": "timescaledb"
+  },
+  "trino": {
+   "basis": "inferred",
+   "engine": "presto_trino",
+   "product": "trino"
+  },
+  "trino-datalake": {
+   "basis": "inferred",
+   "engine": "presto_trino",
+   "product": "trino"
+  },
+  "trino-datalake-partitioned": {
+   "basis": "inferred",
+   "engine": "presto_trino",
+   "product": "trino"
+  },
+  "trino-iceberg": {
+   "basis": "inferred",
+   "engine": "presto_trino",
+   "product": "trino"
+  },
+  "trino-partitioned": {
+   "basis": "inferred",
+   "engine": "presto_trino",
+   "product": "trino"
+  },
+  "umbra": {
+   "basis": "name",
+   "engine": "umbra",
+   "product": "umbra"
+  },
+  "umbra-parquet": {
+   "basis": "name",
+   "engine": "umbra",
+   "product": "umbra"
+  },
+  "umbra-parquet-partitioned": {
+   "basis": "name",
+   "engine": "umbra",
+   "product": "umbra"
+  },
+  "ursa": {
+   "basis": "readme-8efccc91",
+   "engine": "clickhouse",
+   "product": "ursa"
+  },
+  "velodb": {
+   "basis": "inferred",
+   "engine": "doris",
+   "product": "velodb"
+  },
+  "victorialogs": {
+   "basis": "name",
+   "engine": "victorialogs",
+   "product": "victorialogs"
+  }
+ }
+}

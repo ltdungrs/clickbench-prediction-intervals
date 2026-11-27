@@ -1,0 +1,86 @@
+{
+ "_doc": "H08 plan round 5 pre-registration freeze. The SHA256 of this file is printed in plan_H08_round5.md section 9 and in evidence/e4_stage_2026-11-27/freeze_sha256.txt. P0 must recompute it before parsing any result value and ABORT on mismatch. No field may change after P0 starts; any change is a logged deviation in a new file, never an edit here.",
+ "version": "r5",
+ "frozen_on": "2026-11-27",
+ "tier_label": "Q2 + sub-0.60 user exception",
+ "inputs": {
+  "clickbench_commit": "8efccc91ad98c25540a932b93d2ed1bd3cf2911b",
+  "clickbench_tree_sha": "3ac1f70546061af55b3e847292aff83f9b283c64",
+  "dbbenchmark_commit": "2f05a6fca95116ab65e9cf8af53f9dc144a8023f",
+  "dbbenchmark_time_csv_blob_sha": "9accf2e4653fd85e3396048895b5d17891c5d5e7",
+  "dbbenchmark_time_csv_bytes": 9555344,
+  "engine_map": "00_meta/engine_map_r5.json",
+  "listing_script": "evidence/e4_stage_2026-11-27/g0_r5.py",
+  "synthetic_design_script_r4": "evidence/round4_2026-11-25/g4_design_sim.py"
+ },
+ "population": {
+  "archive_1": "ClickBench dated result files on EC2 instance labels (aws./gcp./azure. managed labels excluded)",
+  "eligibility": "system has >=2 multi-machine campaign weeks (W=7 days from 2024-01-01) and its last multi-machine week shares >=2 machine labels with an earlier multi-machine week",
+  "cap": "at most 2 systems per product (engine_map product field), seeded draw, seed 20261127",
+  "sealing_unit": "engine family (engine_map engine field)",
+  "split": "seeded (20261127) 30% of engine families -> pilot, rest sealed",
+  "expected_counts_from_listing": {"eligible": 105, "after_cap": 70, "families": 28, "pilot_families": 8, "pilot_systems": 19, "sealed_families": 20, "sealed_systems": 51, "engine_leaks": 0},
+  "n3_statement": "Results speak for leaderboard entries re-run on several machines, not for the whole leaderboard."
+ },
+ "measurand": {
+  "y": "natural log of the published hot wall-clock time per query (s), as a reader of the archive sees it; not query execution time (O3-b: no per-process measures exist)",
+  "hot_rule_primary": "min(t2, t3) [ClickBench rule]",
+  "claim": "log ratio (0.010 + t_s1) / (0.010 + t_s2), same machine label and campaign week; per query and geometric mean over queries both answered",
+  "cold": "t1 analysed separately, descriptive only"
+ },
+ "model_labels_N1": {
+  "try": "within-file component (tries 2 and 3): repeatability conditions, VIM 2.20 label allowed (same object, same procedure, short interval)",
+  "campaign": "between-dated-file component within system x machine: 'campaign component' (version and date may change, so NOT labelled VIM 2.22)",
+  "machine": "fixed factor of the measurand (performance of s on m), NOT a precision condition; system x machine interaction estimated as a fixed effect",
+  "vim_2_22_only_where": "db-benchmark same-version re-runs across batches (object fixed)",
+  "vim_2_24": "not used"
+ },
+ "statements": ["T-A (3-try Type A, reference only)", "RE-PI (crossed random-effects prediction interval)", "HB (hierarchical Bayes, partial pooling of per-system variances)", "CONF (split conformal, engine family as exchangeable unit)"],
+ "targets": {
+  "T1_RQ2": {
+   "question": "Which calibrated statement gives the best interval score on held-out campaign weeks?",
+   "data": "sealed set; held-out = each system's last multi-machine week; calibration = earlier weeks",
+   "eligibility": "marginal coverage in [0.90, 0.985] AND 10th-percentile per-family coverage >= 0.80 (nominal 0.95)",
+   "score": "mean interval score, Gneiting-Raftery, alpha 0.05, on log time",
+   "winner_rule": "lowest score among eligible {RE-PI, HB, CONF}, relative margin >= 5% over every other eligible statement AND family-bootstrap (2000 resamples, seed 20261127) 95% CI of each score difference excludes 0",
+   "outcomes": ["RE-PI wins", "HB wins", "CONF wins", "no winner"],
+   "not_a_finding": "T-A under-coverage (expected, Kalibera & Jones 2013; investor N2)"
+  },
+  "T2_RQ3": {
+   "question": "Do claim-level reversal probabilities derived from the variance components predict which adjacent-rank claims reverse in the next campaign?",
+   "claims": "adjacent-rank pairs per machine label in each system pair's last common calibration week, with a hold-out observation of both systems on that machine",
+   "prediction": "P(order reverses in hold-out week) from the T1 winner (RE-PI if 'no winner')",
+   "test": "logistic recalibration slope b of observed reversals on logit(p); family-bootstrap 95% CI",
+   "outcomes": {"calibrated": "CI contains 1 and lies within [0.5, 2]", "over-confident": "CI upper < 1", "under-confident": "CI lower > 1", "inconclusive": "otherwise"},
+   "reframe_O5b": "The share of unsettled claims is reported only as descriptive context, never as the headline (Hassanzadeh & Subramanian 2026 precedent)"
+  },
+  "T3_RQ4": {
+   "question": "Do intervals fitted on data up to the cut cover published numbers after it?",
+   "cut": "2026-06-30 inclusive = calibration; files dated after = test",
+   "statement": "T1 winner (RE-PI if 'no winner')",
+   "outcomes": {"transfers": "marginal coverage >= 0.90", "breaks": "marginal coverage < 0.90"}
+  },
+  "RQ1": "descriptive variance components (try, campaign, machine fixed effects) per engine family with family-bootstrap CIs; no gate",
+  "RQ_S": {"offset_c_s": [0.010, 0.0], "offset_sources": {"0.010": "ClickBench README (round-4 L239)", "0.0": "Fleming & Wallace, CACM 29(3):218-221, 1986, 10.1145/5666.5673 (Crossref metadata verified; full text NOT read; drop this rule if P0 step 0 cannot confirm it)"}, "hot_rule_alternatives": {"min(t2,t3)": "ClickBench", "median(t1,t2,t3)": "adapted from DBMS Metrology TTPv2 median, Currim et al. TODS 2016 p.3:33"}, "dropped_r4_rules": ["mean(t2,t3): no published source found"], "report": "Kendall tau and rank-change counts only; outside every coverage test"}
+ },
+ "pilot_P0": {
+  "approval": "user 2026-11-27 (NEEDS_USER.md end); runs only after this freeze is hashed and after the investor argument round on plan r5",
+  "machine": "Máy 1 (i7-9750H, 31.9 GB RAM), CPU only, one Python process at below-normal priority, no Docker/GPU/WSL2, not while another pilot uses the CPU",
+  "budget_machine_hours": [4, 8],
+  "downloads_max_bytes": 15000000,
+  "downloads": ["pilot systems' EC2-label result JSONs at 8efccc91 (listing size 1,313,411 bytes, 656 files)", "db-benchmark time.csv at 2f05a6fc (9,555,344 bytes)"],
+  "abort_if": "measured download size differs from the listing by more than 10% or exceeds downloads_max_bytes",
+  "step0": "verify every 'inferred' lineage in engine_map against the system's README/scripts at 8efccc91 (no result values); if a correction moves a family across the split, redraw with the same seed BEFORE parsing values and log it",
+  "gates": {
+   "G0_data": "pass if >= 95% of pilot files parse into 43 queries x 3 tries AND >= 17 of 19 pilot systems keep a complete crossed block after null tries are removed; db-benchmark M-R count: number of (solution, version, machine_type, task, data) keys with >= 2 batches is REPORTED; if < 5 solutions have >= 3 such keys, the db-benchmark leg is cut to per-machine RQ1 only (scope cut, not NO-GO)",
+   "G4_pipeline": "(a) on synthetic data with known components, RE-PI and CONF coverage within 0.95 +/- 0.02 in scenarios S0-S2 and T-A coverage within +/- 0.03 of evidence/round4_2026-11-25/g4_design_sim_stdout.txt; fail -> fix code, rerun (a) only",
+   "G4b_target_identifiability": "on 500 synthetic replicates per scenario S0-S4 with the pilot's own design (19 systems, 8 families, observed cell pattern from the listing): at least 3 of the 4 T1 outcomes each occur in >= 5% of all replicates, AND for T2 both 'calibrated' and a non-calibrated outcome occur in >= 10% of replicates; fail -> KILL (target cannot come out either way)",
+   "G2_campaign": "campaign component family-bootstrap 95% CI excludes 0 AND its share of total variance of y < 0.90; fail -> KILL",
+   "G3_informative": "all three calibrated statements give finite intervals on >= 80% of held-out cells AND >= 30 adjacent-rank claim pairs with a hold-out observation in the pilot; fail -> NO-GO",
+   "G1_temporal": ">= 10 pilot systems have post-cut files on >= 2 machine labels also present before the cut; fail -> RQ4 dropped (scope cut, not NO-GO)",
+   "decision": "GO iff G0, G4, G4b, G2, G3 pass. KILL on G4b or G2 failure. Thresholds never changed after the first real value is parsed. The pilot never reports effect sizes for the paper."
+  }
+ },
+ "e4_staging_after_GO": ["E3 partial pooling already in RQ2 (HB); repetition planner positioned against Maricq OSDI 2018 CONFIRM and Kalibera & Jones 2013", "open annotation tool for the leaderboard (intervals, reversal probabilities)", "E2 archive widening: JSONBench / RTABench / VectorDBBench only after licence and multi-campaign checks", "E1 laptop anchor leg: needs its own user approval"],
+ "stop_rule": "KILL or NO-GO ends H08 dispatch; producer reports cost and machine-hours and the user decides."
+}

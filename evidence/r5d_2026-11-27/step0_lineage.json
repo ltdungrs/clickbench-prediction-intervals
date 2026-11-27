@@ -1,0 +1,77 @@
+{
+ "checked": [
+  "arc",
+  "cedardb",
+  "cedardb-parquet",
+  "chdb",
+  "chdb-dataframe",
+  "citus",
+  "ctrlb",
+  "dask",
+  "duckflight",
+  "elosdb",
+  "firebolt",
+  "firebolt-parquet",
+  "gizmosql",
+  "glaredb",
+  "glaredb-partitioned",
+  "greenplum",
+  "hardcharger",
+  "infino",
+  "intent-gizmosql",
+  "parseable",
+  "particledb",
+  "pg_mooncake",
+  "pgpro_tam",
+  "ravel",
+  "rayforce",
+  "sail",
+  "sail-partitioned",
+  "spark",
+  "spark-gluten",
+  "spiceai-cayenne",
+  "spiceai-parquet-partitioned",
+  "starrocks",
+  "starrocks-parquet",
+  "timescaledb",
+  "trino-datalake-partitioned",
+  "trino-partitioned",
+  "ursa",
+  "velodb"
+ ],
+ "corrections": [
+  {
+   "from_engine": "hardcharger",
+   "grade": "direct",
+   "quote": "Hardcharger 2.14.0 runs on its own engine, [Hardcharger Engine](...) v2.0.1, a fork derived from DuckDB 2.0.1 and modified for performance",
+   "source": "hardcharger/README.md @8efccc91",
+   "system": "hardcharger",
+   "to_engine": "duckdb"
+  },
+  {
+   "from_engine": "ursa",
+   "grade": "direct",
+   "quote": "Ursa is a research project based on ClickHouse to make ClickHouse faster than Umbra.",
+   "source": "ursa/README.md @8efccc91",
+   "system": "ursa",
+   "to_engine": "clickhouse"
+  },
+  {
+   "from_engine": "ravel",
+   "grade": "indirect (merge-when-plausible rule of engine_map_r5 _doc)",
+   "quote": "q28 averages `octet_length(\"URL\")`. ClickHouse's `length()` counts bytes and DataFusion's counts characters, so `octet_length` is the faithful translation",
+   "source": "ravel/README.md @8efccc91 line 280-282",
+   "system": "ravel",
+   "to_engine": "datafusion_spark"
+  }
+ ],
+ "notes": {
+  "confirmed_by_readme_or_tags": "chdb* + firebolt* tag 'ClickHouse derivative'; duckflight/gizmosql/intent-gizmosql/pg_mooncake tag 'DuckDB derivative'; intent-gizmosql README fork of GizmoSQL embedding DuckDB; greenplum/citus/timescaledb/pgpro_tam PostgreSQL; spark/spark-gluten 'Spark derivative'; spiceai-cayenne README 'built on Apache DataFusion'; starrocks/velodb Doris; elosdb/rayforce/particledb README own engine",
+  "hardcharger_product": "README: 'successor to GizmoSQL'; product kept 'hardcharger' (separately named product, like intent-gizmosql); only engine corrected",
+  "infino": "README mentions the `datafusion` entry only for identical queries.sql; no lineage stated -> kept own family",
+  "no_readme_or_no_statement": "arc, cedardb, cedardb-parquet, chdb, chdb-dataframe, citus, ctrlb, dask, firebolt, firebolt-parquet, gizmosql, glaredb, glaredb-partitioned, pg_mooncake, sail, sail-partitioned, timescaledb have no README at 8efccc91; template.json tags / install scripts checked; no statement contradicting the map -> kept",
+  "velodb": "README: 'the engine itself is the same Apache Doris distribution' -> doris confirmed (template.json tag 'ClickHouse derivative' contradicts README; README wins, no change)"
+ },
+ "sources": "README.md, template.json, install of each system at ClickBench 8efccc91 (raw.githubusercontent.com), saved under evidence/r5d_2026-11-27/step0_src/; no result file read",
+ "written_utc": "2026-11-27T09:14:04Z"
+}
