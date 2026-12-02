@@ -1,0 +1,58 @@
+currim2016metrology	CROSSREF	10.1145/2996454	HTTP 200	DBMS Metrology	journal-article
+kalibera2013rigorous	CROSSREF	10.1145/2464157.2464160	HTTP 200	Rigorous benchmarking in reasonable time	proceedings-article
+jahns2026conformal	CROSSREF	10.1145/3832783.3837425	HTTP 200	Assessing Uncertainty in Performance Modeling: Conformal Prediction vs. Bayesian Regressio	proceedings-article
+baresi2023vm	CROSSREF	10.1002/spe.3244	HTTP 200	A multi‐faceted analysis of the performance variability of virtual machines	journal-article
+laaber2019cloud	CROSSREF	10.1007/s10664-019-09681-1	HTTP 200	Software microbenchmarking in the cloud. How bad is it really?	journal-article
+raasveldt2018fair	CROSSREF	10.1145/3209950.3209955	HTTP 200	Fair Benchmarking Considered Difficult	proceedings-article
+mytkowicz2009wrong	CROSSREF	10.1145/1508244.1508275	HTTP 200	Producing wrong data without doing anything obviously wrong!	proceedings-article
+georges2007rigorous	CROSSREF	10.1145/1297027.1297033	HTTP 200	Statistically rigorous java performance evaluation	proceedings-article
+hoefler2015scientific	CROSSREF	10.1145/2807591.2807644	HTTP 200	Scientific benchmarking of parallel computing systems	proceedings-article
+fleming1986lie	CROSSREF	10.1145/5666.5673	HTTP 200	How not to lie with statistics: the correct way to summarize benchmark results	journal-article
+gneiting2007scoring	CROSSREF	10.1198/016214506000001437	HTTP 200	Strictly Proper Scoring Rules, Prediction, and Estimation	journal-article
+lei2018conformal	CROSSREF	10.1080/01621459.2017.1307116	HTTP 200	Distribution-Free Predictive Inference for Regression	journal-article
+brier1950	CASE-FIX	Crossref stores title/author in all capitals; converted to sentence/title case: Verification of forecasts expressed in terms of probability
+brier1950	CROSSREF	10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2	HTTP 200	Verification of forecasts expressed in terms of probability	journal-article
+murphy1973partition	CROSSREF	10.1175/1520-0450(1973)012<0595:ANVPOT>2.0.CO;2	HTTP 200	A New Vector Partition of the Probability Score	journal-article
+vehtari2021rhat	CROSSREF	10.1214/20-BA1221	HTTP 200	Rank-Normalization, Folding, and Localization: An Improved Rˆ for Assessing Convergence of	journal-article
+field2007cluster	CROSSREF	10.1111/j.1467-9868.2007.00593.x	HTTP 200	Bootstrapping Clustered Data	journal-article
+henning2025cloud	CROSSREF	10.1145/3696630.3728563	HTTP 200	When Should I Run My Application Benchmark?	proceedings-article
+laaber2018evaluation	CROSSREF	10.1145/3196398.3196407	HTTP 200	An evaluation of open-source software microbenchmark suites for continuous performance ass	proceedings-article
+laaber2020dynamic	CROSSREF	10.1145/3368089.3409683	HTTP 200	Dynamically reconfiguring software microbenchmarks: reducing execution time without sacrif	proceedings-article
+laaber2021unstable	CROSSREF	10.1007/s10664-021-09996-y	HTTP 200	Predicting unstable software benchmarks using static source code features	journal-article
+laaber2021prioritization	CROSSREF	10.1007/s10664-021-10037-x	HTTP 200	Applying test case prioritization to software microbenchmarks	journal-article
+traini2022steady	CROSSREF	10.1007/s10664-022-10247-x	HTTP 200	Towards effective assessment of steady state performance in Java software: are we there ye	journal-article
+traini2024aidriven	CROSSREF	10.1145/3691620.3695017	HTTP 200	AI-driven Java Performance Testing: Balancing Result Quality with Testing Time	proceedings-article
+barrett2017warmup	CROSSREF	10.1145/3133876	HTTP 200	Virtual machine warmup blows hot and cold	journal-article
+leitner2016patterns	CROSSREF	10.1145/2885497	HTTP 200	Patterns in the Chaos—A Study of Performance Variation and Predictability in Public IaaS C	journal-article
+papadopoulos2021principles	CROSSREF	10.1109/tse.2019.2927908	HTTP 200	Methodological Principles for Reproducible Performance Evaluation in Cloud Computing	journal-article
+bulej2020duet	CROSSREF	10.1145/3358960.3379132	HTTP 200	Duet Benchmarking: Improving Measurement Accuracy in the Cloud	proceedings-article
+daly2020changepoint	CROSSREF	10.1145/3358960.3375791	HTTP 200	The Use of Change Point Detection to Identify Software Performance Regressions in a Contin	proceedings-article
+costa2021jmh	CROSSREF	10.1109/tse.2019.2925345	HTTP 200	What's Wrong with My Benchmark Results? Studying Bad Practices in JMH Benchmarks	journal-article
+stefan2017unit	CROSSREF	10.1145/3030207.3030226	HTTP 200	Unit Testing Performance in Java Projects	proceedings-article
+leitner2017exploratory	CROSSREF	10.1145/3030207.3030213	HTTP 200	An Exploratory Study of the State of Practice of Performance Testing in Java-Based Open So	proceedings-article
+liao2020blackbox	CROSSREF	10.1007/s10664-020-09866-z	HTTP 200	Using black-box performance models to detect performance regressions under varying workloa	journal-article
+ocariza2022bisection	CROSSREF	10.1007/s10664-022-10152-3	HTTP 200	On the Effectiveness of Bisection in Performance Regression Localization	journal-article
+he2019pt4cloud	CROSSREF	10.1145/3338906.3338912	HTTP 200	A statistics-based performance testing methodology for cloud applications	proceedings-article
+jiang2015survey	CROSSREF	10.1109/tse.2015.2445340	HTTP 200	A Survey on Load Testing of Large-Scale Software Systems	journal-article
+nguyen2012spc	CROSSREF	10.1145/2188286.2188344	HTTP 200	Automated detection of performance regressions using statistical process control technique	proceedings-article
+shang2015counters	CROSSREF	10.1145/2668930.2688052	HTTP 200	Automated Detection of Performance Regressions Using Regression Models on Clustered Perfor	proceedings-article
+huang2014prioritization	CROSSREF	10.1145/2568225.2568232	HTTP 200	Performance regression testing target prioritization via performance risk analysis	proceedings-article
+oliveira2017perphecy	CROSSREF	10.1109/icst.2017.17	HTTP 200	Perphecy: Performance Regression Test Selection Made Simple but Effective	proceedings-article
+alghamdi2016stop	CROSSREF	10.1109/icsme.2016.46	HTTP 200	An Automated Approach for Recommending When to Stop Performance Tests	proceedings-article
+abedi2017repeatable	CROSSREF	10.1145/3030207.3030229	HTTP 200	Conducting Repeatable Experiments in Highly Variable Cloud Computing Environments	proceedings-article
+eismann2020microservices	CROSSREF	10.1145/3358960.3379124	HTTP 200	Microservices: A Performance Tester's Dream or Nightmare?	proceedings-article
+bezemer2019devops	CROSSREF	10.1145/3297663.3309672	HTTP 200	How is Performance Addressed in DevOps?	proceedings-article
+grambow2023faas	CROSSREF	10.1145/3631295.3631395	HTTP 200	Efficiently Detecting Performance Changes in FaaS Application Releases	proceedings-article
+samoaa2021parameterization	CROSSREF	10.1145/3427921.3450243	HTTP 200	An Exploratory Study of the Impact of Parameterization on JMH Measurement Results in Open-	proceedings-article
+jangali2023jmh	CROSSREF	10.1109/tse.2022.3188005	HTTP 200	Automated Generation and Evaluation of JMH Microbenchmark Suites From Unit Tests	journal-article
+scheuner2018estimating	CROSSREF	10.1109/cloud.2018.00019	HTTP 200	Estimating Cloud Application Performance Based on Micro-Benchmark Profiling	proceedings-article
+collberg2016repeatability	CROSSREF	10.1145/2812803	HTTP 200	Repeatability in computer systems research	journal-article
+chen2017exploratory	CROSSREF	10.1109/icsme.2017.13	HTTP 200	An Exploratory Study of Performance Regression Introducing Code Changes	proceedings-article
+reichelt2019peass	CROSSREF	10.1109/ase.2019.00123	HTTP 200	PeASS: A Tool for Identifying Performance Changes at Code Level	proceedings-article
+ding2020release	CROSSREF	10.1145/3377811.3380351	HTTP 200	Towards the use of the readily available tests from the release pipeline as performance te	proceedings-article
+laaber2024prioritization	CROSSREF	10.1109/tse.2024.3380836	HTTP 200	Evaluating Search-Based Software Microbenchmark Prioritization	journal-article
+fleming2023hunter	CROSSREF	10.1145/3578244.3583719	HTTP 200	Hunter: Using Change Point Detection to Hunt for Performance Regressions	proceedings-article
+henning2025cloud	SWITCH	arXiv 2504.11826 replaced by published version (FSE Companion '25, DOI 10.1145/3696630.3728563; Crossref authors and title match the preprint), checked 2026-12-02
+hassanzadeh2026same	ARXIV	2610.13823	HTTP 403	CARRIED-OVER: entry generated by this script from the arXiv API on 2026-11-27 (generated/refs_verified_before_expansion.bib); arXiv API refused the re-query
+maricq2018taming	PUBLISHER-META	https://www.usenix.org/conference/osdi18/presentation/maricq	HTTP 200	fetched 2026-12-02	  author = {Maricq, Aleksander and Duplyakin, Dmitry and Jimenez, Ivo and Maltzahn, Carlos and Stutsman, Ryan and Ricci, Robert},   title = {{Taming Performance
+steinert2026cloudspecs	PUBLISHER-META	https://www.vldb.org/cidrdb/papers/2026/p17-steinert.pdf	HTTP 200	fetched 2026-12-02	  author = {Steinert, Till and Kuschewski, Maximilian and Leis, Viktor},   title = {{Cloudspecs: Cloud Hardware Evolution Through the Looking Glass}},

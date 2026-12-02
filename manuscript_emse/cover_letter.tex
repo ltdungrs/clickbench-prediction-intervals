@@ -1,0 +1,55 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={},pdfauthor={},pdfsubject={},pdfkeywords={},pdfcreator={},pdfproducer={}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.7em}
+\pagestyle{empty}
+\input{generated/numbers.tex}
+\begin{document}
+
+2 December 2026
+
+The Editors-in-Chief\\
+\textit{Empirical Software Engineering}
+
+Dear Editors-in-Chief,
+
+On behalf of all six authors, I submit the manuscript entitled \textbf{``How far can published benchmark timings be trusted? A
+pre-registered empirical study of prediction intervals on the ClickBench result archive''} for consideration as a research
+article in \textit{Empirical Software Engineering}.
+
+Performance engineers rely on published benchmark timings to choose systems and to set regression thresholds, yet a public
+leaderboard publishes one hot wall-clock time per query, machine and submission. We ask, in a pre-registered study with a pilot
+and a sealed, once-executed confirmatory run, how reliable such published performance claims are as predictions: do interval
+statements fitted to a system's earlier submissions in the ClickBench result archive cover what it publishes next? The study
+covers \ListSys{} listed systems (\AnaSys{} analysed, \AnaFam{} engine families).
+
+Only split conformal intervals met the pre-registered coverage-eligibility rule (coverage \ConfCov), so the replication of a recent
+conformal-versus-Bayesian comparison from the software performance-modelling literature is classified as replicating by
+eligibility; the planned interval-score test was not reached. A hierarchical Bayesian statement under-covered (\HbCov).
+Random-effects intervals refitted on files up to \CutDate{} covered \TThreePrim{} of later timings, below the pre-registered 0.90.
+We report the negative and inconclusive parts as they came out, together with the deviations from the pre-registration.
+
+We believe the work fits the journal's empirical focus and its encouragement of studies that can be replicated: the manuscript
+gives prominent attention to threats to validity and replicability, and the derived data set, pre-registration files, analysis
+code and run outputs are publicly available at \url{https://github.com/ltdungrs/clickbench-prediction-intervals} (tag v1.1.0-emse), with scripts that
+regenerate every number, table and figure.
+
+We confirm that this manuscript is original, has not been published previously, and is not under consideration for publication
+elsewhere. All six authors have read and approved the submission and declare no competing interests. An overlapping group of
+authors is preparing a related but distinct manuscript on logic-oracle testing of database management systems that may be
+submitted later; it shares no data, research questions or results with this submission.
+
+Thank you for considering our manuscript.
+
+Sincerely,
+
+Dung Le Trung (corresponding author), on behalf of all authors\\
+FPT School of Business and Technology (FSB), FPT University, Ho Chi Minh City, Vietnam\\
+E-mail: \href{mailto:dunglt25ms23335@fpt.edu.vn}{dunglt25ms23335@fpt.edu.vn}
+
+\end{document}

@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Exploratory subgroup coverage of the three 95\% interval statements on the hold-out week (not pre-registered; defined after the confirmatory results were known). Family-weighted coverage with family-bootstrap 95\% percentile intervals in brackets; rows, systems and families with test rows per subgroup. Subgroups are descriptive and overlap across splits; no test was performed.}\label{tab:explore}
+\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrlll@{}}
+\toprule
+Subgroup & Rows & Sys. & Fam. & CONF & RE-PI & HB \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Architecture}} \\
+\quad Arm (Graviton) & 2,898 & 37 & 13 & 0.980 [0.96, 1.00] & 0.939 [0.90, 0.97] & 0.879 [0.78, 0.95] \\
+\quad x86 & 9,626 & 44 & 15 & 0.958 [0.93, 0.98] & 0.903 [0.85, 0.95] & 0.823 [0.70, 0.91] \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Instance type}} \\
+\quad bare metal & 5,062 & 43 & 14 & 0.955 [0.92, 0.98] & 0.888 [0.82, 0.95] & 0.813 [0.66, 0.93] \\
+\quad virtualised & 7,462 & 39 & 14 & 0.964 [0.94, 0.99] & 0.912 [0.86, 0.95] & 0.824 [0.70, 0.91] \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{History}} \\
+\quad 1 week & 3,867 & 22 & 13 & 0.992 [0.97, 1.00] & 0.970 [0.92, 1.00] & 0.875 [0.73, 0.97] \\
+\quad 2--3 weeks & 4,981 & 33 & 14 & 0.972 [0.95, 0.99] & 0.910 [0.83, 0.96] & 0.780 [0.62, 0.90] \\
+\quad 4+ weeks & 3,676 & 21 & 8 & 0.910 [0.80, 0.98] & 0.808 [0.64, 0.92] & 0.864 [0.81, 0.91] \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Hot time}} \\
+\quad $<$0.1 s & 3,481 & 37 & 14 & 0.955 [0.92, 0.98] & 0.891 [0.82, 0.95] & 0.853 [0.72, 0.94] \\
+\quad 0.1--1 s & 4,493 & 41 & 15 & 0.964 [0.93, 0.99] & 0.862 [0.76, 0.94] & 0.786 [0.62, 0.91] \\
+\quad $\geq$1 s & 4,550 & 42 & 15 & 0.952 [0.92, 0.98] & 0.888 [0.82, 0.95] & 0.816 [0.69, 0.92] \\
+\bottomrule
+\end{tabular}
+\end{table}

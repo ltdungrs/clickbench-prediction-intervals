@@ -43,3 +43,19 @@ Seed: 20261127.
 
 Source code: MIT (see `LICENSE`). Run outputs and derived tables are derived from the ClickBench archive and are
 distributed under CC BY-NC-SA 4.0, as is the upstream data.
+
+## EMSE version (tag `v1.1.0-emse`)
+
+`manuscript_emse/` holds the version submitted to *Empirical Software Engineering* (retitled "How far can published benchmark
+timings be trusted? A pre-registered empirical study of prediction intervals on the ClickBench result archive"). Data, confirmatory
+numbers and tables are unchanged: `manuscript_emse/generated/numbers.*` and `tables/tab_{data,pilot,t1,t2}.tex` are byte-identical
+to `manuscript/`.
+
+- `manuscript_emse/scripts/explore.py` writes the **exploratory, not pre-registered** subgroup analyses (defined 2026-12-02, after
+  the confirmatory results were known) to `generated/explore.{json,tex}` and `tables/tab_explore.tex`; see
+  `manuscript_emse/EXPLORATORY_LOG.md`. It needs the raw ClickBench files fetched by the driver into
+  `evidence/r5d_2026-11-27/raw/clickbench` and refuses to run if the frozen loader/core/design hashes differ.
+- `manuscript_emse/scripts/find_refs.py` and `verify_refs.py` build the bibliography from Crossref/OpenAlex/arXiv responses;
+  `generated/refs_candidates_log.txt` lists every match (fetched abstracts are kept privately, not redistributed).
+- `python -I manuscript_emse/build.py` regenerates numbers, exploratory outputs, figures, tables and the PDF (needs pdflatex/bibtex).
+Licences as above: code MIT; derived data, outputs and generated tables CC BY-NC-SA 4.0.

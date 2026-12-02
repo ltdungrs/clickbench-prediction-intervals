@@ -1,0 +1,603 @@
+%% H08 manuscript, EMSE version (2026-12-02). Target: Empirical Software Engineering (Springer), subscription route, single-blind.
+%% Reframed from the J. Supercomputing version (desk-rejected 2026-12-01, out of scope); data, numbers and results unchanged.
+%% Every number below is a macro from generated/numbers.tex (scripts/derive_numbers.py). Do not type numbers into this file.
+\documentclass[pdflatex,sn-basic]{sn-jnl}
+
+\usepackage{graphicx}%
+\usepackage{amsmath,amssymb,amsfonts}%
+\usepackage{booktabs}%
+\usepackage{xcolor}%
+\usepackage{textcomp}%
+\usepackage{url}%
+\raggedbottom
+
+\input{generated/numbers.tex}
+\input{generated/explore.tex}
+
+\setlength{\oddsidemargin}{\dimexpr(\paperwidth-\textwidth)/2-1in\relax}
+\setlength{\evensidemargin}{\oddsidemargin}
+
+\begin{document}
+
+\title[Can published benchmark timings be trusted?]{How far can published benchmark timings be trusted? A pre-registered
+empirical study of prediction intervals on the ClickBench result archive}
+
+\author*[1]{\fnm{Dung} \sur{Le Trung}}\email{dunglt25ms23335@fpt.edu.vn}
+
+\author[1]{\fnm{Dat} \sur{Lam Quoc}}
+
+\author[1]{\fnm{Truong} \sur{Nguyen Xuan}}
+
+\author[1]{\fnm{Quang} \sur{Le Nhut Thanh}}
+
+\author[1]{\fnm{Trung} \sur{Lam Van}}
+
+\author[1]{\fnm{Loi} \sur{Truong Nguyen Thang}}
+
+\affil*[1]{\orgdiv{FPT School of Business and Technology (FSB)}, \orgname{FPT University}, \orgaddress{\city{Ho Chi Minh City}, \country{Vietnam}}}
+
+\abstract{\textbf{Context:} Performance engineers rely on published benchmark timings to choose systems and to set
+regression thresholds, yet a public leaderboard publishes only one hot wall-clock time per query, machine and submission.
+\textbf{Objective:} We assess how reliable such published performance claims are as predictions: do interval statements fitted to
+a system's earlier submissions cover what it publishes next? \textbf{Method:} A pre-registered empirical study on the ClickBench
+result archive pinned to one commit, with a pilot on disjoint engine families and a sealed confirmatory run executed once from
+hash-frozen code (\ListSys{} systems listed, \AnaSys{} analysed, \AnaFam{} engine families). Random-effects, hierarchical Bayesian
+and split conformal intervals were evaluated with a family-level bootstrap. \textbf{Results:} In the pilot, the spread between
+campaigns of the same system was \PilotRatio{} times the spread between hot tries inside one run. Only split conformal intervals met
+the coverage-eligibility rule (coverage \ConfCov), so the replication of a recent conformal-versus-Bayesian comparison is classified
+as replicating by eligibility; the planned interval-score test was not reached. The hierarchical Bayesian statement under-covered
+(\HbCov). Random-effects intervals refitted on files up to \CutDate{} covered \TThreePrim{} of later timings, below the
+pre-registered 0.90. Descriptively, \TwoRev{} of \TwoPairs{} adjacent pairs reversed in the hold-out week. \textbf{Conclusions:}
+On this archive, within-run repetitions understate the variation to expect at the next published submission, and a single
+leaderboard number is better read with an interval from the system's own submission history. Results are limited to one archive
+and EC2 machine labels; code and derived data are public.}
+
+\keywords{Performance engineering, Benchmarking, Prediction intervals, Pre-registration, Replication, Performance testing}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Database engines are compared every day through public benchmark leaderboards. ClickBench, maintained in the
+\texttt{ClickHouse/ClickBench} repository, is one of the most visible: vendors and contributors submit result files for an
+analytical workload of 43 queries, each run three times on a named cloud machine, and the site ranks the submissions. The
+benchmark's own documentation is candid about what such a number can carry: ``Every query is run only a few times. This allows
+for some variability in the results.'' A reader who sees two engines a few percent apart on the same machine label therefore
+faces a practical question that the leaderboard does not answer: if the same systems were submitted again, would the next
+published timing fall where the current one suggests?
+
+For software performance engineering this question is practical. Developers and operators use published benchmark numbers to
+select a system, to justify a migration, and to decide how large a change in measured time must be before it counts as a
+regression; how such decisions handle measurement variability has long been a concern of performance-evaluation and empirical
+software engineering research~\citep{kalibera2013rigorous,laaber2019cloud}. A published leaderboard number is a performance claim
+made by someone else, and its reliability as a prediction of the next published measurement is an empirical property that can be
+tested on the archive itself.
+
+The variability of execution times is not a new topic. Measurement protocols that make a single DBMS query time repeatable on a
+controlled machine exist~\citep{currim2016metrology}; rules for how many repetitions are needed and how to put a confidence interval
+on a speed-up ratio are standard in systems research~\citep{kalibera2013rigorous,georges2007rigorous,hoefler2015scientific};
+experimental set-ups can bias results in ways a single run cannot reveal~\citep{mytkowicz2009wrong}; and cloud performance
+variability has been measured repeatedly with self-run
+experiments~\citep{laaber2019cloud,baresi2023vm,henning2025cloud}. What these studies share is that the authors run the systems
+themselves. A leaderboard archive is different: its numbers were produced by other people, at other times, on machines that are
+named but not controlled, and readers consume them as they are published.
+
+This paper studies those published numbers as data. It does not propose a new interval method. It asks whether three established
+ways of attaching an interval to a published hot timing, fitted only on a system's earlier submissions, cover what that system
+publishes later. The study was pre-registered in several rounds, including a synthetic power check, a pilot on a disjoint set of
+engine families with go/no-go gates, and a sealed confirmatory run executed once from hash-frozen code. We report three targets:
+\begin{itemize}
+\item T1, a domain-transfer replication of the direction reported by \citet{jahns2026conformal}, who found conformal
+prediction intervals correct and narrower than a Bayesian standard for configurable-software performance;
+\item T3, a temporal transfer test: do random-effects intervals fitted on files dated up to a fixed cut date cover later published
+timings at the pre-named level of 0.90?
+\item T2, a descriptive account of how often adjacent leaderboard orderings reverse in a system's next campaign. T2 was a
+confirmatory target in earlier rounds and was demoted to description before any archive data were downloaded, because synthetic
+checks showed it could not be decided at the available sample size (Section~\ref{sec:prereg}).
+\end{itemize}
+
+The findings are mixed, and we report them as they came out. Only the conformal statement met the pre-registered coverage
+eligibility, so T1 is classified as \emph{replicates by eligibility}; the pre-registered interval-score comparison, which is the
+substance of the hypothesis, was not performed. The hierarchical Bayesian statement converged but under-covered. The temporal
+transfer test \emph{breaks}. The reversal data are wide and support no calibration verdict.
+
+The contribution is therefore an empirical one: a sealed, pre-registered evaluation of interval statements on a public database
+leaderboard archive, with its negative and inconclusive parts reported, and with a reproducible pipeline that pins the archive to a
+commit and re-derives every reported number. Section~\ref{sec:related} positions the work, Section~\ref{sec:design} describes the
+data, statements and pre-registered rules, Section~\ref{sec:results} reports results, Section~\ref{sec:discussion} discusses them,
+Section~\ref{sec:threats} lists threats to validity, Section~\ref{sec:conclusion} concludes, and
+Section~\ref{sec:repro} documents reproducibility.
+
+\section{Background and related work}\label{sec:related}
+
+Performance engineering research in software engineering has studied measurement noise mostly from the side of the person who runs
+the measurement. We group that work by the question it answers and then state what is different about a published archive.
+
+\paragraph{Repeatable measurement and rigorous evaluation.} \citet{currim2016metrology} study why DBMS query times are not
+repeatable, model the sources of variance with operating-system measures, and derive a protocol that makes a single measured time
+repeatable on identical lab machines; they note that ``such variability must be accommodated in the experimental design and
+analysis''. \citet{raasveldt2018fair} catalogue pitfalls in comparing database systems, which is why we restrict every comparison
+to one machine label and one benchmark definition. \citet{kalibera2013rigorous} show how to allocate repetitions to the levels where
+uncertainty arises and how to report a confidence interval for an execution-time ratio; \citet{georges2007rigorous} and
+\citet{hoefler2015scientific} give statistically rigorous reporting rules for managed runtimes and parallel systems;
+\citet{mytkowicz2009wrong} show that innocuous set-up details bias measurements; and \citet{maricq2018taming} build a tool that
+recommends repetition counts with nonparametric confidence intervals. The geometric mean as a benchmark summary follows
+\citet{fleming1986lie}. All of these concern experiments the analyst controls.
+
+\paragraph{Warm-up and steady state.} For managed runtimes, \citet{barrett2017warmup} use changepoint analysis to decide whether a
+benchmark reached a steady state at all, challenging the practice of discarding a fixed warm-up phase. \citet{traini2022steady}
+show that Java microbenchmarks do not always reach a steady state and that developers' warm-up estimates are often inaccurate, and
+\citet{traini2024aidriven} predict the end of warm-up with time-series classification to balance result quality and testing time. ClickBench separates a cold first try from two hot tries; our measurand is the hot time,
+so warm-up enters only through the benchmark's own definition.
+
+\paragraph{Variability in cloud environments.} \citet{leitner2016patterns} review the literature on performance predictability in
+IaaS clouds and test hypotheses about it on four providers, finding a strong multitenancy effect for some providers and no clear
+time-of-day or day-of-week effect;
+\citet{laaber2019cloud} measure the variability of software microbenchmarks across cloud instances; \citet{abedi2017repeatable}
+use EC2 traces to show that common comparison methodologies can report a difference between identical systems and study the
+Randomized Multiple Interleaved Trials (RMIT) method; \citet{bulej2020duet} run compared artifacts in parallel (duet
+benchmarking) to improve accuracy on shared machines; \citet{he2019pt4cloud} propose a nonparametric, bootstrap-based methodology
+for cloud performance testing; \citet{scheuner2018estimating} use micro-benchmark profiles to predict application performance
+across EC2 services; \citet{baresi2023vm} analyse the variability of virtual machines across providers; and
+\citet{henning2025cloud} study when to run an application benchmark given variability over time. \citet{papadopoulos2021principles}
+propose eight methodological principles for reproducible performance evaluation in the cloud. These studies characterise or reduce
+variability in self-run campaigns; we cannot control the machines behind a submission, so we treat the machine label as a fixed
+factor and estimate a campaign component that mixes cloud, software-version and submitter effects.
+
+\paragraph{Microbenchmark reliability and stability.} \citet{laaber2018evaluation} assess whether open-source microbenchmark
+suites in Java and Go can deliver quick feedback in continuous integration and find benchmarks with result variability of 50\% or
+higher; \citet{laaber2020dynamic} stop benchmark
+executions dynamically once results are stable; \citet{laaber2021unstable} predict whether a benchmark is unstable, that is,
+shows high variability among repeated measurements, from static source-code features. \citet{costa2021jmh} find bad practices in
+JMH benchmarks of open-source systems; \citet{samoaa2021parameterization} study the effect of JMH parameterization;
+\citet{jangali2023jmh} generate microbenchmarks from unit tests. \citet{stefan2017unit} and \citet{leitner2017exploratory} report
+that performance testing is far less common and less standardised than functional testing in open-source Java projects, and
+\citet{laaber2021prioritization} and \citet{laaber2024prioritization} adapt test-case prioritisation to microbenchmark suites so
+that large performance changes are found sooner.
+
+\paragraph{Performance regression detection and thresholds.} \citet{nguyen2012spc} detect regressions in performance counters with
+statistical process control charts, \citet{shang2015counters} with regression models on clustered counters, and
+\citet{liao2020blackbox} with black-box performance models under varying workloads. \citet{huang2014prioritization} and
+\citet{oliveira2017perphecy} decide which commits or tests deserve a performance run; \citet{chen2017exploratory} study the code
+changes that introduce regressions; \citet{reichelt2019peass} repeat unit-test measurements across versions and apply a
+statistical test; \citet{ocariza2022bisection} evaluate bisection for localising regressions; and \citet{ding2020release} ask whether
+tests already in the release pipeline can serve as performance tests. \citet{daly2020changepoint} report that neither manual inspection
+nor a threshold-based detection system found performance changes in a timely manner and replaced them with E-Divisive change point
+detection;
+\citet{fleming2023hunter} modify that algorithm in an open-source tool; and \citet{grambow2023faas} combine RMIT with bootstrap
+percentile intervals to detect performance changes between releases on FaaS platforms. \citet{alghamdi2016stop} recommend when a
+performance test can stop. Surveys and industrial studies describe the practice around these tools: \citet{jiang2015survey} survey
+load testing, \citet{bezemer2019devops} survey how performance is evaluated in industrial DevOps settings, and
+\citet{eismann2020microservices} discuss what microservice architectures change for performance testing. In the studies whose
+abstracts describe their data, the evidence that separates a change from noise comes from the team's own measurements.
+
+\paragraph{Reporting, reproducibility and reanalysis.} \citet{collberg2016repeatability} argue for repeatability engineering and
+for sharing research artifacts. \citet{hassanzadeh2026same} re-execute semantic query processing benchmarks, reanalyse one
+benchmark's published executions, find that several comparisons are not settled by the executions the benchmarks run, and derive
+reporting rules; the idea that published comparisons may not be settled by their own runs belongs to that line of work, and we
+claim neither it nor reporting rules in general. Their measurand is the answer of LLM-based operators; ours is the hot wall-clock
+time of SQL engines with a machine label, a campaign component and a temporal hold-out. \citet{steinert2026cloudspecs} observe that
+leaderboards such as ClickBench struggle to display the many dimensions of their data; they do not analyse uncertainty.
+
+\paragraph{Uncertainty statements for performance.} \citet{jahns2026conformal} compare conformal prediction variants against a
+Bayesian standard for predicting the performance of configurable software and report that conformal intervals are correct and
+narrower in most scenarios. Our T1 transfers the direction of that comparison to published hot timings of database engines with a
+later campaign as hold-out. We had access to the abstract of that paper but not to its full text, so our hypothesis is stated at the
+level of its abstract. Split conformal intervals follow \citet{lei2018conformal}; interval scores follow
+\citet{gneiting2007scoring}; probability forecasts are scored with the Brier score~\citep{brier1950} and its Murphy
+decomposition~\citep{murphy1973partition}; convergence is checked with split-$\hat{R}$~\citep{vehtari2021rhat}; and clustered
+data are resampled at the engine-family level~\citep{field2007cluster}.
+
+\paragraph{Gap.} The studies above measure, stabilise or test performance on systems their authors run, and they set regression
+thresholds from their own repetitions. None of them asks how well a performance claim published by a third party predicts the
+next claim from the same source. That question matters whenever a practitioner uses a public number instead of measuring, and it is
+the one this study addresses.
+
+\section{Study design}\label{sec:design}
+
+\subsection{Data and measurand}\label{sec:data}
+
+The archive is the ClickBench repository at commit \texttt{8efccc91}. Each result file belongs to one system, one date and one
+machine label and holds, for each of the 43 queries, three tries. We use files whose machine label is an EC2 instance type. The
+first try is the cold run and is not used. Following the benchmark's definition of a hot run, the hot time is the smaller of the
+second and third try; unlike the leaderboard, which reports null if either try failed, we take the minimum of the non-null hot
+tries and treat a query as missing only if both are null. The analysed quantity is $y=\ln(\max(t_{\text{hot}},0.001\,\text{s}))$.
+Missing rows are never imputed; a file with fewer than 22 of 43 valid queries is dropped. If a system has two or more files on the
+same machine label in the same 7-day week, only the latest file is kept.
+
+Weeks are counted from 2024-01-01. For each system, the hold-out week $H_s$ is its last week with files on at least two machine
+labels; earlier weeks form the calibration data, and later weeks are not used by T1 or T2. A \emph{cell} is a (system, machine
+label, query) combination; a prediction for a hold-out row uses the mean of the same cell over earlier weeks.
+
+The unit of independence and of sealing is the \emph{engine family}. Many ClickBench systems share an engine (for example a
+DataFrame front-end on top of an embedded engine, or a fork of another engine), so systems were mapped to families by lineage from
+their own READMEs and install scripts. A seeded draw assigned families to a pilot set and a sealed set before any archive result file was
+read; the two sets share no system. All coverage and score summaries are family-weighted: rows are averaged within a system,
+systems within a family, and families with equal weight. Confidence intervals resample families with replacement ($B=2000$,
+seed 20261127, percentile intervals).
+
+\subsection{Three interval statements}\label{sec:statements}
+
+Each statement produces a symmetric 95\% interval around the prior-weeks mean of the cell, with $n$ the number of earlier weeks.
+
+\paragraph{RE-PI (random-effects prediction interval).} A system-week and system-machine-week campaign shock is added to a
+query-level residual around a fixed cell mean. Variance components are estimated by the method of moments and pooled over systems:
+$\tau^2$ is the mean over systems of the within-cell variance across calibration weeks, $V_G$ the corresponding variance of the
+per-(system, machine, week) mean over queries, and with $\bar Q$ the mean number of queries per file,
+$s_e^2=(\tau^2-V_G)/(1-1/\bar Q)$ and the campaign component $V_G-s_e^2/\bar Q$, both truncated at zero. The interval is
+$\pm 1.96\sqrt{\tau^2(1+1/n)}$. RE-PI was fixed in advance as the statement used by T2 and T3, and is reported descriptively in T1.
+
+\paragraph{HB (hierarchical Bayes).} Each system has its own variance $\tau_s^2\sim\text{InvGamma}(2,\beta)$ with
+$\beta\sim\text{Gamma}(1,1)$; the observed within-cell variance enters through a scaled $\chi^2$ likelihood whose degrees of
+freedom are the calibration weeks minus one, summed over machines, and corrected by a Kish design effect for the correlation of
+queries within a campaign, $\nu_{\text{eff}}=\nu\bar Q/(1+(\bar Q-1)\rho_s)$ with $\rho_s$ the system's campaign share. A Gibbs
+sampler runs four chains of 500 warm-up and 1000 draws; HB is usable only if split-$\hat R$ of $\log\beta$ is below 1.01. The
+interval is the symmetric 95\% posterior predictive interval.
+
+\paragraph{CONF (split conformal).} The non-conformity score is $|y-\text{prior mean}|/\sqrt{1+1/n}$. Calibration units are
+system-weeks before $H_s$, each predicted from the system's earlier weeks; each of the $N$ units carries weight $1/(N+1)$ spread
+over its cells, and the test unit's weight sits at infinity~\citep{lei2018conformal}. The half-width is the weighted 0.95 quantile
+times $\sqrt{1+1/n}$. Exchangeability of system-week shocks is assumed, not guaranteed; family weighting and the family bootstrap
+address shared lineage, and T3 tests drift directly.
+
+\subsection{Targets and pre-registered decision rules}\label{sec:targets}
+
+\paragraph{T1 (replication).} Hypothesis: the CONF interval score is lower than the HB interval score by at least 5\%, with both
+statements coverage-eligible. A statement is eligible if its family-weighted coverage lies in $[0.90, 0.985]$ and the 10th
+percentile of its per-family coverage is at least 0.80 (HB also needs convergence). The effect is
+$rd=(IS_{HB}-IS_{CONF})/IS_{HB}$ with the interval score at $\alpha=0.05$ on the log scale~\citep{gneiting2007scoring}. Outcomes:
+\emph{replicates} if $rd\geq 0.05$ with bootstrap lower bound above zero, or if only CONF is eligible (flagged ``by
+eligibility''); \emph{reverses} symmetrically; \emph{equivalent} if the interval of $rd$ lies inside $(-0.05,0.05)$;
+\emph{inconclusive} otherwise, including when neither is eligible. RE-PI is reported against both without a decision.
+
+\paragraph{T3 (temporal transfer).} RE-PI is refitted on files dated up to \CutDate{} and evaluated on all later rows whose cell
+has at least one pre-cut week. The primary test set includes the $H_s$ weeks and therefore overlaps the T1/T2 hold-out; it is not
+independent of them. A secondary set excluding $H_s$ weeks is descriptive. Outcome: \emph{transfers} if the family-weighted
+coverage is at least 0.90, otherwise \emph{breaks}. No confidence interval was pre-registered for T3.
+
+\paragraph{T2 (descriptive).} The claim unit is the geometric-mean claim (mean $y$ over common queries) for each pair of systems
+adjacent in the leaderboard view of a machine label at the end of calibration, among systems with a hold-out file on that machine.
+RE-PI gives a reversal probability $p=\Phi\!\left(-\operatorname{sign}(L_1-L_2)\,(c_1-c_2)/\sqrt{V}\right)$ with
+$V=V_G(2+1/n_1+1/n_2)$, and a standardised hold-out difference $z$. We report the number of pairs, the reversal rate, the scale
+ratio $r=\mathrm{median}|z|/0.6745$ (above one: statements too narrow; below one: too wide), the Brier score with its
+decomposition, calibration-in-the-large and the mean $z$. T2 carries no label and no test.
+
+\subsection{Pre-registration history and deviations}\label{sec:prereg}
+
+The plan was frozen in four recorded rounds, each written and hashed before the step it governed; earlier rounds were never
+edited. All changes below were made on synthetic data before any ClickBench result file was downloaded, except D1, which was made
+before any archive result file was read. The exploratory analyses of Section~\ref{sec:explore} were added on 2026-12-02,
+after the confirmatory results were known; they are not part of the pre-registration and are logged separately in the released
+package.
+
+\begin{enumerate}
+\item \emph{T2 test, first form.} T2 was pre-registered as a logistic recalibration slope test. A synthetic identifiability check
+(500 replicates per scenario at pilot size, 200 at sealed size, simulated from the study's own design) required each of the
+``calibrated'' and ``non-calibrated'' outcomes to occur in at least 10\% of replicates. Non-calibrated outcomes occurred in
+\SlopeNonCalPilot{} (pilot size) and \SlopeNonCalSealed{} (sealed size) of replicates, so the slope test could not detect
+mis-calibration. Under the then-frozen rule this ended the study.
+\item \emph{T2 test, second form.} The study was continued by a recorded decision with one redesign of T2 only: the scale ratio
+$r$ with the band $[0.8,1.25]$, frozen before it was run. It could now detect mis-calibration, but it could almost never confirm
+calibration: ``calibrated'' occurred in \SynCalPilot{} of replicates at pilot size (\SynPairsPilot{} pairs) and \SynCalSealed{} at
+sealed size (\SynPairsSealed{} pairs), against the required 0.10 (Figure~\ref{fig:synth}); the mean width of the confidence
+interval of $r$ was \SynWidthMinPilot--\SynWidthMaxPilot{} at pilot size and \SynWidthMinSealed--\SynWidthMaxSealed{} at sealed
+size. Under that round's rule this again ended the study.
+\item \emph{Final plan (r5d).} The study was continued a second time by a recorded decision, with T1 and T3 unchanged and T2
+reported descriptively without a label. This is a change of the pre-registration, made because the planned T2 test is
+underpowered at the available size; it was made on synthetic evidence only and before any archive data were seen. Readers should
+weigh T2 accordingly: it is description, not a test.
+\item \emph{HB correction.} In the same synthetic checks HB over-covered when its degrees of freedom counted only weeks; the Kish
+correction above was frozen before it was run. It fixed the over-coverage in the main scenarios but under-covered in the scenario
+where campaign shocks dominate (sealed-design coverage \GFourHbSealedSTwo, target $0.95\pm0.02$). RE-PI in the same scenario at pilot design
+(\GFourRepiPilotSTwo) lay inside that band, \GFourRepiPilotDev{} from 0.95, near its lower edge, and the frozen gate G4(a) passed;
+the pre-registration nevertheless listed it as a known deviation. Only HB missed the band. Both values are reported next to every
+T1 result as known deviations listed in the pre-registration, not as gates.
+\item \emph{D1, lineage corrections.} Before any archive result file was read, the lineage of \StepZeroChecked{} systems whose family was
+inferred was checked against their READMEs; \StepZeroCorr{} systems were reassigned (one fork of DuckDB, one project based on
+ClickHouse, one system whose README describes DataFusion semantics; the last is indirect evidence under the map's conservative
+merge rule). The number of families fell from \FamBefore{} to \FamAfter, and the same seeded draw was re-run on the corrected map,
+which selected different pilot and sealed sets. The pilot gate G0 was frozen as ``at least 17 of 19 systems''; the redrawn pilot
+has \PilotSys{} systems, and the driver applied the absolute count. All \PilotCrossed{} systems passed, which also clears a
+proportional reading.
+\item \emph{Auditor exposure.} After the pilot and before the sealed run, an independent auditor's sensitivity check recomputed
+the original (pre-D1) pilot gates. Their pooled aggregates
+included three systems that the redraw later moved into the sealed set. Only pooled gate quantities were seen (no coverage, score
+or target outcome). The campaign component used by those gates is the variance quantity that sets RE-PI interval width, so this
+exposure is weakly informative about sealed interval width; no rule, threshold or code changed afterwards.
+\end{enumerate}
+
+The db-benchmark archive (duckdblabs) was part of the pilot data check (\DbbSolutions{} solutions had repeated runs), but no sealed
+db-benchmark analysis was pre-registered, so none was run and none is reported.
+
+\subsection{Use of large language models}\label{sec:llm}
+
+A large language model assistant (Claude, Anthropic) was used to help draft analysis scripts and manuscript text and to check
+consistency between the text and the analysis outputs. It did not generate, alter or select any data. The pre-registration files,
+the analysis core and the driver were hash-frozen before the sealed run, every reported number is produced by a script from the
+committed outputs, and the authors reviewed all content and verified every reported number against those outputs.
+
+\section{Results}\label{sec:results}
+
+\subsection{Pilot}\label{sec:pilot}
+
+Table~\ref{tab:pilot} lists the pilot gates. All files parsed, all \PilotCrossed{} pilot systems kept a crossed block of machine
+labels and weeks, and the between-campaign component exceeded the try-to-try spread: the campaign variance was \PilotCampaign{}
+on the log scale (family-bootstrap 95\% CI \PilotCampLo--\PilotCampHi), giving a campaign standard deviation of
+\PilotSqrtCamp{} against a try standard deviation of \PilotSigTry{} from \PilotTryPairs{} pairs of hot tries. This is the premise of
+the study: a second hot try on the same run says little about the next submission. All intervals were finite and the pilot had
+\PilotPairs{} claim pairs. The decision was GO.
+
+\input{tables/tab_pilot.tex}
+
+\subsection{Sealed data}\label{sec:sealeddata}
+
+Table~\ref{tab:data} summarises the sealed run. All \ListN{} listed files were downloaded with matching blob hashes; the loader
+kept \KeptFiles{} of \DesignFiles{} design files (parse share \ParseShare). The design lists \ListSys{} systems in \DesignFam{}
+families; after the loader, \AnaSys{} systems in \AnaFam{} families remain, and \FamWithTest{} of these families contribute
+hold-out rows. The family bootstrap therefore resamples a small number of clusters, which is why the intervals below are wide.
+The RE-PI calibration fit gave $\tau^2=\RepiTauTwo$, a campaign component of \RepiCampaign{} and $s_e^2=\RepiSeTwo$.
+
+\input{tables/tab_data.tex}
+
+\subsection{T1: conformal versus hierarchical Bayes}\label{sec:t1}
+
+Under the pre-registered rule, T1 is classified as \emph{replicates by eligibility}: only the conformal statement met the
+coverage-eligibility criteria (family-weighted coverage \ConfCov, 10th-percentile family coverage \ConfPten); the hierarchical
+Bayesian statement did not (\HbCov; \HbPten). The pre-registered interval-score comparison ($rd$ with its bootstrap interval) was
+therefore not performed. The result says that, on this archive, the conformal statement delivered close to its nominal coverage
+and the Bayesian one did not; it does not say by how much the conformal intervals are narrower or better scored, and it is not a
+general statement about conformal and Bayesian methods.
+
+HB under-covered on real data although it converged (split-$\hat R$ = \HbRhat). Its family-weighted coverage of \HbCov{} is
+well below the nominal 0.95, and its 10th-percentile family coverage of \HbPten{} shows that the shortfall is concentrated in a
+few families: \FamBelowEighty{} families have HB coverage below 0.80 (Figure~\ref{fig:t1}b). The synthetic checks had shown HB
+under-covering in the scenario dominated by campaign shocks (\GFourHbSealedSTwo); the real-data shortfall is larger. The plan said
+that if the real data showed campaign shocks dominating (a campaign share near one), the T1 result would be flagged as operating
+in that regime. The pooled campaign share is $\rho=\RepiCampaign/(\RepiCampaign+\RepiSeTwo)=\RepiRho$ (computed from the unrounded variance components), so the flag condition is not
+met at the pooled level, and per-system shares were not computed. We therefore do not attribute the HB under-coverage to that
+regime or to any other cause.
+
+RE-PI, reported without a decision, covered \RepiCov{}, inside the marginal band, but its 10th-percentile family coverage of
+\RepiPten{} is below 0.80, so it is not eligible either. Table~\ref{tab:t1} also gives the family-weighted interval scores
+(CONF \ConfIS, HB \HbIS, RE-PI \RepiIS) as description; because HB under-covers, its larger score mixes width and miss penalties
+and is not a measure of width.
+
+\input{tables/tab_t1.tex}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_t1_coverage.pdf}
+\caption{T1 on the hold-out week. (a) Family-weighted coverage of each statement; the shaded band is the pre-registered
+eligibility band. (b) Coverage per engine family (one point per family with hold-out rows; jittered vertically) and the 10th
+percentile (vertical bar) that must reach 0.80 (dashed). Per-family values were re-derived with the frozen code; the headline
+values were asserted equal to the committed outputs.}
+\label{fig:t1}
+\end{figure}
+
+\subsection{T3: temporal transfer}\label{sec:t3}
+
+RE-PI intervals refitted on files dated up to \CutDate{} covered \TThreePrim{} (family-weighted) of the later published timings in
+the primary test set (\TThreePrimRows{} rows, \TThreePrimSys{} systems, \TThreePrimFam{} families). This is short of the
+pre-named 0.90, so T3 \emph{breaks} (Figure~\ref{fig:t3t2}a). The primary set includes the $H_s$ weeks and is not independent of
+T1 and T2. The secondary set without $H_s$ weeks (\TThreeExclRows{} rows, \TThreeExclSys{} systems, \TThreeExclFam{} families)
+gives \TThreeExcl, in the same direction; it is descriptive. No confidence interval was pre-registered for T3, and we attach none.
+The claim is specific: intervals of this form, fitted on the archive up to the cut date, cover a smaller share of later ClickBench
+timings (\TThreePrim) than the 0.90 named in advance. It is not a claim that RE-PI fails in general.
+
+\subsection{T2: reversals of adjacent claims (descriptive)}\label{sec:t2}
+
+The sealed set has \TwoPairs{} adjacent claim pairs, of which \TwoRev{} reversed in the hold-out week, an unweighted rate of
+\TwoRate{} (family-weighted bootstrap 95\% interval \TwoRateLo--\TwoRateHi; Table~\ref{tab:t2}). The scale ratio is
+$r=\TwoR$ with family-bootstrap 95\% CI \TwoRLo--\TwoRHi{} (Figure~\ref{fig:t3t2}b); the interval contains values on both sides of
+one, so the data neither confirm nor reject that the RE-PI statement has the right scale for these pairs, and the synthetic checks
+showed that this sample size could not have confirmed it. The Brier score of the reversal probabilities is \TwoBrier, against an
+uncertainty term of \TwoUnc{}: the Brier skill score against always predicting the base rate is \TwoBSS{} (computed from the unrounded Brier score and
+uncertainty term), so the probabilities are
+no better than the base rate. In the binned decomposition the reliability term is \TwoRel{} and the resolution term \TwoRes{}; their
+combination with the uncertainty term (\TwoMurphySum) differs from the Brier score by a binning residual of \TwoMurphyResid.
+Calibration-in-the-large is \TwoCitl{} and the mean $z$ is \TwoMeanZ. None of these numbers is a test result.
+
+\input{tables/tab_t2.tex}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_t3_t2.pdf}
+\caption{(a) T3: family-weighted coverage of RE-PI intervals refitted on pre-cut files; dashed line, the pre-registered 0.90.
+The primary set overlaps the T1/T2 hold-out; the set without $H_s$ weeks is descriptive. (b) T2 scale ratio $r$ with its
+family-bootstrap 95\% CI; descriptive only, no calibration label was pre-registered for the sealed run.}
+\label{fig:t3t2}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/fig_synthetic_t2.pdf}
+\caption{Why T2 is descriptive: share of synthetic replicates in which the second-form T2 test (scale ratio $r$, band
+$[0.8,1.25]$) returned ``calibrated'' or a non-calibrated outcome, pooled over the synthetic scenarios S0--S4, at the pilot and
+sealed design sizes used before step D1. Dashed line: the required 0.10.}
+\label{fig:synth}
+\end{figure}
+
+\subsection{Exploratory analyses (not pre-registered)}\label{sec:explore}
+
+The analyses in this subsection were defined after the confirmatory results above were known. They are \emph{not}
+pre-registered, change no confirmatory decision, and carry no test; they use only the sealed data, the frozen loader and the
+frozen statement code, and the recomputed overall T1 coverages were asserted equal to the committed values before any split was
+computed. The splits use the only fields the archive carries besides the system name: the machine label (architecture, and
+bare-metal versus virtualised instances), the length of a cell's calibration history, and the magnitude of its prior-weeks mean.
+Table~\ref{tab:explore} reports family-weighted coverage of the three statements on the \ExTestRows{} hold-out rows.
+
+Coverage differed little between Arm and x86 labels (CONF \ExEOneArmConf{} versus \ExEOneXeightysixConf) or between bare-metal and
+virtualised instances (CONF \ExETwoMetalConf{} versus \ExETwoVirtConf; RE-PI \ExETwoMetalRepi{} versus \ExETwoVirtRepi), and the
+family-bootstrap intervals overlap widely. The clearest pattern is in calibration history: cells with a single earlier week were
+covered at \ExEThreeNOneConf{} (CONF) and \ExEThreeNOneRepi{} (RE-PI), cells with four or more earlier weeks at \ExEThreeNFourConf{}
+and \ExEThreeNFourRepi. A longer history narrows the interval through the $1+1/n$ term but averages over older submissions, so if
+systems drift between campaigns, more history can move the centre away from the next result. This reading is consistent with the
+temporal breakdown in T3, but the history bins also differ in which systems and families they contain, so it is a hypothesis for
+future work, not a finding. Timing magnitude showed no monotone pattern (RE-PI \ExEFourFastRepi{} below \ExFastThr\,s,
+\ExEFourMidRepi{} between \ExFastThr\,s and \ExSlowThr\,s, \ExEFourSlowRepi{} at \ExSlowThr\,s or more).
+
+\input{tables/tab_explore.tex}
+
+\section{Discussion}\label{sec:discussion}
+
+\paragraph{What a reader of the leaderboard can take away.} The pilot established that the spread between campaigns of the same
+system on the same machine label is \PilotRatio{} times the spread between the two hot tries inside one run (standard deviations
+on the log scale, pilot set). A leaderboard that shows
+the hot time of one run therefore shows a quantity whose run-to-run noise is small compared with the change to expect at the next
+submission. On this archive, an interval built from a system's own earlier submissions, with a conformal quantile pooled over
+systems and weeks, covered the next submission close to its nominal level. A parametric random-effects interval of the same width
+structure covered marginally but failed in some families, and a hierarchical Bayesian interval with per-system variances failed
+more often. Fitted on an earlier part of the archive, the random-effects interval also fell short over time. For the reversal
+question, a share of \TwoRate{} of adjacent pairs swapped order at the next campaign, but the stated reversal probabilities carried no
+skill beyond the base rate, and the interval for the reversal rate is wide.
+
+\paragraph{What the results do not show.} T1 does not show that conformal intervals are narrower or better scored than Bayesian
+ones here; that comparison was not reached. The T1 result rests on one archive, one hold-out week per system and \AnaFam{} engine
+families. T3 does not identify a cause for the shortfall: changes in engine versions, cloud hardware behind a stable label,
+submitter practice, or simply a shorter calibration history before the cut are all possible, and none was tested. In the same way,
+we did not test why HB under-covers; the pre-registered regime explanation is not supported at the pooled level. These are
+possible directions for further work, not findings.
+
+\paragraph{Relation to prior work.} Our numbers are consistent with the long-standing advice that a few repetitions inside one run
+under-state the uncertainty of a comparison~\citep{kalibera2013rigorous,georges2007rigorous,hoefler2015scientific}; the new element
+is that this is observed on published third-party submissions, with a hold-out in time, rather than in a controlled experiment.
+Where \citet{currim2016metrology} make one measurement repeatable, the published archive mixes many instruments; where
+\citet{hassanzadeh2026same} re-execute benchmarks, we do not re-execute anything and evaluate only what
+was published.
+
+\paragraph{Scope of the practical reading.} Section~\ref{sec:practice} turns these results into guidance. Only RE-PI was tested across the \CutDate{} cut (T3), and
+it broke; the post-cut behaviour of CONF was not tested, because CONF was evaluated only on each system's $H_s$ week. On this archive, the only construction of the three that met the
+coverage criteria was the distribution-free one; this concerns coverage only and says nothing about width. We state it as a
+reading of the evidence for one benchmark, not as a validated rule.
+
+\section{Implications for practitioners}\label{sec:practice}
+
+The guidance below is a reading of the evidence from one archive. Items that rest on the exploratory analyses are marked as such.
+
+\paragraph{Read a single published timing as one draw.} In the pilot, the spread between campaigns of the same system on the same
+machine label was \PilotRatio{} times the spread between the two hot tries inside one run. Repetitions inside a run therefore say
+little about where the next published run will land; a practitioner who compares a new measurement with a leaderboard entry should
+expect differences of the between-campaign kind even when nothing in the system has changed.
+
+\paragraph{Size regression tolerances to between-campaign spread.} A threshold calibrated on the spread of hot tries would flag
+changes that are ordinary between campaigns. As an exploratory conversion of the pooled conformal quantile, the 95\% conformal
+interval corresponds to a multiplicative band of \ExConfFactor{} around the prior-weeks mean of a query with many earlier weeks and
+\ExConfFactorNOne{} with one earlier week. The pooled interval met the coverage criteria on the hold-out, but in the exploratory
+split cells with four or more earlier weeks were covered at only \ExEThreeNFourConf{} (Table~\ref{tab:explore}), below the nominal
+level, so these factors are an order of magnitude for the spread to expect, not calibrated per-query thresholds.
+These factors describe third-party submissions mixing engine versions, cloud behaviour and submitters; in a controlled continuous
+integration set-up, tighter thresholds from the team's own repetitions, interleaved runs or change point detection remain the right
+tools~\citep{daly2020changepoint,abedi2017repeatable,bulej2020duet}.
+
+\paragraph{Do not read small leaderboard gaps as stable orderings.} For adjacent systems on the same machine label, the order of the
+geometric-mean claim reversed in \TwoRev{} of \TwoPairs{} pairs at the next campaign (descriptive). A ranking difference between
+neighbouring entries is weak evidence for a selection decision unless it is large relative to the campaign component.
+
+\paragraph{Recalibrate over time.} Intervals fitted up to \CutDate{} covered \TThreePrim{} of later timings, below the pre-named
+0.90, and in the exploratory split cells with long histories were covered less often than cells with short ones. Interval
+statements built from an archive should be refitted on recent campaigns rather than accumulated indefinitely.
+
+\paragraph{Prefer distribution-free calibration for coverage.} Of the three constructions, only the split conformal statement met
+the coverage criteria. This concerns coverage only; the comparison of interval widths and scores was not reached.
+
+\paragraph{For archive maintainers.} Publishing the number of earlier campaigns, the dates and an interval derived from a system's
+own history next to each hot time would let readers apply the points above without re-analysing the archive.
+
+\section{Threats to validity}\label{sec:threats}
+
+We follow the usual classification into construct, internal, external and conclusion validity, and add replicability.
+
+\paragraph{Construct validity.} The measurand is wall-clock time as published; we do not observe CPU time, I/O, plans or
+configurations. We use the hot time as the operational form of a ``published performance claim''; other uses of a leaderboard (cold
+runs, data loading, storage size) are not covered. Our hot-time rule differs from the leaderboard's when one hot try failed. The
+campaign component mixes software versions, cloud behaviour and submitter effects by design and is not decomposed. The
+geometric-mean claim is one of several possible summaries, and coverage of a 95\% interval is one of several ways to define
+whether a published claim ``predicts'' the next one.
+
+\paragraph{Internal validity.} Engine families come from a lineage map whose entries for \StepZeroChecked{} systems were inferred and
+then checked against READMEs; one of the \StepZeroCorr{} corrections rests on indirect evidence. The step-0 READMEs contain
+vendor-reported timing figures; none enters any computation. The auditor exposure described in Section~\ref{sec:prereg} is weakly
+informative about sealed interval width. Exchangeability, assumed by CONF, is not guaranteed for systems sharing upstream releases.
+The T2 target changed twice before any archive data were downloaded, and two pre-registered stopping rules were overridden by
+recorded decisions to continue (Section~\ref{sec:prereg}); T1 and T3 were not changed. The hypothesis of T1 is taken from the
+abstract of Jahns et al.; we did not read the full text.
+
+\paragraph{External validity.} All confirmatory results come from one archive (ClickBench at one pinned commit), from EC2 machine
+labels only, and from a population in which a few engine lineages contribute many systems. No db-benchmark result was analysed
+confirmatorily, and no other benchmark, cloud, production workload or software domain was studied. Leaderboard submissions are
+produced by vendors and contributors with their own incentives, which differs from performance tests run by a development team;
+the results should not be generalised to continuous-integration settings or beyond this archive and these labels.
+
+\paragraph{Conclusion validity.} The family bootstrap rests on \AnaFam{} families, so intervals are wide. T2 was shown on synthetic
+data to be underpowered and is descriptive; T3 has no interval by design and its primary set overlaps T1/T2. The T2 reversal rate is
+an unweighted pair share while its interval comes from family-weighted resamples. HB missed the synthetic coverage band in one
+scenario (\GFourHbSealedSTwo); RE-PI (\GFourRepiPilotSTwo) lay inside it near its lower edge; on real data HB under-covered far more.
+The exploratory splits of Section~\ref{sec:explore} were chosen after the confirmatory results were known, involve several
+subgroups for three statements, overlap across splits and were not tested; any pattern in them is a hypothesis.
+
+\paragraph{Replicability.} A replication needs no access to any database system or cloud account: the driver fetches the result
+files from the pinned upstream commit, checks them against published hashes, and re-runs the frozen analysis on a single CPU
+(Section~\ref{sec:repro}). The exploratory analyses are produced by a separate script from the same frozen code and data. A
+conceptual replication on another archive needs a lineage map to engine families and a pre-registered hold-out of its own; both
+steps are documented in the released pre-registration files.
+
+\section{Conclusion}\label{sec:conclusion}
+
+On the ClickBench archive, interval statements fitted to a system's earlier submissions were tested against its later
+submissions under a sealed, pre-registered plan. Only the split conformal statement met the coverage-eligibility rule, so the
+domain-transfer replication of Jahns et al.\ is classified as replicating by eligibility, with the interval-score comparison not
+reached; the hierarchical Bayesian statement under-covered; random-effects intervals fitted up to \CutDate{} covered \TThreePrim{}
+of later timings, so temporal transfer breaks against the pre-named 0.90; and adjacent-claim reversals, reported descriptively,
+were frequent and not predicted better than the base rate. Exploratory, not pre-registered splits suggest that coverage
+falls with longer calibration histories, which is consistent with drift between campaigns. The pipeline, pinned inputs and hash-frozen code allow every number to
+be re-derived. A larger set of engine families, more archives and longer histories would be needed to turn the descriptive parts
+into tests.
+
+\section{Reproducibility}\label{sec:repro}
+
+Inputs are pinned to one ClickBench commit (tree listing hashed),
+\begin{center}\footnotesize\texttt{8efccc91ad98c25540a932b93d2ed1bd3cf2911b}\end{center}
+and the \ListN{} result files were verified by git blob hash on download. The pre-registration file, analysis core, loader, design files and driver were hashed
+before the run, and the driver aborts on any mismatch. The sealed run executed once on one laptop (Intel Core i7-9750H, 32\,GB RAM,
+Windows 11; Python 3.11.9, NumPy 2.2.6, SciPy 1.16.3), CPU only, in \SealedWall\,s wall time and \SealedCPU\,s process CPU time.
+The numeric exit code was not captured by the wrapper; completion is evidenced by empty standard error, four completed stage
+checkpoints and hash-verified outputs. An independent auditor re-executed the analysis from the frozen modules and obtained the
+same values. For this manuscript, every number is generated by a script from the committed outputs; counts not stored in the
+stage files (systems, families and T3 rows after the loader) were re-derived with the frozen loader and core after asserting
+equality of the recomputed headline values with the committed ones. A claims-to-evidence table maps each confirmatory number to
+its source; the exploratory numbers are written by a separate script to their own data file and documented in an analysis log.
+
+\backmatter
+
+\section*{Statements and Declarations}
+
+\bmhead{Funding} This research received no external funding.
+
+\bmhead{Competing interests} All authors declare that they have no conflicts of interest.
+
+\bmhead{Ethics approval and consent to participate} Not applicable; the study uses public benchmark result files and involves no
+human or animal participants.
+
+\bmhead{Data availability} The ClickBench result files are public at the pinned commit given in Section~\ref{sec:repro}
+(\url{https://github.com/ClickHouse/ClickBench}, licensed CC BY-NC-SA 4.0). The derived data set, pre-registration files, analysis
+code, run outputs and the scripts that generate every number, table and figure of this paper are publicly available at
+\url{https://github.com/ltdungrs/clickbench-prediction-intervals} (tag \texttt{v1.1.0-emse}; the confirmatory release is commit
+\texttt{347b1524}, and the tag adds the exploratory script, its outputs and log, and the build scripts of this version). Because they are derived from
+the ClickBench archive, the derived data set, run outputs and generated tables are released under CC BY-NC-SA 4.0; only the
+source code is released under the MIT licence (the repository's \texttt{LICENSE} and \texttt{README.md} state this split).
+Raw ClickBench files are not redistributed; the driver fetches them from the pinned upstream commit and checks them against
+the published SHA-256 sums.
+
+\bmhead{Code availability} Source code is available at \url{https://github.com/ltdungrs/clickbench-prediction-intervals}
+under the MIT licence.
+
+\bmhead{Author contributions (CRediT)} Dung Le Trung, Dat Lam Quoc, Truong Nguyen Xuan, Quang Le Nhut Thanh, Trung Lam Van
+and Loi Truong Nguyen Thang contributed equally to all stages of this work. Each author's CRediT roles are: Conceptualization;
+Methodology; Software; Formal analysis; Investigation; Data curation; Visualization; Writing -- original draft; Writing -- review
+\& editing. All authors read and approved the final manuscript.
+
+\bmhead{Use of AI tools} See Section~\ref{sec:llm}.
+
+\bibliography{refs_verified}
+
+\end{document}
